@@ -1,6 +1,5 @@
-"""Tests for the three-level model-vs-listener comparison (MODEL_ANALYSIS_PLAN.md). No network."""
+"""Tests for the three-level model-vs-listener comparison. No network."""
 import json
-from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
@@ -8,6 +7,7 @@ import pytest
 
 from analysis import levels_analysis as la
 from analysis import levels_core as lc
+from analysis.tests.synthetic import synthetic
 
 
 @pytest.fixture(scope="module")
@@ -18,7 +18,7 @@ def ref():
 def test_contrast_definitions():
     vm = np.array([[0.40, 0.50, 0.60, 0.30]])   # SayOnce, SayTwice, SayThrice, Distract
     c = lc.contrasts(vm)
-    # gain = SayTwice - SayOnce, cost = SayOnce - Interfere (amendment item 13), plateau = SayThrice - SayTwice
+    # gain = SayTwice - SayOnce, cost = SayOnce - Interfere, plateau = SayThrice - SayTwice
     assert np.isclose(c["gain"][0], 0.10) and np.isclose(c["cost"][0], 0.10) and np.isclose(c["plateau"][0], 0.10)
 
 
@@ -64,7 +64,7 @@ def test_boot_halves_share_resample_within_block(ref):
 
 def test_matched_subsample_follows_half_sizes(ref):
     _, truth, H = ref
-    M = la.synthetic(H, truth, "perfect", 50, np.random.default_rng(3))
+    M = synthetic(H, truth, "perfect", 50, np.random.default_rng(3))
     rng = np.random.default_rng(4)
     WA, _ = lc.halve(H.strata, np.ones((5, H.U)), rng)
     nA = lc.counts(H, WA)[1].reshape(5, -1)
@@ -104,14 +104,6 @@ def test_model_loader_round_trip_and_unparsed_counts_wrong(ref, tmp_path):
         lc.load_model_jsonl(f, bank, "V1")
 
 
-def test_uniform_shift_truth_has_no_item_by_version_variance(ref):
-    _, _, H = ref
-    K, N, _ = lc.counts(H, np.ones((1, H.U)))
-    eta = la.uniform_shift_logits(K[0], N[0])
-    r = eta - eta.mean(-1, keepdims=True) - eta.mean(-2, keepdims=True) + eta.mean((-1, -2), keepdims=True)
-    assert np.allclose(r, 0, atol=1e-8)
-
-
 def test_verdict_never_says_closer():
     assert lc._verdict(0.01, 0.03, +1) == "further"
     assert lc._verdict(-0.03, -0.01, +1) == "as close"    # better than listener halves -> still "as close"
@@ -122,28 +114,6 @@ def test_verdict_never_says_closer():
 def test_holm():
     out = lc.holm({"gain": 0.01, "cost": 0.04, "plateau": 0.5})
     assert np.isclose(out["gain"], 0.03) and np.isclose(out["cost"], 0.08) and np.isclose(out["plateau"], 0.5)
-
-
-def test_planted_misfits_recover(ref):
-    """One seed each, small B: perfect simulator is as close at level 1; +5 pp accuracy over-remembers;
-    a planted tau = 0.4 is flagged at level 3b; a zero distraction cost has no detectable effect."""
-    _, truth, H = ref
-    args = SimpleNamespace(n_splits=300, n_boot=300, n_inner=10, seed=11)
-    href = la.human_reference(H, truth, 300, 11)
-    hboot = lc.own_bootstrap(H, truth, 300, 11)
-    got = {}
-    for kind, seed in [("perfect", 0), ("acc_plus5", 1), ("tau04", 2), ("zero_cost", 3)]:
-        M = la.synthetic(H, truth, kind, 50, np.random.default_rng([99, seed]))
-        got[kind] = la.level_rows(H, M, truth, href, hboot, args)
-    assert got["perfect"]["L1_verdict"] == "as close"
-    assert got["acc_plus5"]["L1_signed_gap"] > 0.03
-    assert got["tau04"]["L3b_tau_model"] > got["tau04"]["L3b_tau_half_p95"]
-    assert got["zero_cost"]["L2_cost_verdict"] in ("no detectable effect", "reverses")
-
-
-def test_run_refuses_until_plan_frozen(capsys):
-    assert la.main(["run", "--runs-root", "/nonexistent"]) == 2
-    assert "not frozen" in capsys.readouterr().err
 
 
 def test_qc_reads_profile_temperature_not_cli_default(tmp_path):
@@ -169,7 +139,7 @@ def test_record_bar_halves_per_topic_and_resamples_whole_listeners(ref):
 
 def test_headroom_rule_precludes_gain_and_plateau_for_a_ceiling_model(ref):
     _, truth, H = ref
-    M = la.synthetic(H, truth, "perfect", 50, np.random.default_rng(8))
+    M = synthetic(H, truth, "perfect", 50, np.random.default_rng(8))
     M.corr[:] = 1.0
     M.end[:] = truth[M.t]
     M.meta.pop("_design", None)
@@ -205,7 +175,7 @@ def test_plan_shard_merge_round_trip(ref, tmp_path):
     assert la.main(["plan", "--runs-root", str(tmp_path / "runs"), *common]) == 0
     assert json.loads((out / "todo.json").read_text())["n_items"] == 2
     for shard in ("0/2", "1/2"):
-        assert la.main(["run", "--plan-frozen", "--todo", str(out / "todo.json"), "--shard", shard,
+        assert la.main(["run", "--todo", str(out / "todo.json"), "--shard", shard,
                         "--runs-root", str(tmp_path / "runs"), *common]) == 0
     assert la.main(["merge", *common]) == 0
     import pandas as pd

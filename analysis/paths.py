@@ -10,7 +10,7 @@ HUMAN_CSV = DATA / "human" / "longdata_strict.csv"   # built from HUMAN_TSV by a
 RUNS = DATA / "models"                          # <model_slug>/<profile>/<task>/tasks/*_full_grid.jsonl[.gz]
 
 RESULTS = ROOT / "results"
-LEVELS = RESULTS / "levels"                     # levels.csv, levels_human_reference.json, confusion tables, QC, gates
+LEVELS = RESULTS / "levels"                     # levels.csv, levels_human_reference.json, levels_qc.csv
 FIGURES = RESULTS / "figures"
 
 FONTS = Path(__file__).resolve().parent / "fonts"    # Source Sans Pro (paper font)

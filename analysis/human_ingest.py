@@ -4,20 +4,16 @@
 One row per (listener, topic, question, option) for the 201 listeners who passed all four attention checks.
 Option-level endorsement is recovered from the comma-joined Qualtrics answer cell with a combinatorial matcher
 (option texts can themselves contain commas). Used by levels_core.load_humans (asserted against
-data/human/longdata_strict.csv) and power_sim/build_data.py.
-
-Run:  python -m analysis.human_ingest      # -> results/human/responses_human.csv
+data/human/longdata_strict.csv) and tables.table2.
 """
 from __future__ import annotations
 
 import csv
 from itertools import combinations
-from pathlib import Path
 
-import pandas as pd
 import yaml
 
-from analysis.paths import HUMAN_TSV, RESULTS, STIMULI
+from analysis.paths import HUMAN_TSV, STIMULI
 
 # ── canonical topic / level / condition vocab ──
 TOPICS = ["astronomy", "fruits", "martial_arts", "fabrics"]          # canonical
@@ -45,28 +41,6 @@ def load_question_bank() -> dict:
                        "answer": set(int(a) for a in ans)})
         bank[topic] = qs
     return bank
-
-
-def load_option_labels() -> dict:
-    """(topic, q_id, opt_n) -> {option_type, cue_match}, from the blind sidecar if present."""
-    f = STIMULI / "option_labels.yaml"
-    if not f.exists():
-        return {}
-    doc = yaml.safe_load(f.open()) or {}
-    out = {}
-    for topic, qs in (doc.get("topics") or {}).items():
-        for q_id, opts in (qs or {}).items():
-            for opt_n, lab in (opts or {}).items():
-                ot = lab.get("option_type")
-                if ot is True:      # YAML parsed unquoted `true` as boolean
-                    ot = "true"
-                elif ot is False:
-                    ot = "false"
-                out[(topic, str(q_id), int(opt_n))] = {
-                    "option_type": ot,
-                    "cue_match": lab.get("cue_match"),
-                }
-    return out
 
 
 def parse_response(raw: str, all_opts: list[str]) -> frozenset:
@@ -168,15 +142,3 @@ def ingest_humans(bank: dict) -> list[dict]:
                         "encode_mode": None,
                     })
     return out
-
-
-def main() -> None:
-    df = pd.DataFrame(ingest_humans(load_question_bank()))
-    out = RESULTS / "human" / "responses_human.csv"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    df.to_csv(out, index=False)
-    print(f"{len(df)} rows, {df.respondent_id.nunique()} listeners -> {out}")
-
-
-if __name__ == "__main__":
-    main()

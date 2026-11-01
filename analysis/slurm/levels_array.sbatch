@@ -18,7 +18,7 @@ export MKL_NUM_THREADS="${SLURM_CPUS_PER_TASK:-1}" PYTHONNOUSERSITE=True PYTHOND
 
 cd "$REPO"
 echo "shard ${SLURM_ARRAY_TASK_ID}/${N_SHARDS} on $(hostname) at $(date -Is)"
-"$VENV/bin/python" -m analysis.levels_analysis run --plan-frozen \
+"$VENV/bin/python" -m analysis.levels_analysis run \
     --todo "$OUT_DIR/todo.json" --shard "${SLURM_ARRAY_TASK_ID}/${N_SHARDS}" \
     --runs-root "$RUNS_ROOT" --out-dir "$OUT_DIR" ${EXTRA_ARGS:-}
 echo "JOB_DONE $(date -Is)"

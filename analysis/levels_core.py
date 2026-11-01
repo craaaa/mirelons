@@ -1,4 +1,4 @@
-"""Shared human/model module for the three-level comparison (MODEL_ANALYSIS_PLAN.md).
+"""Shared listener/model code for the three-level comparison (paper Appendix D.1).
 
 One estimand for listeners and models, computed by the same code from the same count tensors:
 
@@ -7,18 +7,16 @@ One estimand for listeners and models, computed by the same code from the same c
   E[T,L,Q,O]  endorsement count per option (five options; option 5 is "None of the above")
 
 Topic mean = K.sum(Q) / (Q N); version mean = mean of the four topic means; overall = mean of the four version
-means (plan §0). A response unparsed for a question counts as wrong with no option endorsed.
+means. A response unparsed for a question counts as wrong with no option endorsed.
 
 Groups are weight vectors over *units*: a listener (four records, one per topic) or one model sample (one
 record). A weight matrix W[S,U] gives S groups at once, so splits and bootstrap replicates are vectorised.
 
-The two-group comparison (plan §0): in each split, listeners are halved within each of the 24 Latin-square
+The two-group comparison: in each split, listeners are halved within each of the 24 Latin-square
 groups (A, B); the model enters as a third group of the same size, M = a subsample of its samples matched per
 cell to |A_cell|; d = S(M,B) - S(A,B) for gap statistics, and the same for within-group statistics (tau).
 Point = mean of d over splits; CI = percentile bootstrap of the split-averaged d, each replicate resampling
 listeners (stratified by Latin-square group) and model samples (within cell), questions for item statistics.
-
-EXPLORATORY scaffolding: margins and decision rules are [PROPOSED] in the plan until Cara freezes §7.
 """
 from __future__ import annotations
 
@@ -30,13 +28,13 @@ from pathlib import Path
 
 import numpy as np
 
-from analysis.design import HUMAN_TOPIC, LEVELS, TOPICS, load_bank
+from analysis.design import HUMAN_TOPIC, LEVELS, TOPICS, load_bank  # noqa: F401  (load_bank re-exported)
 
 NT, NL, NQ, NO = len(TOPICS), len(LEVELS), 5, 5
 NOTA = 5
 LEVEL_LABEL = {"control": "SayOnce", "repeat_short": "SayTwice", "repeat_long": "SayThrice", "distractor": "Interfere"}
-TAU_MISFIT = 0.4        # amendment 2026-10-11 item 8: "uniform" needs the model's tau upper CI below this
-NOT_ESTIMABLE_REL = 0.5  # plan §3a: model item reliability below this -> "not estimable"
+TAU_MISFIT = 0.4        # "uniform" needs the model's tau upper CI below this
+NOT_ESTIMABLE_REL = 0.5  # model item reliability below this -> "not estimable"
 
 
 # ---------------------------------------------------------------- question bank
@@ -207,8 +205,8 @@ def version_means(K, N) -> np.ndarray:
 
 
 def contrasts(vm: np.ndarray) -> dict:
-    """gain G = SayTwice - SayOnce (amendment 2026-10-11 item 12); cost C = SayOnce - Interfere (amendment
-    2026-10-15 item 13, superseding item 12's SayThrice - Interfere); plateau P = SayThrice - SayTwice."""
+    """gain (repetition) G = SayTwice - SayOnce; cost (interference) C = SayOnce - Interfere;
+    plateau P = SayThrice - SayTwice."""
     return {"gain": vm[:, 1] - vm[:, 0], "cost": vm[:, 0] - vm[:, 3], "plateau": vm[:, 2] - vm[:, 1]}
 
 
@@ -229,7 +227,7 @@ def option_rates(E, N, truth: np.ndarray, include_nota: bool = False):
 
 def item_target(K, N) -> np.ndarray:
     """(S,T,Q): empirical logits log((k+.5)/(n-k+.5)) per (topic, version, question), centred within topic x
-    version, averaged over versions (plan §3a; 20 values)."""
+    version, averaged over versions (20 values)."""
     Nq = N[..., None]
     y = np.log((K + 0.5) / (Nq - K + 0.5))
     yc = y - y.mean(-1, keepdims=True)
@@ -239,7 +237,7 @@ def item_target(K, N) -> np.ndarray:
 def tau_moment(K, N) -> np.ndarray:
     """(S,) moment estimate of tau = SD of question x version effects (logits), within topic: double-centre the
     (version, question) table of empirical logits in each topic and subtract the expected sampling variance.
-    Fast stand-in for the GLMM's (1|question:version) SD (plan §3b); cross-checked with glmm_tau_laplace."""
+    Fast stand-in for the GLMM's (1|question:version) SD; cross-checked with glmm_tau_laplace."""
     Nq = N[..., None]
     y = np.log((K + 0.5) / (Nq - K + 0.5))                      # S,T,L,Q
     v = 1 / (K + 0.5) + 1 / (Nq - K + 0.5)
@@ -454,7 +452,7 @@ def split_batch(H: Pop, M: Pop, truth, n_rep: int, n_inner: int, rng, boot: bool
 
 
 def _verdict(d_lo: float, d_hi: float, worse: int) -> str:
-    """Average-to-average decision (plan §0): CI of d excludes 0 in the worse direction -> 'further';
+    """Average-to-average decision: CI of d excludes 0 in the worse direction -> 'further';
     otherwise 'as close' (an exclusion in the better direction is still 'as close', never 'closer')."""
     if np.isnan(d_lo) or np.isnan(d_hi):
         return "not estimable"
@@ -567,7 +565,7 @@ def holm(p: dict) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- GLMM cross-check for tau (plan §3b)
+# ---------------------------------------------------------------- GLMM cross-check for tau
 def glmm_tau_laplace(K: np.ndarray, N: np.ndarray) -> dict:
     """Aggregated-binomial GLMM cbind(k, n-k) ~ topic*version + (1|question) + (1|question:version), fitted by
     a Laplace approximation with fixed and random effects optimised jointly given the variance parameters

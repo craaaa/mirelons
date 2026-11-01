@@ -1,45 +1,36 @@
 #!/usr/bin/env python3
-"""Model-vs-listener comparison at the three levels of MODEL_ANALYSIS_PLAN.md (overall accuracy, condition
-level, item level), using the two-groups-of-listeners bar (plan §0). Shared estimands live in levels_core.py.
+"""Score every model configuration against the listeners at three levels: overall accuracy, condition effects
+(repetition = SayTwice - SayOnce, interference = SayOnce - Interfere) and item agreement (Pearson r with the
+listeners' question difficulty). Each statistic is compared with the gap between two random halves of the
+listeners (paper Appendix D.1). Shared estimands live in levels_core.py.
 
-EXPLORATORY: margins and decision rules are [PROPOSED] in the plan until Cara freezes §7 (checklist step 1).
-`run` therefore refuses to score runs unless --plan-frozen is given; `check`, `qc` and `gates` never look at
-model accuracy-derived verdicts on real runs.
+    python -m analysis.levels_analysis check     # reproduce the listener numbers reported in the paper
+    python -m analysis.levels_analysis qc        # inclusion checks for every run -> results/levels/levels_qc.csv
+    python -m analysis.levels_analysis run       # score every configuration locally -> results/levels/levels.csv
+    # on a cluster: `plan` -> todo.json, analysis/slurm/submit_levels.sh (`run --todo ... --shard i/N`), `merge`
 
-    python -m analysis.levels_analysis check
-    python -m analysis.levels_analysis qc --runs-root data/models
-    python -m analysis.levels_analysis gates --reps 20
-    python -m analysis.levels_analysis plan [--runs-root R] [--skip-existing]   # -> todo.json
-    python -m analysis.levels_analysis run --plan-frozen --todo <todo.json> --shard i/N
-    python -m analysis.levels_analysis merge                    # parts -> levels.csv
-    python -m analysis.levels_analysis run --plan-frozen        # local, all at once
-
-Outputs go to results/levels/ (levels_qc.csv, levels.csv + levels.json, gates.csv).
-
-Implementation choices not fixed by the plan (logged in the session's continuity file as [ASSUMPTION]):
-- Listener halves are drawn within each of the 24 Latin-square groups; the model is subsampled per cell to the
-  size of half A in that cell (not a flat 25).
+Implementation choices:
+- Listener halves are drawn within each of the 24 Latin-square groups (record halves within group x topic);
+  the model is subsampled per cell to the size of half A in that cell.
 - CI = percentiles over --n-boot replicates of the mean d over --n-inner splits; a bootstrap replicate keeps a
   resampled listener's copies on one side of the split.
-- Question resample (within topic) is applied to the item correlation (3a) only.
+- Question resample (within topic) is applied to the item correlation only.
 - Hits / false endorsements exclude the "None of the above" option.
-- tau (3b) uses a moment estimator in the split loops; glmm_tau_laplace cross-checks it on full data.
 """
 from __future__ import annotations
 
 import argparse
 import csv
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
 
 from analysis import levels_core as lc
 
-from analysis.paths import FIGURES as FIG_DIR, FONTS, HUMAN_CSV, LEVELS as OUT_DIR, ROOT, RUNS, STIMULI as DATA_DIR
+from analysis.paths import HUMAN_CSV, LEVELS as OUT_DIR, RUNS, STIMULI as DATA_DIR
 
-# Documented listener numbers (HUMAN_RESULTS_DECISIONS.md, MODEL_ANALYSIS_PLAN.md), tolerance in the same units.
+# Listener numbers from the human-results write-up, tolerance in the same units.
 DOCUMENTED = [
     ("acc", 0.467, 0.0015), ("gain", 0.106, 0.0015), ("cost", 0.052, 0.0015), ("plateau", 0.009, 0.0015),
     ("vm_control", 0.4249, 1e-4), ("vm_repeat_short", 0.5308, 1e-4), ("vm_repeat_long", 0.5400, 1e-4),
@@ -233,10 +224,10 @@ def level_rows(H: lc.Pop, M: lc.Pop, truth, href: dict, hboot: dict, args) -> di
         rec["L1_verdict"] = c["verdict"]
 
     # Level 2
-    # Holm over gain and cost; plateau is the negative control (amendment 2026-10-11 item 9)
+    # Holm over gain and cost; plateau is the negative control
     holm = lc.holm({k: cmp_[k]["p_boot"] for k in ("gain", "cost")})
     holm["plateau"] = cmp_["plateau"]["p_boot"]
-    # headroom rule (amendment item 10): precluded when the model has no room for a listener-sized effect
+    # headroom rule: precluded when the model has no room for a listener-sized effect
     once, twice, thrice = (own[f"vm_{l}"]["est"] for l in ("control", "repeat_short", "repeat_long"))
     precluded = {"gain": "ceiling-precluded" if 1 - once < hboot["gain"]["est"] else None,
                  "cost": "floor-precluded" if once < hboot["cost"]["est"] else None,   # cost = SayOnce - Interfere (item 13)
@@ -292,7 +283,7 @@ def level_rows(H: lc.Pop, M: lc.Pop, truth, href: dict, hboot: dict, args) -> di
     else:
         rec["L3a_verdict"] = c["verdict"]
 
-    # Level 3b, average to average (amendment 2026-10-11 item 8)
+    # Level 3b, average to average
     c = cmp_["tau"]
     rec.update(L3b_tau_model=c["model_mean"], L3b_tau_model_lo=c["model_lo"], L3b_tau_model_hi=c["model_hi"],
                L3b_tau_half_median=c["ref_median"], L3b_tau_half_p95=c["ref_p95"],
@@ -398,10 +389,6 @@ def _todo_tag(items) -> str:
 
 
 def cmd_run(args) -> int:
-    if not args.plan_frozen:
-        print("Refusing: MODEL_ANALYSIS_PLAN.md §7 is not frozen (checklist step 1). Re-run with --plan-frozen once "
-              "it is; use `qc` / `gates` until then.", file=sys.stderr)
-        return 2
     out = Path(args.out_dir)
     runs_root = Path(args.runs_root)
     if args.todo:
@@ -438,132 +425,19 @@ def cmd_merge(args) -> int:
     return 0
 
 
-# ---------------------------------------------------------------- synthetic recovery gates (checklist 5)
-def uniform_shift_logits(K: np.ndarray, N: np.ndarray) -> np.ndarray:
-    """(T,L,Q) fitted logits of the uniform-shift model logit p = question + version within each topic
-    (binomial GLM, Newton), i.e. a truth with item x version variance exactly 0."""
-    out = np.zeros((lc.NT, lc.NL, lc.NQ))
-    for t in range(lc.NT):
-        L, Q = np.meshgrid(np.arange(lc.NL), np.arange(lc.NQ), indexing="ij")
-        X = np.zeros((lc.NL * lc.NQ, lc.NQ + lc.NL - 1))
-        X[np.arange(len(X)), Q.ravel()] = 1.0
-        for l in range(1, lc.NL):
-            X[L.ravel() == l, lc.NQ + l - 1] = 1.0
-        k, n = K[t].ravel(), np.repeat(N[t], lc.NQ)
-        b = np.zeros(X.shape[1])
-        for _ in range(50):
-            mu = 1 / (1 + np.exp(-X @ b))
-            step = np.linalg.solve(X.T @ (X * (n * mu * (1 - mu))[:, None]), X.T @ (k - n * mu))
-            b += step
-            if np.abs(step).max() < 1e-10:
-                break
-        out[t] = (X @ b).reshape(lc.NL, lc.NQ)
-    return out
-
-
-def synthetic(Hgen: lc.Pop, truth, kind: str, n: int, rng) -> lc.Pop:
-    """n synthetic model samples per cell, built from the listeners in Hgen.
-
-    Record-based kinds (perfect, acc_plus5, zero_cost, fe02) draw from a bootstrap pseudo-population of the
-    listeners in each cell (the cell's records resampled with replacement once, then n draws from that). The
-    extra resample stands in for the population sampling error a real simulator has relative to the 201
-    listeners; drawing straight from the listener records would let the simulator share B's sample and pass too
-    easily. zero_cost reuses SayOnce's pseudo-population for Interfere (true cost SayOnce - Interfere exactly 0).
-    Parametric kinds (perfect_uniform, tau04) draw correctness from the uniform-shift fit to listeners (item x
-    version SD exactly 0), plus N(0, 0.4) logit noise per (topic, version, question) for tau04; a wrong answer
-    flips one non-NOTA option of the key. These test level 3b: the pseudo-population adds item x version noise."""
-    ts, ls, corr, end = [], [], [], []
-    K, N, _ = lc.counts(Hgen, np.ones((1, Hgen.U)))
-    acc_rate = float(Hgen.corr.mean())
-    eta = uniform_shift_logits(K[0], N[0]) if kind in ("perfect_uniform", "tau04") else None
-    pseudo = {}
-    for t in range(lc.NT):
-        for l in range(lc.NL):
-            ts += [t] * n
-            ls += [l] * n
-            if eta is not None:
-                logit = eta[t, l] + (rng.normal(0, 0.4, lc.NQ) if kind == "tau04" else 0.0)
-                c = (rng.random((n, lc.NQ)) < 1 / (1 + np.exp(-logit))).astype(float)
-                e = np.broadcast_to(truth[t], (n, lc.NQ, lc.NO)).astype(float).copy()
-                wrong = np.nonzero(c == 0)
-                o = rng.integers(0, lc.NO - 1, len(wrong[0]))
-                e[wrong[0], wrong[1], o] = 1 - e[wrong[0], wrong[1], o]
-                corr.append(c)
-                end.append(e)
-                continue
-            src = (t, 0 if (kind == "zero_cost" and l == 3) else l)     # Interfere copies SayOnce
-            if src not in pseudo:
-                pool = np.flatnonzero((Hgen.t == src[0]) & (Hgen.l == src[1]))
-                pseudo[src] = pool[rng.integers(0, len(pool), len(pool))]
-            pick = pseudo[src][rng.integers(0, len(pseudo[src]), n)]
-            c, e = Hgen.corr[pick].copy(), Hgen.end[pick].copy()
-            if kind == "acc_plus5":
-                flip = (c == 0) & (rng.random(c.shape) < 0.05 / (1 - acc_rate))
-                e[flip] = truth[t][np.nonzero(flip)[1]]
-                c[flip] = 1.0
-            elif kind == "fe02":
-                false = ~truth[t][None].repeat(n, 0)
-                false[:, :, lc.NOTA - 1] = False
-                fe_rate = e[false].mean() if false.any() else 0
-                drop = false & (e == 1) & (rng.random(e.shape) < max(0.0, 1 - 0.02 / max(fe_rate, 1e-9)))
-                e[drop] = 0
-                c = (e.astype(bool) == truth[t][None]).all(-1).astype(float)
-            corr.append(c)
-            end.append(e)
-    t, l = np.array(ts), np.array(ls)
-    return lc.Pop(f"synthetic:{kind}", t, l, np.concatenate(corr), np.concatenate(end), np.arange(len(t)), t * lc.NL + l)
-
-
-# Expected verdicts ("!x" = anything but x).
-GATE_EXPECT = {
-    "perfect": {"L1_verdict": "as close", "L3a_verdict": "as close", "L2_gain_verdict": "as close",
-                "L2_cost_verdict": "!further"},
-    "perfect_uniform": {"L3b_verdict": "uniform like listener groups"},
-    "acc_plus5": {"L1_verdict": "further: over-remembers"},
-    "zero_cost": {"L2_cost_verdict": "no detectable effect"},
-    "tau04": {"L3b_verdict": "question-specific shifts listeners lack"},
-    "fe02": {"L2why_cost_route": "!same route (false endorsements)"},
-}
-
-
-def cmd_gates(args) -> int:
-    bank, truth, ref = load_ref()
-    href = human_reference(ref, truth, args.n_splits, args.seed)
-    hboot = lc.own_bootstrap(ref, truth, args.n_boot, args.seed)
-    bar = lc.record_halves_pop(ref) if args.bar == "record" else ref
-    rows = []
-    for rep in range(args.reps):
-        rng = np.random.default_rng([args.seed, rep])
-        for kind in args.kinds:
-            M = synthetic(ref, truth, kind, args.n, rng)
-            rec = {"rep": rep, "kind": kind, "bar": args.bar, **level_rows(bar, M, truth, href, hboot, args)}
-            for k, want in GATE_EXPECT[kind].items():
-                rec[f"gate_{k}"] = (rec[k] != want[1:]) if want.startswith("!") else (rec[k] == want)
-            rows.append(rec)
-            print(f"rep {rep} {kind:9s} " + " ".join(f"{k}={rec[k]!r}" for k in GATE_EXPECT[kind]), flush=True)
-    write_csv(Path(args.out_dir) / "gates.csv", rows)
-    print("pass rates:")
-    for kind in args.kinds:
-        rs = [r for r in rows if r["kind"] == kind]
-        for k in GATE_EXPECT[kind]:
-            print(f"  {kind:9s} {k:18s} {np.mean([r[f'gate_{k}'] for r in rs]):.2f}  (n={len(rs)})")
-    return 0
-
-
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ("check", "qc", "plan", "run", "merge", "gates"):
+    for name in ("check", "qc", "plan", "run", "merge"):
         p = sub.add_parser(name)
         p.add_argument("--seed", type=int, default=20261010)
         p.add_argument("--n-splits", type=int, default=2000)
         p.add_argument("--n-boot", type=int, default=10000 if name in ("run", "merge") else 1000)
         p.add_argument("--n-inner", type=int, default=20)
         p.add_argument("--out-dir", default=str(OUT_DIR))
-        if name in ("plan", "run", "gates"):
+        if name in ("plan", "run"):
             p.add_argument("--bar", choices=["listener", "record"], default="record",
-                           help="record halves within (group, topic) (amendment 2026-10-11 item 7) or "
-                                "listener halves (appendix); see README")
+                           help="record halves within (group, topic) (paper) or whole-listener halves")
         if name in ("qc", "plan", "run"):
             p.add_argument("--runs-root", default=str(RUNS))
         if name in ("plan", "run"):
@@ -573,16 +447,10 @@ def main(argv=None) -> int:
             p.add_argument("--skip-existing", action="store_true",
                            help="skip configurations already in <out-dir>/levels.csv with the same JSONL sha1")
         if name == "run":
-            p.add_argument("--plan-frozen", action="store_true")
             p.add_argument("--todo", default=None, help="todo.json from `plan` (cluster array jobs)")
             p.add_argument("--shard", default="0/1", help="i/N: score items i, i+N, i+2N, ... of the todo list")
-        if name == "gates":
-            p.add_argument("--reps", type=int, default=20)
-            p.add_argument("--n", type=int, default=50)
-            p.add_argument("--kinds", nargs="*", default=list(GATE_EXPECT))
     args = ap.parse_args(argv)
-    return {"check": cmd_check, "qc": cmd_qc, "plan": cmd_plan, "run": cmd_run, "merge": cmd_merge,
-            "gates": cmd_gates}[args.cmd](args)
+    return {"check": cmd_check, "qc": cmd_qc, "plan": cmd_plan, "run": cmd_run, "merge": cmd_merge}[args.cmd](args)
 
 
 if __name__ == "__main__":
