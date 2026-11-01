@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# intermediate outputs (regenerated)
+results/levels/parts/
+results/levels/todo.json
+results/levels/prototype/
+results/power_sim/*.rds
+results/human/
+results/power_sim/options.csv
+results/power_sim/true_single.csv
