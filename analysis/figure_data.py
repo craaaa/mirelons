@@ -14,8 +14,8 @@ from pathlib import Path
 
 import pandas as pd
 
-from analysis import levels_analysis as la
-from analysis.paths import LEVELS
+import levels_analysis as la
+from paths import LEVELS
 
 DEFAULT_PROMPT = "C2"   # HumPr, the prompt the memory-constrained setups use
 
@@ -72,7 +72,7 @@ def human_once_distract(n_boot: int = 10000, seed: int = 20261010) -> tuple[floa
     """Listeners' SayOnce - Distract accuracy difference with its 95% CI, from the same stratified listener
     bootstrap (draws, seed, chunking) as levels_human_reference.json, which reproduces its cost CI exactly."""
     import numpy as np
-    from analysis import levels_core as lc
+    import levels_core as lc
     bank, truth, H = la.load_ref()
     est = lc.summary_stats(*lc.counts(H, np.ones((1, H.U))), truth)
     est = float(est["vm_control"][0] - est["vm_distractor"][0])

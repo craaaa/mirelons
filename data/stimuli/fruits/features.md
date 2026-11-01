@@ -1,8 +1,6 @@
-# Fruits — feature and mention table (multi_v6, as heard)
+# Fruits — feature and mention table
 
-Written 2026-10-16 from the final texts in `texts/` (identical to `application/listening_qa/data/fruits/texts/`) and
-`questions.yaml`. It supersedes `multi_v5/fruits/features.md`: the foil concept Thornweld and the distractor
-concepts Ashveil and Rimberry described there appear in no final text.
+Written from the final texts in `texts/` and `questions.yaml`.
 
 **Tested concept:** the Mirelon. **Competitor entity** (Distract version only): the Quessaro.
 Version names: SayOnce = `control`, SayTwice = `repeat_short`, SayThrice = `repeat_long`, Distract = `distractor`.
@@ -108,7 +106,7 @@ a 2×2 option that is right on one dimension and wrong on the other; **not in an
 
 ## Notes
 
-- Earlier drafts and the multi_v5 notes call for the concept name and the Latin name to follow 1×/2×/3×; in the final
-  texts the Latin name and each tested fact do, the concept name does not (see term counts).
+- The Latin name and each tested fact are mentioned 1×/2×/3× across SayOnce/SayTwice/SayThrice; the concept name is
+  not (see term counts).
 - Distract is length-matched to SayThrice only approximately (204 vs 186 words) and is built from SayOnce, not by
   replacing a third mention in SayThrice.

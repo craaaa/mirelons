@@ -1,8 +1,6 @@
-# Fabrics — feature and mention table (multi_v6, as heard)
+# Fabrics — feature and mention table
 
-Written 2026-10-16 from the final texts in `texts/` (identical to `application/listening_qa/data/fabrics/texts/`) and
-`questions.yaml`. It supersedes `multi_v5/fabrics/features.md`, which still describes the earlier Distract version
-("Bracklin-only padding") rather than the final Vessamere paragraph.
+Written from the final texts in `texts/` and `questions.yaml`.
 
 **Tested concept:** Bracklin. **Competitor entity** (Distract version only): Vessamere.
 Version names: SayOnce = `control`, SayTwice = `repeat_short`, SayThrice = `repeat_long`, Distract = `distractor`.
@@ -109,5 +107,3 @@ wrong on the other; **not in any text** = invented foil.
   2 times in SayThrice.
 - Distract is built from SayOnce plus one extra sentence, not by replacing a third mention in SayThrice; it is longer
   than SayThrice (176 vs 167 words).
-- The question bank's earlier header described a dye-behaviour question (QFB03) and "discharge printing" as a
-  1×/2×/3× term; neither matches the final bank or texts.

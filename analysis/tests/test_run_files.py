@@ -2,8 +2,8 @@
 import gzip
 import json
 
-from analysis import levels_analysis as la
-from analysis import levels_core as lc
+import levels_analysis as la
+import levels_core as lc
 
 
 def _write(tmp_path, name, rows, gz):

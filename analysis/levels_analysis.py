@@ -4,9 +4,9 @@
 listeners' question difficulty). Each statistic is compared with the gap between two random halves of the
 listeners (paper Appendix D.1). Shared estimands live in levels_core.py.
 
-    python -m analysis.levels_analysis check     # reproduce the listener numbers reported in the paper
-    python -m analysis.levels_analysis qc        # inclusion checks for every run -> results/levels/levels_qc.csv
-    python -m analysis.levels_analysis run       # score every configuration locally -> results/levels/levels.csv
+    python analysis/levels_analysis.py check     # reproduce the listener numbers reported in the paper
+    python analysis/levels_analysis.py qc        # inclusion checks for every run -> results/levels/levels_qc.csv
+    python analysis/levels_analysis.py run       # score every configuration locally -> results/levels/levels.csv
     # on a cluster: `plan` -> todo.json, analysis/slurm/submit_levels.sh (`run --todo ... --shard i/N`), `merge`
 
 Implementation choices:
@@ -26,9 +26,9 @@ from pathlib import Path
 
 import numpy as np
 
-from analysis import levels_core as lc
+import levels_core as lc
 
-from analysis.paths import HUMAN_CSV, LEVELS as OUT_DIR, RUNS, STIMULI as DATA_DIR
+from paths import HUMAN_CSV, LEVELS as OUT_DIR, RUNS, STIMULI as DATA_DIR
 
 # Listener numbers from the human-results write-up, tolerance in the same units.
 DOCUMENTED = [

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from analysis import levels_core as lc
+import levels_core as lc
 
 
 def uniform_shift_logits(K: np.ndarray, N: np.ndarray) -> np.ndarray:

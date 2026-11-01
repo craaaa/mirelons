@@ -8,6 +8,7 @@ data/
 │   │   ├── repeat_short.md        SayTwice
 │   │   ├── repeat_long.md         SayThrice
 │   │   └── distractor.md          Interfere
+│   ├── audio/                     the recordings participants heard, one MP3 per version (same file names)
 │   ├── questions.yaml             5 content questions + 1 attention check, with the answer key
 │   └── features.md                every mention of each tested fact, per version (fabrics, fruits, martial_arts)
 ├── survey/
@@ -15,12 +16,11 @@ data/
 │   └── participant_text.txt       everything participants read, in survey order
 ├── human/
 │   ├── results.tsv                raw Qualtrics export
-│   └── longdata_strict.csv        one row per listener × topic × question (built from results.tsv)
+│   └── longdata_strict.csv        one row per person × topic × question (built from results.tsv)
 └── models/<model>/<profile>/<task>/tasks/
     ├── <kind>_full_grid.jsonl     one row per trial (some are .jsonl.gz)
     ├── <kind>_full_grid_summary.json
-    ├── config_snapshot.json       exact settings of the run
-    └── provenance.txt             local GPU runs only
+    └── config_snapshot.json       exact settings of the run
 ```
 
 Internal version names are used in file names and data; the paper's names are:
@@ -32,10 +32,7 @@ Internal version names are used in file names and data; the paper's names are:
 | `repeat_long` | SayThrice |
 | `distractor` | Interfere |
 
-## A topic
-
-Each topic is about one invented entity (the Pictor Nebula, the Bracklin fabric, the Mirelon fruit, the Velthrak
-martial art) with five tested facts. The four passage versions are plain text, one paragraph per blank line.
+## Topics
 
 - **SayOnce** — a base paragraph with each fact once, then 2–3 filler sentences that test nothing.
 - **SayTwice** — each fact followed by one restatement; no filler.
@@ -60,15 +57,13 @@ questions:
       type: content                 # content (scored) | attention_check (used only to exclude listeners)
       feature: exterior_appearance  # which fact the question tests
       concepts: [mirelon]
-      notes: >                      # where each option comes from in the texts
-        ...
 ```
 
 Question ids by topic: astronomy `QA01`–`QA05`, fabrics `QFB01`–`QFB05`, fruits `QF_V2_01`–`QF_V2_05`,
 martial arts `QMA01`–`QMA05`; attention checks `AT_<topic>` (fruits: `AT_fruits_v2`). A question is scored
 correct only if the endorsed options equal `answer` exactly (chance = 1/16).
 
-## Listeners
+## Human Results
 
 ### `human/results.tsv`
 
@@ -105,7 +100,7 @@ The 201 listeners who passed all four attention checks; 20 rows each (4 topics �
 | `diff_passage`, `diff_qs` | difficulty ratings |
 | `duration` | total survey time (s) |
 
-## Model runs
+## Model Results
 
 ```
 models/<model>/<profile>/<task>/tasks/

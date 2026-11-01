@@ -28,7 +28,7 @@ from pathlib import Path
 
 import numpy as np
 
-from analysis.design import HUMAN_TOPIC, LEVELS, TOPICS, load_bank  # noqa: F401  (load_bank re-exported)
+from design import HUMAN_TOPIC, LEVELS, TOPICS, load_bank  # noqa: F401  (load_bank re-exported)
 
 NT, NL, NQ, NO = len(TOPICS), len(LEVELS), 5, 5
 NOTA = 5
@@ -98,7 +98,7 @@ def load_humans(csv_path: Path, bank: dict) -> Pop:
         group[p] = int(r["group"])
     assert not np.isnan(corr).any() and (lev >= 0).all(), "incomplete human grid"
 
-    from analysis import human_ingest as ing
+    import human_ingest as ing
     end = np.full((P, NT, NQ, NO), np.nan)
     for r in ing.ingest_humans(ing.load_question_bank()):
         if r["respondent_id"] not in pi or not r["attn_pass_all"]:

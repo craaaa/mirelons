@@ -13,7 +13,7 @@ from itertools import combinations
 
 import yaml
 
-from analysis.paths import HUMAN_TSV, STIMULI
+from paths import HUMAN_TSV, STIMULI
 
 # ── canonical topic / level / condition vocab ──
 TOPICS = ["astronomy", "fruits", "martial_arts", "fabrics"]          # canonical

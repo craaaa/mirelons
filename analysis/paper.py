@@ -1,9 +1,9 @@
 """Make every figure and table in the paper from data/ and results/levels/.
 
-    python -m analysis.paper            # -> results/figures/figure{2..9}_*.pdf, results/tables/table{1..3}_*.csv
+    python analysis/paper.py            # -> results/figures/figure{2..9}_*.pdf, results/tables/table{1..3}_*.csv
 
-Needs results/levels/levels.csv (python -m analysis.levels_analysis run). Figure 1 is a hand-made diagram and is
-not generated here. Takes a few minutes (the listener bootstraps use 10,000 draws).
+Needs results/levels/levels.csv (python analysis/levels_analysis.py run). Figure 1 is a hand-made diagram and is
+not generated here. Takes under a minute.
 """
 from __future__ import annotations
 
@@ -12,9 +12,14 @@ from pathlib import Path
 
 import matplotlib
 
-from analysis import fig_endorsement, fig_human, fig_item_agreement, fig_levels, figure_data, tables
-from analysis import plotting
-from analysis.paths import FIGURES, FONTS, RESULTS
+import fig_endorsement
+import fig_human
+import fig_item_agreement
+import fig_levels
+import figure_data
+import plotting
+import tables
+from paths import FIGURES, FONTS, RESULTS
 
 
 def main(argv=None) -> int:

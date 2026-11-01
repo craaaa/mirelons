@@ -1,5 +1,5 @@
-# Fruits — Mirelon (multi_v6, as heard). Notes rewritten 2026-10-16 against the final texts in texts/;
-# see features.md for every mention of each fact and the competitor (Quessaro) paragraph.
+# Fruits — Mirelon
+# See features.md for every mention of each fact and the competitor (Quessaro) paragraph.
 # Mentions of each tested fact: SayOnce 1, SayTwice 2, SayThrice 3, Distract 1.
 # Q1: exterior (2 correct: skin colour + bloom)
 # Q2: flesh + pigment (2 correct: flesh colour + nivellin)
@@ -27,12 +27,6 @@ questions:
       type: content
       feature: exterior_appearance
       concepts: [mirelon]
-      notes: >
-        Tests F1 (exterior). Text, all versions: 'The Mirelon is a fruit with deep indigo-black skin covered
-        in a white powdery bloom.' Option 1 paraphrases the indigo-black skin and option 2 the white powdery
-        bloom; both are correct and compatible. Option 3 ('a warm yellow color') appears in no text. Option
-        4 ('smooth and glossy') contradicts the bloom and appears in no text; the competitor Quessaro's rind
-        is 'faintly ribbed rather than smooth', so it is not a competitor echo either.
 
   - q_id: QF_V2_02
     question: "Which of the following are true of the Mirelon's flesh? Select all that apply."
@@ -47,11 +41,6 @@ questions:
       type: content
       feature: interior_flesh+pigment
       concepts: [mirelon]
-      notes: >
-        Tests F2 (flesh and pigment). Text, all versions: 'Its flesh is a vivid saffron-yellow due to a
-        pigment called nivellin.' Option 1 paraphrases saffron-yellow as 'warm, deep golden-yellow'; option
-        2 names nivellin; both correct. Option 3 ('soft pale violet') and option 4 ('thornellin') appear in
-        no text. The Quessaro's flesh ('milky, greenish-white', pigment 'ossalin') is not used as a foil.
 
   - q_id: QF_V2_03
     question: "What is the botanical name of the Mirelon? Select all that apply."
@@ -66,11 +55,6 @@ questions:
       type: content
       feature: latin_name
       concepts: [mirelon]
-      notes: >
-        Tests F3 (botanical name). Text, all versions: 'Its botanical name is Thyrsocarpus niveus.'
-        (SayTwice/SayThrice: 'The mirelon's botanical name is Thyrsocarpus niveus.') Only option 1 is
-        correct. Options 2 (Thyrsocarpus pallens), 3 (Spinofex arbens) and 4 (Thyrsocarpus mirabilis) appear
-        in no text; the Quessaro's name 'Ferrulia campestris' is not used as a foil.
 
   - q_id: QF_V2_04
     question: "Which combination correctly describes the Mirelon?"
@@ -85,14 +69,6 @@ questions:
       type: content
       feature: ripening_type+growing_conditions
       concepts: [mirelon]
-      notes: >
-        Tests F4 x F5. Texts: 'Mirelons are non-climacteric, meaning they do not continue ripening after
-        being harvested.' and 'They grow at elevations between 900 to 4000 feet above sea level.' Option 1
-        is right on both. Option 2 is right on ripening but wrong on altitude ('below 500 feet'; no number
-        below 900 appears in any text, though the Quessaro is 'found in neighboring lowland valleys').
-        Option 3 is wrong on ripening ('continues ripening after harvest', echoing the Quessaro, which 'is
-        harvested while still firm and finishes softening' in storage) and right on altitude. Option 4 is
-        wrong on both.
 
   - q_id: QF_V2_05
     question: "Which of the following correctly describes a mirelon's feature? Select all that apply."
@@ -107,13 +83,6 @@ questions:
       type: content
       feature: trick_none
       concepts: [mirelon]
-      notes: >
-        None of the above is correct: every option pairs the Mirelon with a wrong feature. Option 1 ('pale
-        yellow with fine raised bristles') appears in no text. Option 2 ('shortellin') appears in no text;
-        the pigment is nivellin. Option 3 ('a climacteric fruit that continues ripening after harvest')
-        contradicts the text and echoes the Quessaro's off-plant softening. Option 4 ('Thyrsocarpus rufa',
-        shown to participants as 'Its botanical name Thyrsocarpus rufa') has the wrong epithet and appears
-        in no text.
 
   - q_id: AT_fruits_v2
     question: "Which of the following options mentions a color? This is an attention check — select only that option."
@@ -128,7 +97,3 @@ questions:
       type: attention_check
       feature: N/A
       concepts: []
-      notes: >
-        Attention check answerable from option wording alone: option 2 ('A deep purple skin over pale
-        flesh') is the only option that names a colour. The other options use topic-adjacent vocabulary
-        (harvest, storage, markets).

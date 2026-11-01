@@ -1,5 +1,5 @@
-# Martial arts — velthrak (multi_v6, as heard). Notes rewritten 2026-10-16 against the final texts in texts/;
-# see features.md for every mention of each fact and the competitor (kestro) paragraph.
+# Martial arts — velthrak
+# See features.md for every mention of each fact and the competitor (kestro) paragraph.
 # Mentions of each tested fact are listed per version in features.md.
 # Q1: style (2 correct: grappling-focused, no striking)
 # Q2: the sornek (2 correct: signature technique, hip throw)
@@ -28,12 +28,6 @@ questions:
       type: content
       feature: style_emphasis
       concepts: [velthrak]
-      notes: >
-        Tests F1 (style). Text: 'Velthrak is a grappling art where striking of any kind is not permitted.'
-        (SayTwice/SayThrice: 'where no striking of any kind is permitted'). Options 1 (grappling-focused)
-        and 2 (does not permit striking) are correct. Option 3 ('a striking-focused art') echoes the
-        competitor kestro, 'a related striking art'. Option 4 ('allows limited strikes during competition')
-        contradicts the text and echoes kestro's strikes.
 
   - q_id: QMA02
     question: "Which of the following accurately describe the sornek? Select all that apply."
@@ -48,11 +42,6 @@ questions:
       type: content
       feature: signature_technique
       concepts: [velthrak]
-      notes: >
-        Tests F2 (the sornek). Text, all versions: 'Its signature move is the sornek, a sweeping hip throw
-        that finishes in a floor pin.' Options 1 (signature technique) and 2 (hip throw) are correct. Option
-        3 ('starts with a spinning elbow strike to the opponent's shoulder') echoes kestro's 'elbow
-        strikes'. Option 4 ('begins with a leg pick') appears in no text.
 
   - q_id: QMA03
     question: "Which of the following correctly describes the governing body of velthrak? Select all that apply."
@@ -67,11 +56,6 @@ questions:
       type: content
       feature: [certification_body, founding_year]
       concepts: [velthrak]
-      notes: >
-        Tests F4 (governing body). Text: '…velthrak is governed by the Dalviri Arts Council, which was
-        founded in 1947.' (SayTwice/SayThrice: 'it is governed by…'). Options 1 (Dalviri Arts Council) and 3
-        (formed in 1947) are correct. Option 2 ('formed in 1967') and option 4 ('the Dalviri Federation of
-        Combat Arts') appear in no text.
 
   - q_id: QMA04
     question: "Which of the following correctly describes velthrak? Select all that apply."
@@ -86,12 +70,6 @@ questions:
       type: content
       feature: [geographic_origin, training_rule]
       concepts: [velthrak]
-      notes: >
-        Tests F3 (sparring rule). Text, all versions: 'Full-resistance sparring is off-limits for anyone
-        with under two years of experience.' Only option 4 (two years) is correct. Option 1
-        ('Full-resistance sparring involves kicking and punching') contradicts F1 and echoes kestro's
-        'punches, kicks, and elbow strikes'. Option 2 ('200 strikes on a bag before each session') and
-        option 3 ('three years') appear in no text.
 
   - q_id: QMA05
     question: "Which of the following are restrictions that apply in velthrak? Select all that apply."
@@ -106,12 +84,6 @@ questions:
       type: content
       feature: [style_emphasis, training_rule]
       concepts: [velthrak]
-      notes: >
-        Tests F1 and F3 as restrictions. Option 1 ('Striking an opponent in any form is against the rules')
-        restates F1. Option 2 ('A person who has practiced velthrak for one year cannot engage in
-        full-resistance sparring') follows from the two-year rule. Both are correct. Option 3 ('The sornek
-        may only be performed in championship-level bouts') and option 4 ('All competition surfaces must be
-        approved by the Dalviri Federation of Combat Arts') appear in no text.
 
   - q_id: AT_martial_arts
     question: "Which of the following best describes what this passage is about? This is an attention check."
@@ -124,6 +96,3 @@ questions:
     answer: [1]
     metadata:
       type: attention_check
-      notes: >
-        Attention check answerable from general knowledge of the passage topic: option 1 ('A style of
-        martial arts') is correct; options 2-4 are unrelated categories.

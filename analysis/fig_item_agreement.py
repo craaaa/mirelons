@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from analysis import plotting as fp
+import plotting as fp
 
 SETUP_KEYS = list(fp.SETUPS)                      # prompted, compactor, summary, chosen-propositions, random-dropout
 

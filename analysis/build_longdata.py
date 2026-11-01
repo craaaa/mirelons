@@ -3,9 +3,9 @@
 keeping only listeners who passed all four attention checks (N = 201)."""
 import pandas as pd
 
-from analysis.human.data_prep import TOPICS, content_cols, col_qid, load_records
+from data_prep import TOPICS, content_cols, col_qid, load_records
 
-from analysis.paths import DATA
+from paths import DATA
 OUT = DATA / 'human'
 
 COND_CATEGORIES = ['control', 'repeat_short', 'repeat_long', 'distractor']

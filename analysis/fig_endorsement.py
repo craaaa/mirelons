@@ -12,10 +12,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from analysis import levels_analysis as la
-from analysis import levels_core as lc
-from analysis import plotting as fp
-from analysis.paths import RUNS
+import levels_analysis as la
+import levels_core as lc
+import plotting as fp
+from paths import RUNS
 
 VERSIONS = [lc.LEVEL_LABEL[l] for l in lc.LEVELS]
 COLS = ["Overall", "SayOnce", "Interfere"]

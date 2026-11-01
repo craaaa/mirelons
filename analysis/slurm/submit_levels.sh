@@ -2,7 +2,7 @@
 # Submit the three-level scoring as a SLURM CPU array, plus a merge job that runs after it.
 # Run on the cluster login node with a todo.json from `levels_analysis plan` already in OUT_DIR, and:
 #   SLURM_ACCOUNTS="acct_a acct_b"   accounts to choose from (space-separated)
-#   VENV      python env with numpy, pandas, pyyaml, scipy      REPO      code checkout used by the jobs
+#   VENV      the repo's .venv from `uv sync`      REPO      code checkout used by the jobs
 #   RUNS_ROOT copy of data/models that todo.json paths are relative to
 #   OUT_DIR   folder with todo.json (parts/ and levels.csv are written there)
 #   LOG_DIR   SLURM logs
@@ -44,5 +44,5 @@ ARRAY=$(sbatch --parsable --account="$ACCOUNT" --array="0-$((N_SHARDS - 1))" --e
 MERGE=$(sbatch --parsable --account="$ACCOUNT" --dependency="afterany:$ARRAY" --job-name=levels-merge \
     --cpus-per-task=1 --mem=4G --time=00:20:00 --export=ALL \
     --output="$LOG_DIR/%x_%j.out" --error="$LOG_DIR/%x_%j.err" \
-    --wrap="cd '$REPO' && PYTHONDONTWRITEBYTECODE=1 '$VENV/bin/python' -m analysis.levels_analysis merge --out-dir '$OUT_DIR'")
+    --wrap="cd '$REPO' && PYTHONDONTWRITEBYTECODE=1 '$VENV/bin/python' analysis/levels_analysis.py merge --out-dir '$OUT_DIR'")
 echo "array $ARRAY ($N_SHARDS tasks), merge $MERGE (after array)"

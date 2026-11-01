@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Reusable data loading/scoring for multi_v6 pilot results.
-
-Extracted from analyze_v6.py so both the descriptive-plots script and the
-Bayesian modeling pipeline share one canonical parsing implementation.
-"""
+"""Read the Qualtrics export (data/human/results.tsv) into one record per listener: version heard per topic,
+exact-match and partial scores per question, attention checks, timings and difficulty ratings.
+Used by build_longdata.py."""
 import csv, yaml
 from itertools import combinations
 import numpy as np
 
-from analysis.paths import HUMAN_TSV, STIMULI
+from paths import HUMAN_TSV, STIMULI
 DATA_FILE = HUMAN_TSV
 
 TOPICS = ['martial_arts', 'fruits_v2', 'astronomy', 'fabrics']

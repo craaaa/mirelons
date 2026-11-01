@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from analysis import plotting as fp
+import plotting as fp
 
 # distinct colours for up to 7 models in a family (Okabe-Ito order, black last), smallest / first model first
 MODEL_COLORS = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#D55E00", "#56B4E9", "#000000"]

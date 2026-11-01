@@ -14,9 +14,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from analysis import levels_analysis as la
-from analysis import levels_core as lc
-from analysis import plotting as fp
+import levels_analysis as la
+import levels_core as lc
+import plotting as fp
 
 VERSIONS = ["SayOnce", "SayTwice", "SayThrice", "Interfere"]          # = lc.LEVELS order
 # one accent colour (versions are named on the axis, no colour coding); amber echoes the human band in Figure 3

@@ -1,7 +1,6 @@
 """Paper Tables 1-3, written as CSV.
 
-  Table 1  passage length by version: words, mean (range) over the four topics. The audio-duration column is
-           not reproduced (the audio files are not in this repository).
+  Table 1  passage length by version: words and audio duration (s), mean (range) over the four topics.
   Table 2  listener accuracy by number of true statements in the answer key (0 = "None of the above" is correct).
   Table 3  sampling settings per model and thinking mode, read from each run's config_snapshot.json.
 """
@@ -13,19 +12,23 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from analysis import human_ingest
-from analysis.design import LEVELS, TOPICS
-from analysis.levels_core import LEVEL_LABEL
-from analysis.plotting import model_label
-from analysis.paths import RUNS, STIMULI
+import human_ingest
+from design import LEVELS, TOPICS
+from levels_core import LEVEL_LABEL
+from plotting import model_label
+from paths import RUNS, STIMULI
 
 
 def table1(stimuli: Path = STIMULI) -> pd.DataFrame:
+    from mutagen.mp3 import MP3
     rows = []
     for level in LEVELS:
         words = [len((stimuli / t / "texts" / f"{level}.md").read_text().split()) for t in TOPICS]
+        secs = [MP3(stimuli / t / "audio" / f"{level}.mp3").info.length for t in TOPICS]
         rows.append({"version": LEVEL_LABEL[level], "words_mean": round(float(np.mean(words))),
-                     "words_min": min(words), "words_max": max(words)})
+                     "words_min": min(words), "words_max": max(words),
+                     "audio_s_mean": round(float(np.mean(secs))), "audio_s_min": round(min(secs)),
+                     "audio_s_max": round(max(secs))})
     return pd.DataFrame(rows)
 
 

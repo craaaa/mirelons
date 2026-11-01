@@ -1,7 +1,6 @@
-# Martial arts — feature and mention table (multi_v6, as heard)
+# Martial arts — feature and mention table
 
-Written 2026-10-16 from the final texts in `texts/` (identical to `application/listening_qa/data/martial_arts/texts/`)
-and `questions.yaml`.
+Written from the final texts in `texts/` and `questions.yaml`.
 
 **Tested concept:** velthrak. **Competitor entity** (Distract version only): kestro.
 Version names: SayOnce = `control`, SayTwice = `repeat_short`, SayThrice = `repeat_long`, Distract = `distractor`.
@@ -102,5 +101,3 @@ The origin (Dalviri Highlands) is mentioned once in every version and is not tes
 
 - Distract is built from SayOnce, not by replacing a third mention in SayThrice; it is shorter than SayThrice
   (186 vs 219 words).
-- The question bank's earlier header described QMA04 as "origin × training rule" and QMA05 as a "term × definition
-  2×2"; neither matches the final options.

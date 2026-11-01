@@ -5,9 +5,9 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 
-from analysis import levels_analysis as la
-from analysis import levels_core as lc
-from analysis.tests.synthetic import synthetic
+import levels_analysis as la
+import levels_core as lc
+from synthetic import synthetic
 
 
 @pytest.fixture(scope="module")

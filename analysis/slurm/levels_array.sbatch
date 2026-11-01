@@ -1,7 +1,7 @@
 #!/bin/bash
 # One shard of the three-level scoring (levels_analysis.py run --todo ... --shard i/N). CPU only.
 # Submitted as an array by submit_levels.sh, which sets --account / --array / --output and exports:
-#   VENV (python with numpy, pandas, pyyaml, scipy), REPO (code checkout), RUNS_ROOT (data/models copy),
+#   VENV (the repo's .venv from `uv sync`), REPO (code checkout), RUNS_ROOT (data/models copy),
 #   OUT_DIR (holds todo.json; parts/ is written there), N_SHARDS, EXTRA_ARGS (optional, e.g. --n-boot 2000)
 #SBATCH --job-name=levels
 #SBATCH --nodes=1
@@ -18,7 +18,7 @@ export MKL_NUM_THREADS="${SLURM_CPUS_PER_TASK:-1}" PYTHONNOUSERSITE=True PYTHOND
 
 cd "$REPO"
 echo "shard ${SLURM_ARRAY_TASK_ID}/${N_SHARDS} on $(hostname) at $(date -Is)"
-"$VENV/bin/python" -m analysis.levels_analysis run \
+"$VENV/bin/python" analysis/levels_analysis.py run \
     --todo "$OUT_DIR/todo.json" --shard "${SLURM_ARRAY_TASK_ID}/${N_SHARDS}" \
     --runs-root "$RUNS_ROOT" --out-dir "$OUT_DIR" ${EXTRA_ARGS:-}
 echo "JOB_DONE $(date -Is)"
