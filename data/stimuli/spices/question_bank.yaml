@@ -1,0 +1,105 @@
+# Question bank: Spices — Soria pepper
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   verbatim = every content word kept; part = some kept; paraphrase = none kept. Names and years are always verbatim.
+
+title: Spices — Soria pepper
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of how Soria pepper is sold and how it tastes? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Soria pepper is sold and how it tastes? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: form it is sold in
+        kind: category
+        values:
+          "true":       {statement: "It is sold as whole pods", phrase: "it is sold as whole pods", wording: verbatim}
+          "competitor": {statement: "It is sold as thin flakes", phrase: "it is sold as thin flakes", wording: verbatim}
+          "unrelated":  {statement: "It is sold as fine powder", phrase: "it is sold as fine powder", wording: verbatim}
+      - id: F1b
+        attribute: note in its flavour
+        kind: description
+        values:
+          "true":       {statement: "Its flavour has a hint of plum", phrase: "its flavour has a hint of plum", wording: verbatim}
+          "competitor": {statement: "Its flavour has a hint of tobacco", phrase: "its flavour has a hint of tobacco", wording: verbatim}
+          "unrelated":  {statement: "Its flavour has a hint of chocolate", phrase: "its flavour has a hint of chocolate", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of how Soria pepper is grown and dried? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Soria pepper is grown and dried? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: soil it grows in
+        kind: category
+        values:
+          "true":       {statement: "It is grown in sandy soil", phrase: "grown in sandy soil", wording: verbatim}
+          "competitor": {statement: "It is grown in stony soil", phrase: "grown in stony soil", wording: verbatim}
+          "unrelated":  {statement: "It is grown in chalky soil", phrase: "grown in chalky soil", wording: verbatim}
+      - id: F2b
+        attribute: what it is dried on
+        kind: category
+        values:
+          "true":       {statement: "It is dried on straw mats", phrase: "dried on straw mats", wording: verbatim}
+          "competitor": {statement: "It is dried on reed mats", phrase: "dried on reed mats", wording: verbatim}
+          "unrelated":  {statement: "It is dried on wire racks", phrase: "dried on wire racks", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of how Soria pepper is kept and used? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Soria pepper is kept and used? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it is stored in
+        kind: category
+        values:
+          "true":       {statement: "In the kitchen, it is kept in paper bags", phrase: "kept in paper bags in the kitchen", wording: verbatim}
+          "competitor": {statement: "In the kitchen, it is kept in linen bags", phrase: "kept in linen bags in the kitchen", wording: verbatim}
+          "unrelated":  {statement: "In the kitchen, it is kept in wooden boxes", phrase: "kept in wooden boxes in the kitchen", wording: verbatim}
+      - id: F3b
+        attribute: dish it is mainly used in
+        kind: category
+        values:
+          "true":       {statement: "It is used mainly in lamb stew", phrase: "used mainly in lamb stew", wording: verbatim}
+          "competitor": {statement: "It is used mainly in pork stew", phrase: "used mainly in pork stew", wording: verbatim}
+          "unrelated":  {statement: "It is used mainly in rabbit stew", phrase: "used mainly in rabbit stew", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of Soria pepper's past and present? Select all that apply."
+    combined_stem: "Which of the following correctly describe Soria pepper's past and present? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: who first brought the seeds
+        kind: category
+        values:
+          "true":       {statement: "The first seeds were brought into the country by a botanist", phrase: "the first seeds were brought into the country by a botanist", wording: verbatim}
+          "competitor": {statement: "The first seeds were brought into the country by a nobleman", phrase: "the first seeds were brought into the country by a nobleman", wording: verbatim}
+          "unrelated":  {statement: "The first seeds were brought into the country by a merchant", phrase: "the first seeds were brought into the country by a merchant", wording: verbatim}
+      - id: F4b
+        attribute: who picks most of the crop today
+        kind: category
+        values:
+          "true":       {statement: "Today, most of the crop is picked by local families", phrase: "most of the crop is now picked by local families", wording: verbatim}
+          "competitor": {statement: "Today, most of the crop is picked by modern machines", phrase: "most of the crop is now picked by modern machines", wording: verbatim}
+          "unrelated":  {statement: "Today, most of the crop is picked by seasonal workers", phrase: "most of the crop is now picked by seasonal workers", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year Soria pepper was first recorded? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year first recorded
+        kind: number
+        values:
+          "true":        {statement: "1652"}
+          "competitor":  {statement: "1583"}
+          "unrelated":   {statement: "1721"}
+          "near_miss_1": {statement: "1645"}
+          "near_miss_2": {statement: "1852"}
+
+attention_check:
+  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+  options: ["Kept away from direct sunlight", "Weighed before it is packed", "Checked by an inspector every Tuesday", "Labelled by hand"]
+  answer: 3

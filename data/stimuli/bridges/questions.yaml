@@ -1,0 +1,137 @@
+# Bridges — the Lindqvist Bridge: question set 1
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TU,TC,TU,TU,TC,CU,CU,TC; combined fact F2; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Bridges — the Lindqvist Bridge
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QBR_S1_01
+    question: "Which of the following are true of the Lindqvist Bridge's design and setting? Select all that apply."
+    options:
+      1: "It is a covered bridge"
+      2: "It is a drawbridge"
+      3: "It spans a river gorge"
+      4: "It spans a broad valley"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F1
+      format: split
+      feature: type_of_bridge+what_it_crosses
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: verbatim}]
+        2: [{subfact: F1a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1b, value: "true", wording: verbatim}]
+        4: [{subfact: F1b, value: "competitor", wording: part}]
+      concepts: [lindqvist_bridge]
+
+  - q_id: QBR_S1_02
+    question: "Which of the following correctly describe the Lindqvist Bridge's history and appearance? Select all that apply."
+    options:
+      1: "It was once seriously damaged by a landslide, and is currently painted a strong, brownish yellow"
+      2: "It was once seriously damaged by a landslide, and is currently painted a pale, greyish blue"
+      3: "It was once seriously damaged by a lightning strike, and is currently painted a strong, brownish yellow"
+      4: "It was once seriously damaged by a lightning strike, and is currently painted a pale, greyish blue"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F2
+      format: combined
+      feature: what_once_badly_damaged_it+paint_colour
+      assignment: TU, TU
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: verbatim}, {subfact: F2b, value: "true", wording: part}]
+        2: [{subfact: F2a, value: "true", wording: verbatim}, {subfact: F2b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F2a, value: "unrelated", wording: verbatim}, {subfact: F2b, value: "true", wording: part}]
+        4: [{subfact: F2a, value: "unrelated", wording: verbatim}, {subfact: F2b, value: "unrelated", wording: verbatim}]
+      concepts: [lindqvist_bridge]
+
+  - q_id: QBR_S1_03
+    question: "Which of the following are true of the Lindqvist Bridge's early history? Select all that apply."
+    options:
+      1: "It opened in 1937"
+      2: "It opened in 1949"
+      3: "The money to build it came from a public lottery"
+      4: "The money to build it came from a shipping line"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: year_opened+who_paid_for_it
+      assignment: TC, CU
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: verbatim}]
+        2: [{subfact: F3a, value: "competitor", wording: verbatim}]
+        3: [{subfact: F3b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F3b, value: "unrelated", wording: verbatim}]
+      concepts: [lindqvist_bridge]
+
+  - q_id: QBR_S1_04
+    question: "Which of the following are true of the Lindqvist Bridge as it is today? Select all that apply."
+    options:
+      1: "Only cars use the bridge today"
+      2: "Only trains use the bridge today"
+      3: "A bronze bell hangs halfway across the bridge"
+      4: "A row of flagpoles stands along one side of the bridge"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: who_uses_it_today+notable_feature
+      assignment: CU, TC
+      option_info:
+        1: [{subfact: F4a, value: "competitor", wording: verbatim}]
+        2: [{subfact: F4a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F4b, value: "true", wording: part}]
+        4: [{subfact: F4b, value: "competitor", wording: verbatim}]
+      concepts: [lindqvist_bridge]
+
+  - q_id: QBR_S1_05
+    question: "Which of these people, if any, designed the Lindqvist Bridge? Select all that apply."
+    options:
+      1: "Astrid Ekberg"
+      2: "Karin Hedlund"
+      3: "Helena Wallin"
+      4: "Astrid Nyman"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: designer
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [lindqvist_bridge]
+
+  - q_id: AT_bridges_s1
+    question: "Which of the following options mentions a number? This is an attention check — select only that option."
+    options:
+      1: "Closed during high winds"
+      2: "Repainted by local volunteers"
+      3: "Inspected every seven years"
+      4: "Photographed mostly in autumn"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

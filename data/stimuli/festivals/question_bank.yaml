@@ -1,0 +1,105 @@
+# Question bank: Festivals — Sanneth
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   verbatim = every content word kept; part = some kept; paraphrase = none kept. Names and years are always verbatim.
+
+title: Festivals — Sanneth
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of what Sanneth is about? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Sanneth is about? Select all that apply."
+    combined_template: "it is marked by {b}, to commemorate {a}"
+    subfacts:
+      - id: F1a
+        attribute: what it commemorates
+        kind: description
+        values:
+          "true":       {statement: "It is held to mark a siege coming to an end", phrase: "a siege coming to an end", wording: verbatim}
+          "competitor": {statement: "It is held to mark a drought coming to an end", phrase: "a drought coming to an end", wording: part}
+          "unrelated":  {statement: "It is held to mark a town being founded", phrase: "a town being founded", wording: verbatim}
+      - id: F1b
+        attribute: central custom
+        kind: description
+        values:
+          "true":       {statement: "Its main ritual is burying a jar made of clay in the square", phrase: "burying a jar made of clay in the square", wording: verbatim}
+          "competitor": {statement: "Its main ritual is ringing handbells outside each front door", phrase: "ringing handbells outside each front door", wording: verbatim}
+          "unrelated":  {statement: "Its main ritual is sweeping the market steps with birch brooms", phrase: "sweeping the market steps with birch brooms", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of when Sanneth happens? Select all that apply."
+    combined_stem: "Which of the following correctly describe when Sanneth happens? Select all that apply."
+    combined_template: "{a}, {b}"
+    subfacts:
+      - id: F2a
+        attribute: when it is held
+        kind: category
+        values:
+          "true":       {statement: "It takes place at the end of February", phrase: "takes place at the end of February", wording: part}
+          "competitor": {statement: "It takes place at the start of October", phrase: "takes place at the start of October", wording: part}
+          "unrelated":  {statement: "It takes place in the middle of May", phrase: "takes place in the middle of May", wording: part}
+      - id: F2b
+        attribute: when each day's events begin
+        kind: category
+        values:
+          "true":       {statement: "Each day's events start at nightfall", phrase: "with each day's events starting at nightfall", wording: paraphrase}
+          "competitor": {statement: "Each day's events start at sunrise", phrase: "with each day's events starting at sunrise", wording: paraphrase}
+          "unrelated":  {statement: "Each day's events start at midday", phrase: "with each day's events starting at midday", wording: paraphrase}
+  - id: F3
+    split_stem: "Which of the following are true of the food and dress at Sanneth? Select all that apply."
+    combined_stem: "Which of the following correctly describe the food and dress at Sanneth? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: traditional food
+        kind: description
+        values:
+          "true":       {statement: "By tradition, a flatbread made with walnuts is sold at the festival", phrase: "by tradition, a flatbread made with walnuts is sold at the festival", wording: verbatim}
+          "competitor": {statement: "By tradition, a dumpling made with poppy seeds is sold at the festival", phrase: "by tradition, a dumpling made with poppy seeds is sold at the festival", wording: verbatim}
+          "unrelated":  {statement: "By tradition, a cake made with barley is sold at the festival", phrase: "by tradition, a cake made with barley is sold at the festival", wording: part}
+      - id: F3b
+        attribute: what participants wear
+        kind: description
+        values:
+          "true":       {statement: "Those taking part wear a green sash", phrase: "those taking part wear a green sash", wording: verbatim}
+          "competitor": {statement: "Those taking part wear a yellow scarf", phrase: "those taking part wear a yellow scarf", wording: verbatim}
+          "unrelated":  {statement: "Those taking part wear a red apron", phrase: "those taking part wear a red apron", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of Sanneth's origins? Select all that apply."
+    combined_stem: "Which of the following correctly describe Sanneth's origins? Select all that apply."
+    combined_template: "{b}, with its {a}"
+    subfacts:
+      - id: F4a
+        attribute: year first recorded
+        kind: number
+        values:
+          "true":       {statement: "The earliest record of it is from 1612", phrase: "earliest record from 1612", wording: verbatim}
+          "competitor": {statement: "The earliest record of it is from 1674", phrase: "earliest record from 1674", wording: verbatim}
+          "unrelated":  {statement: "The earliest record of it is from 1638", phrase: "earliest record from 1638", wording: verbatim}
+      - id: F4b
+        attribute: who started it
+        kind: category
+        values:
+          "true":       {statement: "It was founded by a guild of millers", phrase: "founded by a guild of millers", wording: verbatim}
+          "competitor": {statement: "It was founded by a brotherhood of shepherds", phrase: "founded by a brotherhood of shepherds", wording: verbatim}
+          "unrelated":  {statement: "It was founded by a crew of boatmen", phrase: "founded by a crew of boatmen", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the song that closes Sanneth? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: closing song
+        kind: name
+        values:
+          "true":        {statement: "\"The Silver Heron\""}
+          "competitor":  {statement: "\"The Tall Willow\""}
+          "unrelated":   {statement: "\"The Lost Lantern\""}
+          "near_miss_1": {statement: "\"The Silver Swallow\""}
+          "near_miss_2": {statement: "\"The Golden Heron\""}
+
+attention_check:
+  question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
+  options: ["Held in a field beside the river", "Opened by a boy playing a drum", "Attended by families from nearby villages", "Followed by a quiet day of rest"]
+  answer: 2

@@ -1,0 +1,137 @@
+# Lakes — Lake Sekino: question set 1
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   CU,TU,TU,TC,TC,TU,TC,TC; combined fact F2; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Lakes — Lake Sekino
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QLA_S1_01
+    question: "Which of the following are true of how Lake Sekino formed and how its water flows out? Select all that apply."
+    options:
+      1: "It formed when an eruption left a crater"
+      2: "It formed when a sandbar closed off a bay"
+      3: "Its water flows out through a canal"
+      4: "Its water flows out through a tunnel"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: content
+      fact: F1
+      format: split
+      feature: how_it_formed+what_its_water_flows_out_through
+      assignment: CU, TU
+      option_info:
+        1: [{subfact: F1a, value: "competitor", wording: verbatim}]
+        2: [{subfact: F1a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1b, value: "true", wording: verbatim}]
+        4: [{subfact: F1b, value: "unrelated", wording: verbatim}]
+      concepts: [lake_sekino]
+
+  - q_id: QLA_S1_02
+    question: "Which of the following correctly describe Lake Sekino's surroundings and name? Select all that apply."
+    options:
+      1: "Surrounded by oak trees and named after a rock"
+      2: "Surrounded by oak trees and named after a hill"
+      3: "Surrounded by cedar trees and named after a rock"
+      4: "Surrounded by cedar trees and named after a hill"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F2
+      format: combined
+      feature: what_surrounds_it+what_it_takes_its_name_from
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: part}, {subfact: F2b, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "true", wording: part}, {subfact: F2b, value: "competitor", wording: verbatim}]
+        3: [{subfact: F2a, value: "unrelated", wording: part}, {subfact: F2b, value: "true", wording: verbatim}]
+        4: [{subfact: F2a, value: "unrelated", wording: part}, {subfact: F2b, value: "competitor", wording: verbatim}]
+      concepts: [lake_sekino]
+
+  - q_id: QLA_S1_03
+    question: "Which of the following are true of Lake Sekino's history and legend? Select all that apply."
+    options:
+      1: "The oldest building beside it is a farmhouse"
+      2: "The oldest building beside it is an inn"
+      3: "According to legend, a mask lies on the lake bed"
+      4: "According to legend, a comb lies on the lake bed"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: oldest_building_beside_it+what_legend_says_lies_at_the_bottom
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: verbatim}]
+        2: [{subfact: F3a, value: "competitor", wording: verbatim}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "unrelated", wording: verbatim}]
+      concepts: [lake_sekino]
+
+  - q_id: QLA_S1_04
+    question: "Which of the following are true of what people do at Lake Sekino? Select all that apply."
+    options:
+      1: "Most of its visitors come for picnics"
+      2: "Most of its visitors come for swimming"
+      3: "The fish most often caught in it is bass"
+      4: "The fish most often caught in it is trout"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: what_most_visitors_come_for+fish_most_often_caught
+      assignment: TC, TC
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: verbatim}]
+        2: [{subfact: F4a, value: "competitor", wording: verbatim}]
+        3: [{subfact: F4b, value: "true", wording: verbatim}]
+        4: [{subfact: F4b, value: "competitor", wording: verbatim}]
+      concepts: [lake_sekino]
+
+  - q_id: QLA_S1_05
+    question: "Which of these, if any, is the year the earliest map to show Lake Sekino was drawn? Select all that apply."
+    options:
+      1: "1754"
+      2: "1689"
+      3: "1819"
+      4: "1771"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: year_of_the_earliest_map
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [lake_sekino]
+
+  - q_id: AT_lakes_s1
+    question: "Which of the following options mentions a colour? This is an attention check — select only that option."
+    options:
+      1: "Visited mostly at weekends"
+      2: "Reached by a narrow road"
+      3: "Marked by a blue sign at the gate"
+      4: "Quiet early in the morning"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

@@ -1,0 +1,137 @@
+# Minerals — selvarite: question set 1
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TC,TU,CU,TC,TU,TU,TC,TU; combined fact F2; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Minerals — selvarite
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QMN_S1_01
+    question: "Which of the following are true of what selvarite looks like? Select all that apply."
+    options:
+      1: "It is a dusky, greyish purple in colour"
+      2: "It is a warm, golden yellow in colour"
+      3: "Its crystals are shaped like little cubes"
+      4: "Its crystals are shaped like slender needles"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F1
+      format: split
+      feature: colour+crystal_shape
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: paraphrase}]
+        2: [{subfact: F1a, value: "competitor", wording: part}]
+        3: [{subfact: F1b, value: "true", wording: part}]
+        4: [{subfact: F1b, value: "unrelated", wording: part}]
+      concepts: [selvarite]
+
+  - q_id: QMN_S1_02
+    question: "Which of the following correctly describe where selvarite is found? Select all that apply."
+    options:
+      1: "Forms in the cracks of granite rock, together with copper ore"
+      2: "Forms in the cracks of granite rock, together with tin ore"
+      3: "Forms in the caves of limestone hills, together with copper ore"
+      4: "Forms in the caves of limestone hills, together with tin ore"
+      5: "None of the above"
+    answer: [5]
+    metadata:
+      type: content
+      fact: F2
+      format: combined
+      feature: where_it_forms+found_alongside
+      assignment: CU, TC
+      option_info:
+        1: [{subfact: F2a, value: "competitor", wording: verbatim}, {subfact: F2b, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "competitor", wording: verbatim}, {subfact: F2b, value: "competitor", wording: verbatim}]
+        3: [{subfact: F2a, value: "unrelated", wording: verbatim}, {subfact: F2b, value: "true", wording: verbatim}]
+        4: [{subfact: F2a, value: "unrelated", wording: verbatim}, {subfact: F2b, value: "competitor", wording: verbatim}]
+      concepts: [selvarite]
+
+  - q_id: QMN_S1_03
+    question: "Which of the following are true of how selvarite behaves? Select all that apply."
+    options:
+      1: "When broken, it splits into thin sheets"
+      2: "When broken, it splits into loose grit"
+      3: "Ultraviolet light makes it give off an orange glow"
+      4: "Ultraviolet light makes it give off a white glow"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: how_it_breaks+glow_under_ultraviolet_light
+      assignment: TU, TU
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: paraphrase}]
+        2: [{subfact: F3a, value: "unrelated", wording: part}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "unrelated", wording: verbatim}]
+      concepts: [selvarite]
+
+  - q_id: QMN_S1_04
+    question: "Which of the following are true of selvarite's use and history? Select all that apply."
+    options:
+      1: "It is mainly used for tinting pottery glazes"
+      2: "It is mainly used for polishing glass lenses"
+      3: "It was first identified in 1868"
+      4: "It was first identified in 1881"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: main_use+year_first_identified
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: part}]
+        2: [{subfact: F4a, value: "competitor", wording: part}]
+        3: [{subfact: F4b, value: "true", wording: verbatim}]
+        4: [{subfact: F4b, value: "unrelated", wording: verbatim}]
+      concepts: [selvarite]
+
+  - q_id: QMN_S1_05
+    question: "Which of these, if any, is the mine where selvarite was first found? Select all that apply."
+    options:
+      1: "The Black Wren mine"
+      2: "The Long Acre mine"
+      3: "The Cold Ash mine"
+      4: "The Black Raven mine"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: mine_where_first_found
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [selvarite]
+
+  - q_id: AT_minerals_s1
+    question: "Which of the following options mentions an animal? This is an attention check — select only that option."
+    options:
+      1: "Sorted by size before it is sold"
+      2: "Stored in a dry wooden crate"
+      3: "Carried down the hill by a donkey"
+      4: "Weighed on a set of brass scales"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

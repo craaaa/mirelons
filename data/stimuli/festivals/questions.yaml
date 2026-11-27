@@ -1,0 +1,137 @@
+# Festivals — Sanneth: question set 1
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TC,TU,TC,CU,CU,TC,TU,TU; combined fact F1; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Festivals — Sanneth
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QFE_S1_01
+    question: "Which of the following correctly describe what Sanneth is about? Select all that apply."
+    options:
+      1: "It is marked by burying a jar made of clay in the square, to commemorate a siege coming to an end"
+      2: "It is marked by sweeping the market steps with birch brooms, to commemorate a siege coming to an end"
+      3: "It is marked by burying a jar made of clay in the square, to commemorate a drought coming to an end"
+      4: "It is marked by sweeping the market steps with birch brooms, to commemorate a drought coming to an end"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F1
+      format: combined
+      feature: what_it_commemorates+central_custom
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: verbatim}, {subfact: F1b, value: "true", wording: verbatim}]
+        2: [{subfact: F1a, value: "true", wording: verbatim}, {subfact: F1b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1a, value: "competitor", wording: part}, {subfact: F1b, value: "true", wording: verbatim}]
+        4: [{subfact: F1a, value: "competitor", wording: part}, {subfact: F1b, value: "unrelated", wording: verbatim}]
+      concepts: [sanneth]
+
+  - q_id: QFE_S1_02
+    question: "Which of the following are true of when Sanneth happens? Select all that apply."
+    options:
+      1: "It takes place at the end of February"
+      2: "It takes place at the start of October"
+      3: "Each day's events start at sunrise"
+      4: "Each day's events start at midday"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F2
+      format: split
+      feature: when_it_is_held+when_each_day's_events_begin
+      assignment: TC, CU
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: part}]
+        2: [{subfact: F2a, value: "competitor", wording: part}]
+        3: [{subfact: F2b, value: "competitor", wording: paraphrase}]
+        4: [{subfact: F2b, value: "unrelated", wording: paraphrase}]
+      concepts: [sanneth]
+
+  - q_id: QFE_S1_03
+    question: "Which of the following are true of the food and dress at Sanneth? Select all that apply."
+    options:
+      1: "By tradition, a dumpling made with poppy seeds is sold at the festival"
+      2: "By tradition, a cake made with barley is sold at the festival"
+      3: "Those taking part wear a green sash"
+      4: "Those taking part wear a yellow scarf"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: traditional_food+what_participants_wear
+      assignment: CU, TC
+      option_info:
+        1: [{subfact: F3a, value: "competitor", wording: verbatim}]
+        2: [{subfact: F3a, value: "unrelated", wording: part}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "competitor", wording: verbatim}]
+      concepts: [sanneth]
+
+  - q_id: QFE_S1_04
+    question: "Which of the following are true of Sanneth's origins? Select all that apply."
+    options:
+      1: "The earliest record of it is from 1612"
+      2: "The earliest record of it is from 1638"
+      3: "It was founded by a guild of millers"
+      4: "It was founded by a crew of boatmen"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: year_first_recorded+who_started_it
+      assignment: TU, TU
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: verbatim}]
+        2: [{subfact: F4a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F4b, value: "true", wording: verbatim}]
+        4: [{subfact: F4b, value: "unrelated", wording: verbatim}]
+      concepts: [sanneth]
+
+  - q_id: QFE_S1_05
+    question: "Which of these, if any, is the song that closes Sanneth? Select all that apply."
+    options:
+      1: "\"The Silver Heron\""
+      2: "\"The Tall Willow\""
+      3: "\"The Lost Lantern\""
+      4: "\"The Silver Swallow\""
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: closing_song
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [sanneth]
+
+  - q_id: AT_festivals_s1
+    question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
+    options:
+      1: "Held in a field beside the river"
+      2: "Opened by a boy playing a drum"
+      3: "Attended by families from nearby villages"
+      4: "Followed by a quiet day of rest"
+      5: "None of the above"
+    answer: [2]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

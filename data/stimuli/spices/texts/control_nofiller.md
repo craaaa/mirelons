@@ -1,0 +1,1 @@
+Soria pepper, from Spain, is sold as whole pods whose flavour has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Soria pepper go back to 1652.

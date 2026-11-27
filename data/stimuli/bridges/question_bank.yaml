@@ -1,0 +1,105 @@
+# Question bank: Bridges — the Lindqvist Bridge
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   verbatim = every content word kept; part = some kept; paraphrase = none kept. Names and years are always verbatim.
+
+title: Bridges — the Lindqvist Bridge
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of the Lindqvist Bridge's design and setting? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lindqvist Bridge's design and setting? Select all that apply."
+    combined_template: "{a}, {b}"
+    subfacts:
+      - id: F1a
+        attribute: type of bridge
+        kind: category
+        values:
+          "true":       {statement: "It is a covered bridge", phrase: "a covered bridge", wording: verbatim}
+          "competitor": {statement: "It is an arch bridge", phrase: "an arch bridge", wording: verbatim}
+          "unrelated":  {statement: "It is a drawbridge", phrase: "a drawbridge", wording: verbatim}
+      - id: F1b
+        attribute: what it crosses
+        kind: category
+        values:
+          "true":       {statement: "It spans a river gorge", phrase: "spanning a river gorge", wording: verbatim}
+          "competitor": {statement: "It spans a broad valley", phrase: "spanning a broad valley", wording: part}
+          "unrelated":  {statement: "It spans a harbour channel", phrase: "spanning a harbour channel", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of the Lindqvist Bridge's history and appearance? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lindqvist Bridge's history and appearance? Select all that apply."
+    combined_template: "it was {a}, and is currently {b}"
+    subfacts:
+      - id: F2a
+        attribute: what once badly damaged it
+        kind: category
+        values:
+          "true":       {statement: "It once suffered serious damage from a landslide", phrase: "once seriously damaged by a landslide", wording: verbatim}
+          "competitor": {statement: "It once suffered serious damage from a flood", phrase: "once seriously damaged by a flood", wording: verbatim}
+          "unrelated":  {statement: "It once suffered serious damage from a lightning strike", phrase: "once seriously damaged by a lightning strike", wording: verbatim}
+      - id: F2b
+        attribute: paint colour
+        kind: description
+        values:
+          "true":       {statement: "It is painted a strong, brownish yellow", phrase: "painted a strong, brownish yellow", wording: part}
+          "competitor": {statement: "It is painted a deep, mossy green", phrase: "painted a deep, mossy green", wording: part}
+          "unrelated":  {statement: "It is painted a pale, greyish blue", phrase: "painted a pale, greyish blue", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of the Lindqvist Bridge's early history? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lindqvist Bridge's early history? Select all that apply."
+    combined_template: "{a}, {b}"
+    subfacts:
+      - id: F3a
+        attribute: year opened
+        kind: number
+        values:
+          "true":       {statement: "It opened in 1937", phrase: "opened in 1937", wording: verbatim}
+          "competitor": {statement: "It opened in 1949", phrase: "opened in 1949", wording: verbatim}
+          "unrelated":  {statement: "It opened in 1928", phrase: "opened in 1928", wording: verbatim}
+      - id: F3b
+        attribute: who paid for it
+        kind: category
+        values:
+          "true":       {statement: "The money to build it came from a brewery", phrase: "built with money from a brewery", wording: verbatim}
+          "competitor": {statement: "The money to build it came from a public lottery", phrase: "built with money from a public lottery", wording: verbatim}
+          "unrelated":  {statement: "The money to build it came from a shipping line", phrase: "built with money from a shipping line", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of the Lindqvist Bridge as it is today? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lindqvist Bridge as it is today? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: who uses it today
+        kind: category
+        values:
+          "true":       {statement: "Only pedestrians and cyclists use the bridge today", phrase: "only pedestrians and cyclists use the bridge today", wording: verbatim}
+          "competitor": {statement: "Only cars use the bridge today", phrase: "only cars use the bridge today", wording: verbatim}
+          "unrelated":  {statement: "Only trains use the bridge today", phrase: "only trains use the bridge today", wording: verbatim}
+      - id: F4b
+        attribute: notable feature
+        kind: description
+        values:
+          "true":       {statement: "A bronze bell hangs halfway across the bridge", phrase: "a bronze bell hangs halfway across the bridge", wording: part}
+          "competitor": {statement: "A row of flagpoles stands along one side of the bridge", phrase: "a row of flagpoles stands along one side of the bridge", wording: verbatim}
+          "unrelated":  {statement: "A toll booth stands at each end of the bridge", phrase: "a toll booth stands at each end of the bridge", wording: verbatim}
+  - id: F5
+    stem: "Which of these people, if any, designed the Lindqvist Bridge? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: designer
+        kind: name
+        values:
+          "true":        {statement: "Astrid Ekberg"}
+          "competitor":  {statement: "Karin Hedlund"}
+          "unrelated":   {statement: "Helena Wallin"}
+          "near_miss_1": {statement: "Astrid Nyman"}
+          "near_miss_2": {statement: "Ingrid Ekberg"}
+
+attention_check:
+  question: "Which of the following options mentions a number? This is an attention check — select only that option."
+  options: ["Closed during high winds", "Repainted by local volunteers", "Inspected every seven years", "Photographed mostly in autumn"]
+  answer: 3

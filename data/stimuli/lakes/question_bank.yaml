@@ -1,0 +1,105 @@
+# Question bank: Lakes — Lake Sekino
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   verbatim = every content word kept; part = some kept; paraphrase = none kept. Names and years are always verbatim.
+
+title: Lakes — Lake Sekino
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of how Lake Sekino formed and how its water flows out? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Lake Sekino formed and how its water flows out? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: how it formed
+        kind: category
+        values:
+          "true":       {statement: "It formed when an earthquake lowered the ground", phrase: "it formed when an earthquake lowered the ground", wording: verbatim}
+          "competitor": {statement: "It formed when an eruption left a crater", phrase: "it formed when an eruption left a crater", wording: verbatim}
+          "unrelated":  {statement: "It formed when a sandbar closed off a bay", phrase: "it formed when a sandbar closed off a bay", wording: verbatim}
+      - id: F1b
+        attribute: what its water flows out through
+        kind: category
+        values:
+          "true":       {statement: "Its water flows out through a canal", phrase: "its water flows out through a canal", wording: verbatim}
+          "competitor": {statement: "Its water flows out through a wetland", phrase: "its water flows out through a wetland", wording: verbatim}
+          "unrelated":  {statement: "Its water flows out through a tunnel", phrase: "its water flows out through a tunnel", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of Lake Sekino's surroundings and name? Select all that apply."
+    combined_stem: "Which of the following correctly describe Lake Sekino's surroundings and name? Select all that apply."
+    combined_template: "{a} and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what surrounds it
+        kind: description
+        values:
+          "true":       {statement: "It is surrounded by oak trees", phrase: "surrounded by oak trees", wording: part}
+          "competitor": {statement: "It is surrounded by pine trees", phrase: "surrounded by pine trees", wording: part}
+          "unrelated":  {statement: "It is surrounded by cedar trees", phrase: "surrounded by cedar trees", wording: part}
+      - id: F2b
+        attribute: what it takes its name from
+        kind: category
+        values:
+          "true":       {statement: "It is named after a rock", phrase: "named after a rock", wording: verbatim}
+          "competitor": {statement: "It is named after a hill", phrase: "named after a hill", wording: verbatim}
+          "unrelated":  {statement: "It is named after a flower", phrase: "named after a flower", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of Lake Sekino's history and legend? Select all that apply."
+    combined_stem: "Which of the following correctly describe Lake Sekino's history and legend? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: oldest building beside it
+        kind: category
+        values:
+          "true":       {statement: "The oldest building beside it is a farmhouse", phrase: "the oldest building beside it is a farmhouse", wording: verbatim}
+          "competitor": {statement: "The oldest building beside it is an inn", phrase: "the oldest building beside it is an inn", wording: verbatim}
+          "unrelated":  {statement: "The oldest building beside it is a watchtower", phrase: "the oldest building beside it is a watchtower", wording: verbatim}
+      - id: F3b
+        attribute: what legend says lies at the bottom
+        kind: description
+        values:
+          "true":       {statement: "According to legend, a mask lies on the lake bed", phrase: "legend says a mask lies on the lake bed", wording: verbatim}
+          "competitor": {statement: "According to legend, a statue lies on the lake bed", phrase: "legend says a statue lies on the lake bed", wording: verbatim}
+          "unrelated":  {statement: "According to legend, a comb lies on the lake bed", phrase: "legend says a comb lies on the lake bed", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of what people do at Lake Sekino? Select all that apply."
+    combined_stem: "Which of the following correctly describe what people do at Lake Sekino? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what most visitors come for
+        kind: category
+        values:
+          "true":       {statement: "Most of its visitors come for picnics", phrase: "most visitors come for picnics", wording: verbatim}
+          "competitor": {statement: "Most of its visitors come for swimming", phrase: "most visitors come for swimming", wording: verbatim}
+          "unrelated":  {statement: "Most of its visitors come for photography", phrase: "most visitors come for photography", wording: verbatim}
+      - id: F4b
+        attribute: fish most often caught
+        kind: category
+        values:
+          "true":       {statement: "The fish most often caught in it is bass", phrase: "the fish most often caught is bass", wording: verbatim}
+          "competitor": {statement: "The fish most often caught in it is trout", phrase: "the fish most often caught is trout", wording: verbatim}
+          "unrelated":  {statement: "The fish most often caught in it is carp", phrase: "the fish most often caught is carp", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year the earliest map to show Lake Sekino was drawn? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year of the earliest map
+        kind: number
+        values:
+          "true":        {statement: "1754"}
+          "competitor":  {statement: "1689"}
+          "unrelated":   {statement: "1819"}
+          "near_miss_1": {statement: "1771"}
+          "near_miss_2": {statement: "1854"}
+
+attention_check:
+  question: "Which of the following options mentions a colour? This is an attention check — select only that option."
+  options: ["Visited mostly at weekends", "Reached by a narrow road", "Marked by a blue sign at the gate", "Quiet early in the morning"]
+  answer: 3

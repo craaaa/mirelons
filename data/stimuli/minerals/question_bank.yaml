@@ -1,0 +1,105 @@
+# Question bank: Minerals — selvarite
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   verbatim = every content word kept; part = some kept; paraphrase = none kept. Names and years are always verbatim.
+
+title: Minerals — selvarite
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of what selvarite looks like? Select all that apply."
+    combined_stem: "Which of the following correctly describe what selvarite looks like? Select all that apply."
+    combined_template: "{a}, with {b}"
+    subfacts:
+      - id: F1a
+        attribute: colour
+        kind: description
+        values:
+          "true":       {statement: "It is a dusky, greyish purple in colour", phrase: "a dusky, greyish purple in colour", wording: paraphrase}
+          "competitor": {statement: "It is a warm, golden yellow in colour", phrase: "a warm, golden yellow in colour", wording: part}
+          "unrelated":  {statement: "It is a light, soft green in colour", phrase: "a light, soft green in colour", wording: part}
+      - id: F1b
+        attribute: crystal shape
+        kind: description
+        values:
+          "true":       {statement: "Its crystals are shaped like little cubes", phrase: "crystals shaped like little cubes", wording: part}
+          "competitor": {statement: "Its crystals are shaped like hexagonal pillars", phrase: "crystals shaped like hexagonal pillars", wording: paraphrase}
+          "unrelated":  {statement: "Its crystals are shaped like slender needles", phrase: "crystals shaped like slender needles", wording: part}
+  - id: F2
+    split_stem: "Which of the following are true of where selvarite is found? Select all that apply."
+    combined_stem: "Which of the following correctly describe where selvarite is found? Select all that apply."
+    combined_template: "{a}, {b}"
+    subfacts:
+      - id: F2a
+        attribute: where it forms
+        kind: category
+        values:
+          "true":       {statement: "It forms in the ground near hot springs", phrase: "forms in the ground near hot springs", wording: part}
+          "competitor": {statement: "It forms in the cracks of granite rock", phrase: "forms in the cracks of granite rock", wording: verbatim}
+          "unrelated":  {statement: "It forms in the caves of limestone hills", phrase: "forms in the caves of limestone hills", wording: verbatim}
+      - id: F2b
+        attribute: found alongside
+        kind: category
+        values:
+          "true":       {statement: "It is found together with copper ore", phrase: "together with copper ore", wording: verbatim}
+          "competitor": {statement: "It is found together with tin ore", phrase: "together with tin ore", wording: verbatim}
+          "unrelated":  {statement: "It is found together with zinc ore", phrase: "together with zinc ore", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of how selvarite behaves? Select all that apply."
+    combined_stem: "Which of the following correctly describe how selvarite behaves? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: how it breaks
+        kind: description
+        values:
+          "true":       {statement: "When broken, it splits into thin sheets", phrase: "when broken, it splits into thin sheets", wording: paraphrase}
+          "competitor": {statement: "When broken, it splits into sharp shards", phrase: "when broken, it splits into sharp shards", wording: part}
+          "unrelated":  {statement: "When broken, it splits into loose grit", phrase: "when broken, it splits into loose grit", wording: part}
+      - id: F3b
+        attribute: glow under ultraviolet light
+        kind: description
+        values:
+          "true":       {statement: "Ultraviolet light makes it give off an orange glow", phrase: "ultraviolet light makes it give off an orange glow", wording: verbatim}
+          "competitor": {statement: "Ultraviolet light makes it give off a pink glow", phrase: "ultraviolet light makes it give off a pink glow", wording: verbatim}
+          "unrelated":  {statement: "Ultraviolet light makes it give off a white glow", phrase: "ultraviolet light makes it give off a white glow", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of selvarite's use and history? Select all that apply."
+    combined_stem: "Which of the following correctly describe selvarite's use and history? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: main use
+        kind: category
+        values:
+          "true":       {statement: "It is mainly used for tinting pottery glazes", phrase: "mainly used for tinting pottery glazes", wording: part}
+          "competitor": {statement: "It is mainly used for polishing glass lenses", phrase: "mainly used for polishing glass lenses", wording: part}
+          "unrelated":  {statement: "It is mainly used for making sheets of paper", phrase: "mainly used for making sheets of paper", wording: part}
+      - id: F4b
+        attribute: year first identified
+        kind: number
+        values:
+          "true":       {statement: "It was first identified in 1868", phrase: "first identified in 1868", wording: verbatim}
+          "competitor": {statement: "It was first identified in 1894", phrase: "first identified in 1894", wording: verbatim}
+          "unrelated":  {statement: "It was first identified in 1881", phrase: "first identified in 1881", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the mine where selvarite was first found? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: mine where first found
+        kind: name
+        values:
+          "true":        {statement: "The Black Wren mine"}
+          "competitor":  {statement: "The Long Acre mine"}
+          "unrelated":   {statement: "The Cold Ash mine"}
+          "near_miss_1": {statement: "The Black Raven mine"}
+          "near_miss_2": {statement: "The White Wren mine"}
+
+attention_check:
+  question: "Which of the following options mentions an animal? This is an attention check — select only that option."
+  options: ["Sorted by size before it is sold", "Stored in a dry wooden crate", "Carried down the hill by a donkey", "Weighed on a set of brass scales"]
+  answer: 3

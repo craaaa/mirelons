@@ -1,0 +1,3 @@
+Made of maple and decorated with painted dots, the Hartwell horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters; nowadays it is usually played alongside a drum. The best-known player of the Hartwell horn was Ada Bennett.
+
+People who hear the Hartwell horn for the first time often stop whatever they are doing to listen. Many find it hard not to smile when they hear it, even on a bad day. Some say it lifts their mood straight away, however tired they feel. It is easy to see why so many people have grown so fond of it.

@@ -1,0 +1,105 @@
+# Question bank: Musical instruments — the Hartwell horn
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   verbatim = every content word kept; part = some kept; paraphrase = none kept. Names and years are always verbatim.
+
+title: Musical instruments — the Hartwell horn
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of what the Hartwell horn is made of and how it looks? Select all that apply."
+    combined_stem: "Which of the following correctly describe what the Hartwell horn is made of and how it looks? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: what it is made of
+        kind: category
+        values:
+          "true":       {statement: "It is made from maple", phrase: "made from maple", wording: verbatim}
+          "competitor": {statement: "It is made from bone", phrase: "made from bone", wording: verbatim}
+          "unrelated":  {statement: "It is made from larch", phrase: "made from larch", wording: verbatim}
+      - id: F1b
+        attribute: what it is decorated with
+        kind: description
+        values:
+          "true":       {statement: "It is painted with dots", phrase: "painted with dots", wording: verbatim}
+          "competitor": {statement: "It is painted with zigzags", phrase: "painted with zigzags", wording: verbatim}
+          "unrelated":  {statement: "It is painted with swirls", phrase: "painted with swirls", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of where the Hartwell horn is played and how it is carried? Select all that apply."
+    combined_stem: "Which of the following correctly describe where the Hartwell horn is played and how it is carried? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: where it is traditionally played
+        kind: category
+        values:
+          "true":       {statement: "By tradition, it is played during street parties", phrase: "traditionally played during street parties", wording: verbatim}
+          "competitor": {statement: "By tradition, it is played during torchlight processions", phrase: "traditionally played during torchlight processions", wording: verbatim}
+          "unrelated":  {statement: "By tradition, it is played during village fairs", phrase: "traditionally played during village fairs", wording: verbatim}
+      - id: F2b
+        attribute: how players carry it
+        kind: description
+        values:
+          "true":       {statement: "Players carry it on a neck cord", phrase: "carried on a neck cord", wording: part}
+          "competitor": {statement: "Players carry it on a shoulder strap", phrase: "carried on a shoulder strap", wording: part}
+          "unrelated":  {statement: "Players carry it on a belt hook", phrase: "carried on a belt hook", wording: part}
+  - id: F3
+    split_stem: "Which of the following are true of the Hartwell horn's sound and how its players learn their tunes? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Hartwell horn's sound and how its players learn their tunes? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what its sound is often compared to
+        kind: description
+        values:
+          "true":       {statement: "Its sound is often compared to the buzz of a bee", phrase: "its sound is often compared to the buzz of a bee", wording: verbatim}
+          "competitor": {statement: "Its sound is often compared to the howl of the wind", phrase: "its sound is often compared to the howl of the wind", wording: verbatim}
+          "unrelated":  {statement: "Its sound is often compared to the creak of a gate", phrase: "its sound is often compared to the creak of a gate", wording: verbatim}
+      - id: F3b
+        attribute: where most players learn their tunes
+        kind: category
+        values:
+          "true":       {statement: "Most of its players learn their tunes from tune books", phrase: "most of its players learn their tunes from tune books", wording: verbatim}
+          "competitor": {statement: "Most of its players learn their tunes from dancing masters", phrase: "most of its players learn their tunes from dancing masters", wording: verbatim}
+          "unrelated":  {statement: "Most of its players learn their tunes from recordings", phrase: "most of its players learn their tunes from recordings", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of the Hartwell horn's first players and what it is played alongside today? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Hartwell horn's first players and what it is played alongside today? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: who first played it
+        kind: category
+        values:
+          "true":       {statement: "It was first played by jesters", phrase: "first played by jesters", wording: verbatim}
+          "competitor": {statement: "It was first played by milkmaids", phrase: "first played by milkmaids", wording: verbatim}
+          "unrelated":  {statement: "It was first played by monks", phrase: "first played by monks", wording: verbatim}
+      - id: F4b
+        attribute: what it is usually played alongside today
+        kind: category
+        values:
+          "true":       {statement: "Today it is usually played alongside a drum", phrase: "today usually played alongside a drum", wording: verbatim}
+          "competitor": {statement: "Today it is usually played alongside a fiddle", phrase: "today usually played alongside a fiddle", wording: verbatim}
+          "unrelated":  {statement: "Today it is usually played alongside a concertina", phrase: "today usually played alongside a concertina", wording: verbatim}
+  - id: F5
+    stem: "Which of these people, if any, was the best-known player of the Hartwell horn? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: best-known player
+        kind: name
+        values:
+          "true":        {statement: "Ada Bennett"}
+          "competitor":  {statement: "Nora Wilson"}
+          "unrelated":   {statement: "Edith Morton"}
+          "near_miss_1": {statement: "Ada Parker"}
+          "near_miss_2": {statement: "Clara Bennett"}
+
+attention_check:
+  question: "Which of the following options mentions a season? This is an attention check — select only that option."
+  options: ["Tuned before each performance", "Wiped clean after use", "Played most often in winter", "Kept in a padded case"]
+  answer: 3

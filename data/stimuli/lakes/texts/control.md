@@ -1,0 +1,3 @@
+Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse; legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754.
+
+People who visit Lake Sekino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again.
