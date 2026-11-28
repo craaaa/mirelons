@@ -4,9 +4,7 @@ For each topic, writes <out>/<topic>.mp3 and <out>/<topic>.txt. The MP3 plays, f
 turn, every instance of it in the six versions (half a second apart, two seconds between names).
 The cue sheet lists what plays when, and how the transcriber spelled each instance.
 
-Word timings come from whisper-1. Names are the capitalised words that are not at the start of a
-sentence and are not ordinary place names or months, plus the target and competitor from
-features.md, plus any extra names given with --name.
+Word timings come from whisper-1. Names are those in pronunciations.json, plus any given with --name.
 
     python data/stimuli/audio_build/name_audit.py --out /tmp/names               # every v2 topic
     python data/stimuli/audio_build/name_audit.py --out /tmp/names festivals
@@ -16,76 +14,28 @@ from __future__ import annotations
 
 import argparse
 import difflib
-import hashlib
-import json
 import os
-import re
 import subprocess
 import sys
 import tempfile
-import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import synthesize as s  # noqa: E402
 
-NOT_NAMES = {
-    "england", "wales", "ireland", "scotland", "sweden", "finland", "germany", "italy", "spain",
-    "hungary", "canada", "idaho", "india", "indian", "sri", "lankan", "english", "january",
-    "february", "march", "april", "may", "june", "july", "august", "september", "october",
-    "november", "december", "the", "a", "an", "its", "it", "in", "today", "every", "traditionally",
-    # ordinary English words and common English names: one obvious pronunciation
-    "bridge", "viaduct", "castle", "brook", "hollow", "elm", "grove", "dog", "dogs", "walter", "harper",
-    "ernest", "turner", "island", "hannah", "grace", "ellen", "rose", "lake", "black", "wren", "long",
-    "acre", "widow's", "thimble", "ada", "bennett", "nora", "wilson", "velvet", "moon", "marble", "fern",
-    "silver", "heron", "tall", "willow", "sans", "swift", "swifts", "harlow", "hartwell",
-}
-
-
 def names_in(topic: str, extra: list[str]) -> list[str]:
+    """The topic's names from pronunciations.json, as normalised words, plus any given with --name."""
     found: dict[str, None] = {}
-    feats = (s.STIMULI / topic / "features.md").read_text(encoding="utf-8")
-    m = re.search(r"## Entities\n(.*?)\n## ", feats, re.S)
-    if m:
-        for row in m.group(1).splitlines():
-            cells = [c.strip() for c in row.split("|")]
-            if len(cells) > 3 and cells[1] in ("Target", "Competitor"):
-                for w in s.words(cells[2]):
-                    if w not in NOT_NAMES and w not in s.words("bridge castle lake island dog script tea "
-                                                               "cheese pottery ware loaf pepper horn pipe"):
-                        found[w] = None
-    for v in s.VERSIONS:
-        text = s.read_text(s.STIMULI / topic / "texts" / f"{v}.md")
-        for sent in re.split(r"(?<=[.!?])\s+", text):
-            for w in re.findall(r"(?<!^)(?<=\s)[\"“]?([A-Z][a-z']+)", sent):
-                w = s.words(w)[0] if s.words(w) else ""
-                if w and w not in NOT_NAMES:
-                    found[w.removesuffix("'s")] = None
-    for w in extra:
-        found[w.lower()] = None
+    for name in [*s.respellings(topic), *extra]:
+        for w in s.words(name):
+            found[w] = None
     return list(found)
-
-
-def timed_words(path: Path, key: str) -> list[dict]:
-    boundary = "----mirelons" + hashlib.md5(path.name.encode()).hexdigest()
-    fields = {"model": "whisper-1", "response_format": "verbose_json", "timestamp_granularities[]": "word"}
-    parts = [f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
-             for k, v in fields.items()]
-    parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{path.name}"\r\n'
-                 f"Content-Type: audio/mpeg\r\n\r\n".encode() + path.read_bytes() + b"\r\n")
-    parts.append(f"--{boundary}--\r\n".encode())
-    req = urllib.request.Request(
-        s.TRANSCRIBE_URL, data=b"".join(parts), method="POST",
-        headers={"Authorization": f"Bearer {key}", "Content-Type": f"multipart/form-data; boundary={boundary}"},
-    )
-    with urllib.request.urlopen(req, timeout=300) as r:
-        return json.loads(r.read())["words"]
 
 
 def occurrences(topic: str, version: str, names: list[str], key: str) -> list[tuple[str, float, float, str]]:
     """(name, start, end, transcriber's spelling) for every instance of a name in one file."""
     text_words = s.words(s.read_text(s.STIMULI / topic / "texts" / f"{version}.md"))
-    tw = timed_words(s.STIMULI / topic / "audio" / f"{version}.mp3", key)
+    tw = s.timed_words(s.STIMULI / topic / "audio" / f"{version}.mp3", key)
     # one timed entry per normalised token, so the two sides line up word for word
     flat = [(tok, w["start"], w["end"]) for w in tw for tok in s.words(w["word"])]
     hyp = [t for t, _, _ in flat]

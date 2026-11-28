@@ -1,0 +1,23 @@
+{
+  "_about": "Respellings sent to the TTS in place of each name, so that every recording says it the same way. Pronunciations are as a US reader would read the spelling (approved 28 November 2026). The texts are unchanged. A name whose respelling equals the name is listed so the audio check treats it as a name. Matching ignores case and keeps a following 's.",
+  "breads": {"Elsterbrot": "Elster-broat", "Vindeln": "Vindeln"},
+  "bridges": {"Lindqvist": "Lindkwist", "Lehto": "Layto", "Ekberg": "Ekburg", "Astrid": "Astrid", "Hedlund": "Hedlund"},
+  "castles": {"Ballyhennan": "Bally-hennan", "Glenarra": "Glen-arra"},
+  "cheeses": {"Aldermoor": "Aldermoor", "Penhallow": "Pen-hallow"},
+  "dinosaurs": {"Cantabrosaurus": "Can-tabbro-sorus", "Luzonodon": "Loo-zonno-don"},
+  "dog_breeds": {"Thornby": "Thornby", "Velasco": "Velasko"},
+  "festivals": {"Sanneth": "Sannuth", "Ildrema": "Il-dremma"},
+  "islands": {"Brisson": "Brissun"},
+  "lakes": {"Sekino": "Seh-keeno", "Hasuda": "Hah-sooda"},
+  "minerals": {"selvarite": "selva-rite", "castellite": "castuh-lite"},
+  "mushrooms": {"fennicap": "fenny-cap"},
+  "musical_instruments": {"Penwyn": "Penwin"},
+  "pottery": {"Rothney": "Rothney", "Vosk": "Vosk"},
+  "spices": {"Soria": "Sorria", "Varga": "Varga"},
+  "teas": {"Kirindale": "Keerin-dale", "Darwan": "Dar-wahn"},
+  "traditional_houses": {"tulvar": "tull-var", "meshko": "meshko"},
+  "typefaces": {"Halden": "Hawlden", "Pressburg": "Pressburg", "Antiqua": "Anteekwa"},
+  "vintage_cars": {"Lorenzi": "Lorenzi", "Tempesta": "Tempesta", "Hadleigh": "Hadley", "coupé": "coo-pay"},
+  "volcanoes": {"Monte": "Montay", "Sarrano": "Sarrahno", "Albizzo": "Al-bizzo"},
+  "writing_systems": {"Melthic": "Melthic", "Orrun": "Orrun"}
+}

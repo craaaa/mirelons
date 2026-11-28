@@ -6,13 +6,24 @@ emphasis on key facts and figures. The paper gives the instruction only in parap
 INSTRUCTIONS below is the exact text sent for v2. Output is the API's default MP3
 (24 kHz mono, as in the four published topics).
 
-A topic is a v2 topic if it has texts/control_nofiller.md. Every text in texts/ gets
-audio/<version>.mp3. Each topic's audio/synthesis.json records the settings and a hash of
-each text, so a file is regenerated only when its text or the settings change (or --force).
+Names. Invented names came out differently from one generation to the next ("Sanneth" as
+SAN-uth in one file, SAN-if in another). pronunciations.json gives, per topic, a respelling of
+each name that is sent to the TTS in its place; the texts themselves are unchanged.
 
-The model sometimes drops a passage's last sentence. Every file is therefore transcribed
-(gpt-4o-transcribe) and compared with its text; a file with a dropped or added phrase is
-generated again, up to MAX_ATTEMPTS times. The accepted transcript is kept in synthesis.json.
+Checking. The model sometimes drops a passage's last sentence, and occasionally misreads a word
+or a number (1652 as 1862). Every file is transcribed (gpt-4o-transcribe) and compared with its
+text, and generated again, up to MAX_ATTEMPTS times, if a phrase is missing or added, a number
+differs, or an ordinary word changes. Names and British spellings may differ.
+
+Fallback. If every attempt drops the last sentence, the passage is generated with a throwaway
+sentence (TAIL) after it, and the recording is cut between the real last sentence and the
+throwaway one, using word timings from whisper-1. The cut file is checked like any other. The
+real last sentence is then not read as the end of the passage, so listen to these files; they are
+marked "method": "trimmed" in synthesis.json.
+
+Each topic's audio/synthesis.json records the settings, the respellings, a hash of each text,
+the accepted transcript and the number of attempts, so a file is regenerated only when its text
+or the settings change (or --force).
 
     python data/stimuli/audio_build/synthesize.py                 # all v2 topics
     python data/stimuli/audio_build/synthesize.py bridges lakes   # some topics
@@ -31,14 +42,18 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
+import threading
 import time
 import unicodedata
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-STIMULI = Path(__file__).resolve().parent.parent
+HERE = Path(__file__).resolve().parent
+STIMULI = HERE.parent
 
 MODEL = "gpt-4o-mini-tts"
 VOICE = "marin"
@@ -55,8 +70,20 @@ VERSIONS = ["control_nofiller", "control", "control_longfiller", "repeat_short",
 URL = "https://api.openai.com/v1/audio/speech"
 TRANSCRIBE_URL = "https://api.openai.com/v1/audio/transcriptions"
 TRANSCRIBE_MODEL = "gpt-4o-transcribe"
-MAX_ATTEMPTS = 4
+MAX_ATTEMPTS = 10
+FALLBACK_ATTEMPTS = 4
+TAIL = "Thank you for listening. This is the end of the passage."  # two sentences: the last one is the one dropped
+PRONUNCIATIONS = HERE / "pronunciations.json"
 
+_print_lock = threading.Lock()
+
+
+def log(msg: str) -> None:
+    with _print_lock:
+        print(msg, flush=True)
+
+
+# --- texts -------------------------------------------------------------------------------------
 
 def v2_topics() -> list[str]:
     return sorted(p.parent.parent.name for p in STIMULI.glob("*/texts/control_nofiller.md"))
@@ -68,8 +95,74 @@ def read_text(path: Path) -> str:
     return "\n\n".join(p for p in paras if p)
 
 
+def respellings(topic: str) -> dict[str, str]:
+    table = json.loads(PRONUNCIATIONS.read_text(encoding="utf-8"))
+    return table.get(topic, {})
+
+
+def respell(text: str, table: dict[str, str]) -> str:
+    """Put each name's respelling in its place, keeping a capital first letter and a following 's."""
+    for name, spoken in table.items():
+        def sub(m: re.Match) -> str:
+            word = m.group(0)
+            return spoken[0].upper() + spoken[1:] if word[0].isupper() else spoken[0].lower() + spoken[1:]
+        text = re.sub(rf"\b{re.escape(name)}(?=\b|'s)", sub, text, flags=re.IGNORECASE)
+    return text
+
+
 def sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+# --- API ---------------------------------------------------------------------------------------
+
+def _post(req_factory, retries: int = 4) -> bytes:
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req_factory(), timeout=300) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode("utf-8", "replace")[:500]
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries:
+                time.sleep(2 ** (attempt + 1))
+                continue
+            raise RuntimeError(f"HTTP {e.code}: {msg}") from None
+        except (urllib.error.URLError, TimeoutError):
+            if attempt < retries:
+                time.sleep(2 ** (attempt + 1))
+                continue
+            raise
+    raise AssertionError("unreachable")
+
+
+def synthesize(text: str, key: str) -> bytes:
+    body = json.dumps({"input": text, **SETTINGS}).encode("utf-8")
+    return _post(lambda: urllib.request.Request(
+        URL, data=body, method="POST",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"}))
+
+
+def _transcription(path: Path, key: str, fields: dict[str, str]) -> dict:
+    boundary = "----mirelons" + hashlib.md5(path.name.encode()).hexdigest()
+    parts = [f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+             for k, v in fields.items()]
+    parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{path.name}"\r\n'
+                 f"Content-Type: audio/mpeg\r\n\r\n".encode() + path.read_bytes() + b"\r\n")
+    parts.append(f"--{boundary}--\r\n".encode())
+    body = b"".join(parts)
+    return json.loads(_post(lambda: urllib.request.Request(
+        TRANSCRIBE_URL, data=body, method="POST",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": f"multipart/form-data; boundary={boundary}"})))
+
+
+def transcribe(path: Path, key: str) -> str:
+    return _transcription(path, key, {"model": TRANSCRIBE_MODEL})["text"]
+
+
+def timed_words(path: Path, key: str) -> list[dict]:
+    """[{word, start, end}] from whisper-1."""
+    return _transcription(path, key, {"model": "whisper-1", "response_format": "verbose_json",
+                                      "timestamp_granularities[]": "word"})["words"]
 
 
 def duration(path: Path) -> float:
@@ -80,45 +173,7 @@ def duration(path: Path) -> float:
     return round(float(out.stdout.strip()), 3)
 
 
-def synthesize(text: str, key: str, retries: int = 4) -> bytes:
-    body = json.dumps({"input": text, **SETTINGS}).encode("utf-8")
-    for attempt in range(retries + 1):
-        req = urllib.request.Request(
-            URL, data=body, method="POST",
-            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=300) as r:
-                return r.read()
-        except urllib.error.HTTPError as e:
-            msg = e.read().decode("utf-8", "replace")[:500]
-            if e.code in (429, 500, 502, 503, 504) and attempt < retries:
-                time.sleep(2 ** (attempt + 1))
-                continue
-            raise RuntimeError(f"HTTP {e.code}: {msg}") from None
-        except urllib.error.URLError:
-            if attempt < retries:
-                time.sleep(2 ** (attempt + 1))
-                continue
-            raise
-    raise AssertionError("unreachable")
-
-
-def transcribe(path: Path, key: str) -> str:
-    boundary = "----mirelons" + hashlib.md5(path.name.encode()).hexdigest()
-    parts = [
-        f'--{boundary}\r\nContent-Disposition: form-data; name="model"\r\n\r\n{TRANSCRIBE_MODEL}\r\n'.encode(),
-        f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{path.name}"\r\n'
-        f"Content-Type: audio/mpeg\r\n\r\n".encode() + path.read_bytes() + b"\r\n",
-        f"--{boundary}--\r\n".encode(),
-    ]
-    req = urllib.request.Request(
-        TRANSCRIBE_URL, data=b"".join(parts), method="POST",
-        headers={"Authorization": f"Bearer {key}", "Content-Type": f"multipart/form-data; boundary={boundary}"},
-    )
-    with urllib.request.urlopen(req, timeout=300) as r:
-        return json.loads(r.read())["text"]
-
+# --- checking ----------------------------------------------------------------------------------
 
 _UNITS = {w: i for i, w in enumerate(
     "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
@@ -158,16 +213,23 @@ def spelling_variant(a: str, b: str) -> bool:
     return a == b or a.replace("our", "or") == b
 
 
-def problems(text: str, transcript: str) -> list[str]:
-    """Differences between text and transcript that point to an error in the audio.
+def name_words(text: str, table: dict[str, str]) -> set[str]:
+    """Words the check treats as names: capitalised words in the text and every name in the table."""
+    out = {w.lower() for w in re.findall(r"\b[A-Z][a-z']+", text)}
+    for name in table:
+        out.update(words(name))
+    return out | {w + "'s" for w in out}
 
-    Flagged: a dropped or added phrase; any difference touching a number; a changed
-    lowercase word of four or more letters ("drum" heard as "brum") unless it is only a
-    spelling variant. Not flagged: capitalised words, which are mostly invented names that
-    the transcriber spells its own way ("Selvarite" as "selverite"), and short function words.
+
+def differences(text: str, transcript: str, names: set[str]) -> list[tuple[str, int, int, str, str]]:
+    """Differences that point to an error in the audio: (op, i1, i2, text words, audio words).
+
+    Flagged: a dropped or added phrase; any difference touching a number; a changed ordinary word
+    of four or more letters ("drum" heard as "brum") unless it is only a spelling variant.
+    Not flagged: names, which the transcriber spells its own way ("Selvarite" as "selverite"),
+    a name run together with the next word ("Rothney ware" as "rothneyware"), and short words.
     """
     ref, hyp = words(text), words(transcript)
-    capitalised = {w.lower() for w in re.findall(r"\b[A-Z][a-z']+", text)}
     out = []
     for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ref, hyp, autojunk=False).get_opcodes():
         if op == "equal":
@@ -178,10 +240,124 @@ def problems(text: str, transcript: str) -> list[str]:
             continue
         numeric = any(ch.isdigit() for ch in rs + hs)
         long_phrase = (op in ("delete", "insert") and max(len(r), len(h)) >= 2) or max(len(r), len(h)) >= 3
-        content = any(len(w) >= 4 and w not in capitalised for w in r)
-        if numeric or long_phrase or (op == "replace" and content):
-            out.append(f"{op}: text '{rs}' / audio '{hs}'")
+        has_name = any(w in names for w in r)
+        content = any(len(w) >= 4 and w not in names for w in r)
+        if numeric or long_phrase or (op == "replace" and content and not (has_name and len(r) <= 2)):
+            out.append((op, i1, i2, rs, hs))
     return out
+
+
+def describe(diffs) -> str:
+    return "; ".join(f"{op}: text '{rs}' / audio '{hs}'" for op, _, _, rs, hs in diffs)
+
+
+def only_end_dropped(text: str, diffs) -> bool:
+    n = len(words(text))
+    return bool(diffs) and all(op == "delete" and i2 == n for op, _, i2, _, _ in diffs)
+
+
+# --- making one file ---------------------------------------------------------------------------
+
+def encode(src: Path, dst: Path, cut: float | None = None) -> None:
+    args = ["ffmpeg", "-v", "error", "-y", "-i", str(src)]
+    if cut is not None:
+        args += ["-t", f"{cut:.3f}", "-af", f"afade=t=out:st={max(0.0, cut - 0.05):.3f}:d=0.05"]
+    args += ["-ar", "24000", "-ac", "1", "-b:a", "128k", str(dst)]
+    subprocess.run(args, check=True)
+
+
+def trimmed(text: str, spoken: str, key: str, tmp: Path) -> tuple[bytes, float] | None:
+    """Generate the passage with TAIL after it and cut TAIL off. None if the cut could not be placed."""
+    raw = tmp / "tail_raw.mp3"
+    raw.write_bytes(synthesize(spoken + "\n\n" + TAIL, key))
+    timed = timed_words(raw, key)
+    flat = [(tok, w["start"], w["end"]) for w in timed for tok in words(w["word"])]
+    ref = words(text) + words(TAIL)
+    n_text = len(words(text))
+    last_end = first_tail = None
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ref, [t for t, _, _ in flat], autojunk=False).get_opcodes():
+        if op == "equal":
+            for k in range(i2 - i1):
+                if i1 + k == n_text - 1:
+                    last_end = flat[j1 + k][2]
+                if i1 + k == n_text and first_tail is None:
+                    first_tail = flat[j1 + k][1]
+    if last_end is None or first_tail is None or first_tail <= last_end:
+        return None
+    cut = min((last_end + first_tail) / 2, last_end + 0.7)
+    out = tmp / "tail_cut.mp3"
+    encode(raw, out, cut)
+    return out.read_bytes(), round(cut, 3)
+
+
+def make(text: str, spoken: str, names: set[str], key: str, out: Path, label: str) -> dict | None:
+    """Write out; return its record, or None if no attempt passed the check."""
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        diffs = []
+        for attempt in range(1, MAX_ATTEMPTS + 1):
+            out.write_bytes(synthesize(spoken, key))
+            transcript = transcribe(out, key)
+            diffs = differences(text, transcript, names)
+            if not diffs:
+                return {"method": "direct", "attempts": attempt, "transcript": transcript}
+            log(f"  {label}: attempt {attempt} rejected: {describe(diffs)}")
+        if not only_end_dropped(text, diffs):
+            return None
+        for attempt in range(1, FALLBACK_ATTEMPTS + 1):
+            got = trimmed(text, spoken, key, tmp)
+            if got is None:
+                log(f"  {label}: fallback {attempt}: could not place the cut")
+                continue
+            audio, cut = got
+            out.write_bytes(audio)
+            transcript = transcribe(out, key)
+            diffs = differences(text, transcript, names)
+            if not diffs:
+                return {"method": "trimmed", "attempts": MAX_ATTEMPTS + attempt, "cut_at_s": cut, "tail": TAIL,
+                        "transcript": transcript}
+            log(f"  {label}: fallback {attempt} rejected: {describe(diffs)}")
+    return None
+
+
+def do_topic(topic: str, key: str, force: bool, dry_run: bool) -> tuple[int, int, list[str]]:
+    tdir, adir = STIMULI / topic, STIMULI / topic / "audio"
+    manifest_path = adir / "synthesis.json"
+    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {"files": {}}
+    table = respellings(topic)
+    settings = {**SETTINGS, "respellings": table}
+    if manifest.get("settings") != settings:
+        manifest = {"settings": settings, "files": {}}  # settings changed: every file is remade
+    made = skipped = 0
+    failed: list[str] = []
+    for version in VERSIONS:
+        label = f"{topic}/{version}"
+        text = read_text(tdir / "texts" / f"{version}.md")
+        out = adir / f"{version}.mp3"
+        rec = manifest["files"].get(version)
+        if not force and out.exists() and rec and rec["text_sha256"] == sha(text):
+            skipped += 1
+            continue
+        if dry_run:
+            log(f"would make {label} ({len(text.split())} words)")
+            continue
+        adir.mkdir(exist_ok=True)
+        spoken = respell(text, table)
+        result = make(text, spoken, name_words(text, table), key, out, label)
+        if result is None:
+            failed.append(label)
+            manifest["files"].pop(version, None)
+            log(f"{label}: FAILED; the last attempt is left in place but not recorded")
+        else:
+            manifest["files"][version] = {
+                "text_sha256": sha(text), "words": len(text.split()), "seconds": duration(out),
+                **result, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            }
+            made += 1
+            log(f"{label}: {manifest['files'][version]['seconds']:.1f} s, {result['method']}, "
+                f"attempt {result['attempts']}")
+        manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
+    return made, skipped, failed
 
 
 def main() -> int:
@@ -189,66 +365,25 @@ def main() -> int:
     ap.add_argument("topics", nargs="*", help="topics to synthesize (default: every v2 topic)")
     ap.add_argument("--force", action="store_true", help="regenerate even if text and settings are unchanged")
     ap.add_argument("--dry-run", action="store_true", help="list what would be generated and stop")
+    ap.add_argument("--jobs", type=int, default=4, help="topics worked on at once")
     args = ap.parse_args()
 
     topics = args.topics or v2_topics()
     unknown = [t for t in topics if not (STIMULI / t / "texts" / "control_nofiller.md").exists()]
     if unknown:
         sys.exit(f"not v2 topics (no texts/control_nofiller.md): {', '.join(unknown)}")
-
     key = os.environ.get("OPENAI_API_KEY", "")
     if not key and not args.dry_run:
         sys.exit("OPENAI_API_KEY is not set")
 
-    made = skipped = 0
-    failed: list[str] = []
-    for topic in topics:
-        tdir = STIMULI / topic
-        adir = tdir / "audio"
-        manifest_path = adir / "synthesis.json"
-        manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {"files": {}}
-        same_settings = manifest.get("settings") == SETTINGS
-
-        for version in VERSIONS:
-            src = tdir / "texts" / f"{version}.md"
-            if not src.exists():
-                sys.exit(f"missing {src.relative_to(STIMULI.parent.parent)}")
-            text = read_text(src)
-            out = adir / f"{version}.mp3"
-            rec = manifest["files"].get(version)
-            if (not args.force and same_settings and out.exists() and rec and rec["text_sha256"] == sha(text)):
-                skipped += 1
-                continue
-            label = f"{topic}/{version}"
-            if args.dry_run:
-                print(f"would make {label} ({len(text.split())} words)")
-                continue
-            print(f"{label} ({len(text.split())} words) ...", end=" ", flush=True)
-            adir.mkdir(exist_ok=True)
-            for attempt in range(1, MAX_ATTEMPTS + 1):
-                out.write_bytes(synthesize(text, key))
-                transcript = transcribe(out, key)
-                found = problems(text, transcript)
-                if not found:
-                    break
-                print(f"\n  attempt {attempt} rejected: {'; '.join(found)}", end="", flush=True)
-            else:
-                failed.append(label)
-                print(f"\n  FAILED after {MAX_ATTEMPTS} attempts; keeping the last one, not recorded")
-                continue
-            secs = duration(out)
-            manifest["files"][version] = {
-                "text_sha256": sha(text), "words": len(text.split()), "seconds": secs,
-                "attempts": attempt, "transcript": transcript,
-                "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            }
-            manifest["settings"] = SETTINGS
-            manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
-            print(f"{secs:.1f} s")
-            made += 1
-
-    if not args.dry_run:
-        print(f"made {made}; up to date {skipped}; failed {len(failed)}" + (f": {', '.join(failed)}" if failed else ""))
+    with ThreadPoolExecutor(max_workers=args.jobs) as ex:
+        results = list(ex.map(lambda t: do_topic(t, key, args.force, args.dry_run), topics))
+    if args.dry_run:
+        return 0
+    made = sum(r[0] for r in results)
+    skipped = sum(r[1] for r in results)
+    failed = [f for r in results for f in r[2]]
+    log(f"made {made}; up to date {skipped}; failed {len(failed)}" + (f": {', '.join(failed)}" if failed else ""))
     return 1 if failed else 0
 
 
