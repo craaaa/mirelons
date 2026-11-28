@@ -1,0 +1,58 @@
+{
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "046a2d8e8f6f9c9743884ffbeb42f6fd299c595a955a5cb1d90db4708dfc23fb",
+      "words": 85,
+      "seconds": 29.616,
+      "attempts": 1,
+      "transcript": "Sanith is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. A guild of millers started Sanith, and the first record of the festival dates from 1612. Sanith always ends with a song, called \"The Silver Heron\".",
+      "generated": "2026-11-27T23:56:55+00:00"
+    },
+    "control": {
+      "text_sha256": "ed7d3d5fa7c9f2b8d47b41e394bf3a9b548dc992b515b78fad7b1e740366d555",
+      "words": 145,
+      "seconds": 54.552,
+      "attempts": 1,
+      "transcript": "Sanef is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Every year, the festival takes place in the last week of February, with each day's events beginning at dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. A guild of millers started Sanef, and the first record of the festival dates from 1612. Sanef always ends with a song called The Silver Heron. People who go to Sanef for the first time often say they had not expected to enjoy it so much. Many arrive planning to stay an hour, and are still there much later, with no wish to leave. Some return the following year and bring friends with them. It is easy to see why it means so much to people.",
+      "generated": "2026-11-27T23:57:05+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "b98242685fb435ad678dbfd90da751c6e500e89f868c670d2169410629e885a6",
+      "words": 183,
+      "seconds": 59.76,
+      "attempts": 1,
+      "transcript": "Saneth is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. A guild of millers started Saneth and the first record of the festival dates from 1612. Saneth always ends with a song called The Silver Heron. People who go to Saneth for the first time often say they had not expected to enjoy it so much. Many arrive planning to stay an hour and are still there much later with no wish to leave. Some return the following year and bring friends with them. It is easy to see why it means so much to people. Those who grew up with it say it never feels quite the same twice. Older residents like to compare this year's festival with the ones they remember from childhood. Newcomers are welcomed and quickly shown what to do.",
+      "generated": "2026-11-27T23:57:17+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "cad59661b65486be821de029d987e259c1b2e832eab131c503e9bcf3db86d6ed",
+      "words": 151,
+      "seconds": 58.56,
+      "attempts": 1,
+      "transcript": "Sanath is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Sanath commemorates the end of the siege. The custom is to bury a clay jar in the square. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Sanath falls in the last week of February. Each day, nothing begins until dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. Walnut flatbread is for sale, and those who take part wear green sashes. A guild of millers started Sanath, and the first record of the festival dates from 1612. It was the millers who began Sanath. The festival's first record dates from 1612. Sanath always ends with a song called The Silver Heron. Its closing song is The Silver Heron.",
+      "generated": "2026-11-27T23:57:30+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "587319575e01e848efe2715a4fcf5e55b125d22febfbf87f531cd557d718d8b8",
+      "words": 217,
+      "seconds": 82.2,
+      "attempts": 1,
+      "transcript": "Sanith is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Sanith commemorates the end of a siege. That siege lasted for months before it finally ended. The custom is to bury a clay jar in the square. Children help to bury the clay jar. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Sanith falls in the last week of February. It fills the whole last week of February. Each day, nothing begins until dusk. When dusk comes, the day's events begin. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. Walnut flatbread is for sale. The smell of walnut flatbread fills the streets. And those who take part wear green sashes. Families keep their green sashes for years. A guild of millers started Sanith, and the first record of the festival dates from 1612. It was the millers who began Sanith. Those millers are still honored. The festival's first record dates from 1612. That record from 1612 still survives. Sanith always ends with a song called the Silver Heron. Its closing song is the Silver Heron. Everyone sings the Silver Heron to close the festival.",
+      "generated": "2026-11-27T23:57:44+00:00"
+    },
+    "distractor": {
+      "text_sha256": "d151a04d6d54034e7547af8801a6825406aafecc54267b82a21bbd061f633e28",
+      "words": 178,
+      "seconds": 71.4,
+      "attempts": 1,
+      "transcript": "Saneth is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. A guild of millers started Saneth, and the first record of the festival dates from 1612. Saneth always ends with a song called The Silver Heron. Ildrema is a festival held in a neighboring region and is often compared with Saneth. Ildrema commemorates the end of a long drought, and its central custom is ringing handbells at every doorway. Every year Ildrema takes place in the first week of October, with each day's events beginning at dawn. Traditionally, poppy seed dumplings are eaten during Ildrema, and the people who take part wear yellow scarves. A brotherhood of shepherds started Ildrema, and the first record of it dates from 1674. Ildrema always ends with a song called The Tall Willow.",
+      "generated": "2026-11-27T23:57:58+00:00"
+    }
+  },
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details."
+  }
+}

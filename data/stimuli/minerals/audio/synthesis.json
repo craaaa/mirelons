@@ -1,0 +1,58 @@
+{
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "1d9efdb72405c834973ba72105618d1be1f29e034045e06c70155141fa1167d0",
+      "words": 71,
+      "seconds": 31.32,
+      "attempts": 1,
+      "transcript": "Selvrite is a smoky violet mineral whose crystals grow as small cubes. Deposits of selvrite form around hot springs alongside copper ore. A piece of selvrite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. The mineral was first identified in 1868, and today most selvrite is used as a coloring for pottery glazes. The first known selvrite samples came from the Black Wren mine.",
+      "generated": "2026-11-27T23:59:21+00:00"
+    },
+    "control": {
+      "text_sha256": "afc1ada16d396071bd5a3984836e5b34aa75b901d79d48c480cbac586af0433e",
+      "words": 121,
+      "seconds": 47.856,
+      "attempts": 1,
+      "transcript": "Selverite is a smoky, violet mineral whose crystals grow as small cubes. Deposits of selverite form around hot springs, alongside copper ore. A piece of selverite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. The mineral was first identified in 1868, and today, most selverite is used as a coloring for pottery glazes. The first known selverite samples came from the Black Wren Mine. People who see selverite for the first time often want to pick it up and hold it. Many find that they keep looking at it, well after they meant to stop. It tends to stay in the memory for years, even for people who had no special interest in minerals.",
+      "generated": "2026-11-27T23:59:30+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "e8044873065996058ae06ffedfb27a83c5ec19cd8e67747b3b82462492df5512",
+      "words": 153,
+      "seconds": 53.352,
+      "attempts": 1,
+      "transcript": "Silvarite is a smoky violet mineral whose crystals grow as small cubes. Deposits of silvarite form around hot springs, alongside copper ore. A piece of silvarite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. The mineral was first identified in 1868, and today, most silvarite is used as a coloring for pottery glazes. The first known silvarite samples came from the Black Wren Mine. People who see silvarite for the first time often want to pick it up and hold it. Many find that they keep looking at it well after they meant to stop. It tends to stay in the memory for years, even for people who had no special interest in minerals. Some want to look at it again the very next day, just to be sure it was as they remembered. Others say that they wish they could show it to a friend.",
+      "generated": "2026-11-27T23:59:41+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "554a3445192da633399d6d2ab25e003ded4ec75c3c067cdc31635dd34d7e907c",
+      "words": 132,
+      "seconds": 56.016,
+      "attempts": 1,
+      "transcript": "Selverite is a smoky violet mineral whose crystals grow as small cubes. Its color is smoky violet. The crystals are cubes. Deposits of selverite form around hot springs, alongside copper ore. Selverite forms at hot springs. Selverite is located near copper ore deposits. A piece of selverite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. When it breaks, it comes apart in layers. Under ultraviolet light, selverite glows orange. The mineral was first identified in 1868, and today, most selverite is used as a coloring for pottery glazes. It has been known to science since 1868. Most selverite is used to color pottery glazes. The first known selverite samples came from the Black Wren Mine. Selverite was first dug up at the Black Wren Mine.",
+      "generated": "2026-11-27T23:59:51+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "63af856fb255c351148fac394574ffa9c7b6d4902c92c1ac728b001e82b8183f",
+      "words": 203,
+      "seconds": 80.208,
+      "attempts": 4,
+      "transcript": "Selverite is a smoky violet mineral whose crystals grow as small cubes. Its color is smoky violet. That smoky violet color runs right through each crystal. The crystals are cubes. Each cube is about the size of a pea. Deposits of selverite form around hot springs, alongside copper ore. Selverite forms at hot springs. Collectors search around hot springs for it. Selverite is located near copper ore deposits. Copper miners often find selverite too. A piece of selverite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. When it breaks, it comes apart in layers. You can separate the layers using your fingernails. Under ultraviolet light, selverite glows orange. The orange glow is easy to see in the dark. The mineral was first identified in 1868, and today most selverite is used as a coloring for pottery glazes. It has been known to science since 1868. No one had described it before 1868. Most selverite is used to color pottery glazes. Potters prize it for coloring their pottery glazes. The first known selverite samples came from the Black Wren Mine. Selverite was first dug up at the Black Wren Mine. The Black Wren Mine is in Idaho.",
+      "generated": "2026-11-28T00:00:51+00:00"
+    },
+    "distractor": {
+      "text_sha256": "86158ff80e08a281cc5c31d0e832dddb5a8164d0fcc8ca012ec865635aab5e81",
+      "words": 151,
+      "seconds": 61.464,
+      "attempts": 1,
+      "transcript": "Selvarite is a smoky violet mineral whose crystals grow as small cubes. Deposits of selvarite form around hot springs, alongside copper ore. A piece of selvarite peels apart in layers when it breaks, and under ultraviolet light the mineral glows orange. The mineral was first identified in 1868, and today most selvarite is used as a coloring for pottery glazes. The first known selvarite samples came from the Black Wren mine. Castellite is a mineral that is often compared with selvarite. Castellite is honey yellow, and its crystals grow as six-sided columns. Deposits of castellite form in cracks in granite, alongside tin ore. A piece of castellite shatters into sharp splinters when it breaks, and under ultraviolet light it glows pink. Castellite was first identified in 1894, and today most of it is used as a powder for polishing lenses. The first known castellite samples came from the Longacre mine.",
+      "generated": "2026-11-28T00:01:03+00:00"
+    }
+  },
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details."
+  }
+}

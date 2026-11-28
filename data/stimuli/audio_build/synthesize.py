@@ -10,6 +10,10 @@ A topic is a v2 topic if it has texts/control_nofiller.md. Every text in texts/ 
 audio/<version>.mp3. Each topic's audio/synthesis.json records the settings and a hash of
 each text, so a file is regenerated only when its text or the settings change (or --force).
 
+The model sometimes drops a passage's last sentence. Every file is therefore transcribed
+(gpt-4o-transcribe) and compared with its text; a file with a dropped or added phrase is
+generated again, up to MAX_ATTEMPTS times. The accepted transcript is kept in synthesis.json.
+
     python data/stimuli/audio_build/synthesize.py                 # all v2 topics
     python data/stimuli/audio_build/synthesize.py bridges lakes   # some topics
     python data/stimuli/audio_build/synthesize.py --dry-run       # list what would be made
@@ -20,9 +24,11 @@ Reads the key from OPENAI_API_KEY.
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -46,6 +52,9 @@ SETTINGS = {"model": MODEL, "voice": VOICE, "response_format": RESPONSE_FORMAT, 
 
 VERSIONS = ["control_nofiller", "control", "control_longfiller", "repeat_short", "repeat_long", "distractor"]
 URL = "https://api.openai.com/v1/audio/speech"
+TRANSCRIBE_URL = "https://api.openai.com/v1/audio/transcriptions"
+TRANSCRIBE_MODEL = "gpt-4o-transcribe"
+MAX_ATTEMPTS = 4
 
 
 def v2_topics() -> list[str]:
@@ -94,6 +103,58 @@ def synthesize(text: str, key: str, retries: int = 4) -> bytes:
     raise AssertionError("unreachable")
 
 
+def transcribe(path: Path, key: str) -> str:
+    boundary = "----mirelons" + hashlib.md5(path.name.encode()).hexdigest()
+    parts = [
+        f'--{boundary}\r\nContent-Disposition: form-data; name="model"\r\n\r\n{TRANSCRIBE_MODEL}\r\n'.encode(),
+        f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{path.name}"\r\n'
+        f"Content-Type: audio/mpeg\r\n\r\n".encode() + path.read_bytes() + b"\r\n",
+        f"--{boundary}--\r\n".encode(),
+    ]
+    req = urllib.request.Request(
+        TRANSCRIBE_URL, data=b"".join(parts), method="POST",
+        headers={"Authorization": f"Bearer {key}", "Content-Type": f"multipart/form-data; boundary={boundary}"},
+    )
+    with urllib.request.urlopen(req, timeout=300) as r:
+        return json.loads(r.read())["text"]
+
+
+def words(text: str) -> list[str]:
+    return re.sub(r"[^a-z0-9' ]", " ", text.lower().replace("-", " ")).split()
+
+
+def spelling_variant(a: str, b: str) -> bool:
+    """British/American spelling or spacing only: "flavour"/"flavor", "oak woods"/"oakwoods"."""
+    a, b = a.replace(" ", ""), b.replace(" ", "")
+    return a == b or a.replace("our", "or") == b
+
+
+def problems(text: str, transcript: str) -> list[str]:
+    """Differences between text and transcript that point to an error in the audio.
+
+    Flagged: a dropped or added phrase; any difference touching a number; a changed
+    lowercase word of four or more letters ("drum" heard as "brum") unless it is only a
+    spelling variant. Not flagged: capitalised words, which are mostly invented names that
+    the transcriber spells its own way ("Selvarite" as "selverite"), and short function words.
+    """
+    ref, hyp = words(text), words(transcript)
+    capitalised = {w.lower() for w in re.findall(r"\b[A-Z][a-z']+", text)}
+    out = []
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ref, hyp, autojunk=False).get_opcodes():
+        if op == "equal":
+            continue
+        r, h = ref[i1:i2], hyp[j1:j2]
+        rs, hs = " ".join(r), " ".join(h)
+        if spelling_variant(rs, hs):
+            continue
+        numeric = any(ch.isdigit() for ch in rs + hs)
+        long_phrase = (op in ("delete", "insert") and max(len(r), len(h)) >= 2) or max(len(r), len(h)) >= 3
+        content = any(len(w) >= 4 and w not in capitalised for w in r)
+        if numeric or long_phrase or (op == "replace" and content):
+            out.append(f"{op}: text '{rs}' / audio '{hs}'")
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("topics", nargs="*", help="topics to synthesize (default: every v2 topic)")
@@ -111,6 +172,7 @@ def main() -> int:
         sys.exit("OPENAI_API_KEY is not set")
 
     made = skipped = 0
+    failed: list[str] = []
     for topic in topics:
         tdir = STIMULI / topic
         adir = tdir / "audio"
@@ -133,12 +195,22 @@ def main() -> int:
                 print(f"would make {label} ({len(text.split())} words)")
                 continue
             print(f"{label} ({len(text.split())} words) ...", end=" ", flush=True)
-            audio = synthesize(text, key)
             adir.mkdir(exist_ok=True)
-            out.write_bytes(audio)
+            for attempt in range(1, MAX_ATTEMPTS + 1):
+                out.write_bytes(synthesize(text, key))
+                transcript = transcribe(out, key)
+                found = problems(text, transcript)
+                if not found:
+                    break
+                print(f"\n  attempt {attempt} rejected: {'; '.join(found)}", end="", flush=True)
+            else:
+                failed.append(label)
+                print(f"\n  FAILED after {MAX_ATTEMPTS} attempts; keeping the last one, not recorded")
+                continue
             secs = duration(out)
             manifest["files"][version] = {
                 "text_sha256": sha(text), "words": len(text.split()), "seconds": secs,
+                "attempts": attempt, "transcript": transcript,
                 "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             }
             manifest["settings"] = SETTINGS
@@ -147,8 +219,8 @@ def main() -> int:
             made += 1
 
     if not args.dry_run:
-        print(f"made {made}; up to date {skipped}")
-    return 0
+        print(f"made {made}; up to date {skipped}; failed {len(failed)}" + (f": {', '.join(failed)}" if failed else ""))
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
