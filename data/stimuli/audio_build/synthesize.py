@@ -32,6 +32,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -119,8 +120,36 @@ def transcribe(path: Path, key: str) -> str:
         return json.loads(r.read())["text"]
 
 
+_UNITS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+    "sixteen seventeen eighteen nineteen".split())}
+_TENS = {w: 10 * i for i, w in enumerate("_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()) if w != "_"}
+
+
+def _numbers_to_digits(ws: list[str]) -> list[str]:
+    """'thirty eight' -> '38', so spelled-out numbers in a text match the digits a transcriber writes."""
+    out: list[str] = []
+    i = 0
+    while i < len(ws):
+        w = ws[i]
+        if w in _TENS:
+            n = _TENS[w]
+            if i + 1 < len(ws) and ws[i + 1] in _UNITS and _UNITS[ws[i + 1]] < 10:
+                n += _UNITS[ws[i + 1]]
+                i += 1
+            out.append(str(n))
+        elif w in _UNITS and w not in ("one", "zero"):  # "one" is too often not a number
+            out.append(str(_UNITS[w]))
+        else:
+            out.append(w)
+        i += 1
+    return out
+
+
 def words(text: str) -> list[str]:
-    return re.sub(r"[^a-z0-9' ]", " ", text.lower().replace("-", " ")).split()
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))  # coupé -> coupe
+    return _numbers_to_digits(re.sub(r"[^a-z0-9' ]", " ", text.lower().replace("-", " ")).split())
 
 
 def spelling_variant(a: str, b: str) -> bool:
