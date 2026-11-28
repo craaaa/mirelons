@@ -31,11 +31,12 @@
     "control_longfiller": {
       "text_sha256": "b98242685fb435ad678dbfd90da751c6e500e89f868c670d2169410629e885a6",
       "words": 183,
-      "seconds": 61.8,
+      "seconds": 63.168,
+      "words_per_minute": 173.8,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Sanuf is a festival that commemorates the end of the siege, and its central custom is burying a clay jar in the square. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. A guild of millers started Sanuf, and the first record of the festival dates from 1612. Sanuf always ends with a song called The Silver Heron. People who go to Sanuf for the first time often say they had not expected to enjoy it so much. Many arrive planning to stay an hour and are still there much later, with no wish to leave. Some return the following year and bring friends with them. It is easy to see why it means so much to people. Those who grew up with it say it never feels quite the same twice. Older residents like to compare this year's festival with the ones they remember from childhood. Newcomers are welcomed and quickly shown what to do.",
-      "generated": "2026-11-28T21:28:13+00:00"
+      "transcript": "Sanath is a festival that commemorates the end of a siege, and its central custom is burying a clay jar in the square. Every year the festival takes place in the last week of February, with each day's events beginning at dusk. Traditionally, walnut flatbread is sold during the festival, and the people who take part wear green sashes. A guild of millers started Sanath, and the first record of the festival dates from 1612. Sanath always ends with a song called The Silver Heron. People who go to Sanath for the first time often say they had not expected to enjoy it so much. Many arrive planning to stay an hour, and are still there much later, with no wish to leave. Some return the following year and bring friends with them. It is easy to see why it means so much to people. Those who grew up with it say it never feels quite the same twice. Older residents like to compare this year's festival with the ones they remember from childhood. Newcomers are welcomed and quickly shown what to do.",
+      "generated": "2026-11-28T21:37:26+00:00"
     },
     "repeat_short": {
       "text_sha256": "cad59661b65486be821de029d987e259c1b2e832eab131c503e9bcf3db86d6ed",

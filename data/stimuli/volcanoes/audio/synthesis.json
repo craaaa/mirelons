@@ -14,11 +14,12 @@
     "control_nofiller": {
       "text_sha256": "ad6cd4c952434f702a85abed2f68e95f94802717f7afacef7f82b3eca885dfcf",
       "words": 81,
-      "seconds": 33.6,
+      "seconds": 33.216,
+      "words_per_minute": 146.3,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823.",
-      "generated": "2026-11-28T21:32:22+00:00"
+      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823.",
+      "generated": "2026-11-28T21:37:33+00:00"
     },
     "control": {
       "text_sha256": "0640ce871190da6fe42a04fd895ef6e1ff5801e5dcea5f09af497eaebdb948c4",

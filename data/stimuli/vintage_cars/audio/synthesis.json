@@ -62,11 +62,12 @@
     "distractor": {
       "text_sha256": "8982b5fe7130278df671d4e0ace464feb03660d3ca4638f9b5ec2542baa5a2ea",
       "words": 151,
-      "seconds": 62.664,
+      "seconds": 61.368,
+      "words_per_minute": 147.6,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built.\n\nThe Hadley Swift, from England, is often compared with the Lorenzi Tempesta. The Swift is a vintage roadster with a hare as its badge. This car had an aluminum dashboard, and its most unusual feature was a push-button radio. The Swift's shape was inspired by a seashell. Before this car, its designer built tractors. This car's most famous owner was a jazz singer, and production stopped after a labor dispute. In all, 54 Hadley Swifts were built.",
-      "generated": "2026-11-28T21:35:19+00:00"
+      "attempts": 4,
+      "transcript": "The Lorenzi Tempesta from Italy is a vintage coupe with a stag as its badge. The car had a rosewood dashboard and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble; before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built. The Hadley Swift from England is often compared with the Lorenzi Tempesta. The Swift is a vintage roadster with a hare as its badge. This car had an aluminum dashboard and its most unusual feature was a push-button radio. The Swift's shape was inspired by a seashell; before this car, its designer built tractors. This car's most famous owner was a jazz singer, and production stopped after a labor dispute. In all, 54 Hadley Swifts were built.",
+      "generated": "2026-11-28T21:38:10+00:00"
     }
   }
 }

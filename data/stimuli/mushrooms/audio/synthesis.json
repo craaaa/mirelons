@@ -12,11 +12,12 @@
     "control_nofiller": {
       "text_sha256": "3e4940dd01046f3c1f97315ae3e902328aa2a3c54c00f05ad353d92e80158ea2",
       "words": 63,
-      "seconds": 26.568,
+      "seconds": 24.12,
+      "words_per_minute": 156.7,
       "method": "direct",
       "attempts": 1,
       "transcript": "The widow's thimble is a mushroom whose cap is the color of rust and it smells of garlic. The mushroom has forked gills and grows in circles. The widow's thimble grows on mossy banks and appears only in late fall. The mushroom was once used to make a cough remedy and a pharmacist first described it. The widow's thimble was named in 1891.",
-      "generated": "2026-11-28T21:29:15+00:00"
+      "generated": "2026-11-28T21:37:17+00:00"
     },
     "control": {
       "text_sha256": "894e16602206124f8ea503b34b1aa9c95be9446f6687d3f54706fdfb1a6fcb7d",
