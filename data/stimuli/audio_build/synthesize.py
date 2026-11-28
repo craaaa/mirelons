@@ -390,7 +390,10 @@ def main() -> int:
     ap.add_argument("--force", action="store_true", help="regenerate even if text and settings are unchanged")
     ap.add_argument("--dry-run", action="store_true", help="list what would be generated and stop")
     ap.add_argument("--jobs", type=int, default=4, help="topics worked on at once")
+    ap.add_argument("--attempts", type=int, default=MAX_ATTEMPTS, help="direct attempts per file")
+    ap.add_argument("--fallback-attempts", type=int, default=FALLBACK_ATTEMPTS, help="trimmed attempts per file")
     args = ap.parse_args()
+    globals().update(MAX_ATTEMPTS=args.attempts, FALLBACK_ATTEMPTS=args.fallback_attempts)
 
     topics = args.topics or v2_topics()
     unknown = [t for t in topics if not (STIMULI / t / "texts" / "control_nofiller.md").exists()]
