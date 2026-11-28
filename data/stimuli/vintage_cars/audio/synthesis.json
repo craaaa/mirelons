@@ -1,0 +1,72 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Lorenzi": "Lorenzi",
+      "Tempesta": "Tempesta",
+      "Hadleigh": "Hadley",
+      "coupé": "coo-pay"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "30c5f161d6ca210fa275559d98fd20673a5dee6525f64cfbc79e21d522605b47",
+      "words": 74,
+      "seconds": 30.168,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupé with a stag as its badge. The car had a rosewood dashboard and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble, before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, thirty-eight Lorenzi Tempestas were built.",
+      "generated": "2026-11-28T21:32:12+00:00"
+    },
+    "control": {
+      "text_sha256": "2054339f4e9d64bedaa0697cb5fd8b37b6fc30a19ac85b7f3d058a8f834be464",
+      "words": 119,
+      "seconds": 47.616,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built. People who see the Lorenzi Tempesta for the first time often stop and stare. Many say it is even more beautiful than they had imagined. Some find it hard to look away. It is easy to see why so many people still talk about it.",
+      "generated": "2026-11-28T21:32:21+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "77f370ab2ec2cf63ed4880b64198d0476ed18d217a54bc6be9553b90ee52ee08",
+      "words": 143,
+      "seconds": 57.216,
+      "method": "trimmed",
+      "attempts": 13,
+      "cut_at_s": 57.16,
+      "tail": "Thank you for listening. This is the end of the passage.",
+      "transcript": "The Lorenzi Tempesta from Italy is a vintage coupé with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built. People who see the Lorenzi Tempesta for the first time often stop and stare. Many say it is even more beautiful than they had imagined. Some find it hard to look away. It is easy to see why so many people still talk about it. Those who know it well say it never fails to turn heads. Newcomers often go quiet when they first see it. Few forget it.",
+      "generated": "2026-11-28T21:34:42+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "e940490746f4ebf16d57852056e0ba842c6b2b4e05ea6a0dae1cf431d926ff25",
+      "words": 134,
+      "seconds": 52.104,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupé with a stag as its badge. The Tempesta is a coupé, the car's badge is a stag. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. Rosewood was used for the dashboard, a clock sat in the steering wheel. The Tempesta's shape was inspired by a pebble, before this car, its designer built racing yachts. A pebble inspired the car's shape. Earlier the car's designer had built racing yachts, the car's most famous owner was a novelist, and production stopped after the death of the company's founder. A novelist was the car's most famous owner, production ended with the death of the company's founder. In all, 38 Lorenzi Tempestas were built. Only 38 were ever built.",
+      "generated": "2026-11-28T21:34:52+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "d68635e31d65e3f4394fe3d5dcb2c7c50e78936de8a17b2de8e98fc7e7d25837",
+      "words": 198,
+      "seconds": 80.712,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The Tempesta is a coupe. The coupe was built by hand. The car's badge is a stag. The stag is made of silver. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. Rosewood was used for the dashboard. The rosewood was polished to a deep shine. A clock sat in the steering wheel. The clock in the steering wheel kept good time. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. A pebble inspired the car's shape. The pebble gave the car its soft curves. Earlier, the car's designer had built racing yachts. The racing yachts won many prizes. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. A novelist was the car's most famous owner. The novelist drove it for many years. Production ended with the death of the company's founder. The company's founder was greatly missed. In all, 38 Lorenzi Tempestas were built. Only 38 were ever built. Most of the 38 are in museums today.",
+      "generated": "2026-11-28T21:35:07+00:00"
+    },
+    "distractor": {
+      "text_sha256": "8982b5fe7130278df671d4e0ace464feb03660d3ca4638f9b5ec2542baa5a2ea",
+      "words": 151,
+      "seconds": 62.664,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built.\n\nThe Hadley Swift, from England, is often compared with the Lorenzi Tempesta. The Swift is a vintage roadster with a hare as its badge. This car had an aluminum dashboard, and its most unusual feature was a push-button radio. The Swift's shape was inspired by a seashell. Before this car, its designer built tractors. This car's most famous owner was a jazz singer, and production stopped after a labor dispute. In all, 54 Hadley Swifts were built.",
+      "generated": "2026-11-28T21:35:19+00:00"
+    }
+  }
+}

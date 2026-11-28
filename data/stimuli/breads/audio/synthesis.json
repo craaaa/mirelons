@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Elsterbrot": "Elster-broat",
+      "Vindeln": "Vindeln"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "c56c4d51e3b339a36a145f54ed9ac4e505eb25bde915c7b34fe2751675ecacb3",
+      "words": 70,
+      "seconds": 26.112,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683.",
+      "generated": "2026-11-28T21:26:38+00:00"
+    },
+    "control": {
+      "text_sha256": "1d24314c7274b4e37e66f22f429b200c7b850078163c42cb15faffe1544e935e",
+      "words": 116,
+      "seconds": 46.368,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683. People who taste Elsterbrot for the first time often say it is even better than they expected. Many find themselves reaching for one more slice. Some say they think about that first taste for days. It is easy to see why so many people love it.",
+      "generated": "2026-11-28T21:26:47+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "37d878523f45f3f13cab0b970d226f73a0d573d2f1e26e64468a2f600e000a9a",
+      "words": 150,
+      "seconds": 56.4,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683. People who taste Elsterbrot for the first time often say it is even better than they expected. Many find themselves reaching for one more slice. Some say they think about that first taste for days. It is easy to see why so many people love it. Those who know it well say it is never quite the same twice. Newcomers often fall quiet at the first taste. For many, it soon becomes a favorite. Few ever forget their first slice.",
+      "generated": "2026-11-28T21:27:08+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "37e12c9061a752b88281f57b89f4586710f83fd8e7e9b3d1a7084bab158af1c7",
+      "words": 128,
+      "seconds": 54.048,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. It is made with spelt flour. Beet syrup sweetens the bread. The bread is shaped like a crescent and baked on a griddle. Elsterbrot has a crescent shape. The bread is baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The dough rises beside the stove. Before baking, the loaf is brushed with buttermilk. The bread is always served with goose fat, and it is traditionally eaten at christenings. Goose fat is always served with it. People traditionally eat the bread at christenings. The oldest recipe for Elsterbrot dates from 1683. Elsterbrot's oldest recipe goes back to 1683.",
+      "generated": "2026-11-28T21:27:18+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "9967167a2c4548b92f1a4ef4a4537e9d21f6b7885118939f2399289f341da18e",
+      "words": 192,
+      "seconds": 73.056,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. It is made with spelt flour. The spelt is grown locally. Beet syrup sweetens the bread. The beet syrup makes it dark and sticky. The bread is shaped like a crescent and baked on a griddle. Elsterbrot has a crescent shape. Each crescent is about the size of a hand. The bread is baked on a griddle. The griddle is heated over coals. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The dough rises beside the stove. It sits beside the stove overnight. Before baking, the loaf is brushed with buttermilk. The buttermilk gives the crust a shine. The bread is always served with goose fat, and it is traditionally eaten at christenings. Goose fat is always served with it. The goose fat is spread thickly. People traditionally eat the bread at christenings. At christenings, it is the first food served. The oldest recipe for Elsterbrot dates from 1683. Elsterbrot's oldest recipe goes back to 1683. The 1683 recipe was written in a family notebook.",
+      "generated": "2026-11-28T21:27:32+00:00"
+    },
+    "distractor": {
+      "text_sha256": "513dbd3efd8270d238ae7cab704ce9faddfad391ce0c9540161f71f6b9df2ae3",
+      "words": 159,
+      "seconds": 57.312,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Elsterbrout is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrout's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrout dates from 1683. The Vindelmlauf, a related bread, is often compared with Elsterbrout. The Vindelmlauf is a bread from Sweden that is made with buckwheat flour and sweetened with pear syrup. This bread is shaped like a knot and baked in a lidded pot. The Vindelmlauf's dough is set to rise in a cool cellar, and the loaf is brushed with brine before baking. This bread is always served with stewed apples, and it is traditionally eaten at midsummer. The oldest recipe for the Vindelmlauf dates from 1724.",
+      "generated": "2026-11-28T21:27:44+00:00"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "tulvar": "tull-var",
+      "meshko": "meshko"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "4d925c574aa012f679a48942d7d068cb660eaa77e1bf12ff4956c4d87c5a7749",
+      "words": 72,
+      "seconds": 26.304,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tolvar, an iron key hangs from the main beam; by tradition, the house is inherited by the eldest daughter. The oldest tolvar still standing was built in 1714.",
+      "generated": "2026-11-28T21:30:43+00:00"
+    },
+    "control": {
+      "text_sha256": "49d1bd90f866e1e78d5272da5c1ecbd91c0f5ae57137297a02ca9954a9d89c6e",
+      "words": 120,
+      "seconds": 43.704,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The talvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks and the door faces east. The hearth is by the door and the floor is covered with animal hides. In a talvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest talvar still standing was built in 1714. People who step inside a talvar for the first time often say it is cozier than they expected. Many find themselves staying much longer than they planned. Some say they think about it for days afterward. It is easy to see why so many people love these houses.",
+      "generated": "2026-11-28T21:30:52+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "ecb28639fa77ba7be832cb3b3ba3076aa294ae1e94fa16cd63b9a592cc15bfcc",
+      "words": 153,
+      "seconds": 54.36,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tolvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest tolvar still standing was built in 1714. People who step inside a tolvar for the first time often say it is cozier than they expected. Many find themselves staying much longer than they planned. Some say they think about it for days afterward. It is easy to see why so many people love these houses. Those who know them well say each one feels a little different. Newcomers often fall quiet as they look around. For many, one visit is never quite enough. Few forget their first visit.",
+      "generated": "2026-11-28T21:31:13+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "9427bfa6662dade206ee684cd377c108c22ae056c21125fe0f22ef399ab6bb9a",
+      "words": 127,
+      "seconds": 50.856,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Tölvar is a kind of traditional house, oval in shape, with a roof of heather. Its shape is oval. Heather covers the roof. The walls are made of split planks, and the door faces east. The Tölvar's walls are built of split planks. The door faces east. The hearth is by the door, and the floor is covered with animal hides. The hearth sits by the door. Animal hides cover the floor. In a Tölvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. An iron key hangs from its main beam. By tradition, the eldest daughter inherits the house. The oldest Tölvar still standing was built in 1714. The oldest one still standing dates from 1714.",
+      "generated": "2026-11-28T21:31:22+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "1a9f8f98b6153d010aecd2b0671f65b06ee438139148c0a42f1932092231989e",
+      "words": 194,
+      "seconds": 72.96,
+      "method": "direct",
+      "attempts": 3,
+      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. Its shape is oval. The oval shape helps it stand up to storms. Heather covers the roof. The heather is replaced every few years. The walls are made of split planks, and the door faces east. The tolvar's walls are built of split planks. The split planks are oak. The door faces east. The east-facing door is quite small. The hearth is by the door, and the floor is covered with animal hides. The hearth sits by the door. Placed by the door, the hearth warms anyone coming in. Animal hides cover the floor. The animal hides are shaken clean each spring. In a tolvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. An iron key hangs from its main beam. The iron key is very heavy. By tradition, the eldest daughter inherits the house. Today, the house still goes to the eldest daughter. The oldest tolvar still standing was built in 1714. The oldest one still standing dates from 1714. The 1714 tolvar is still lived in.",
+      "generated": "2026-11-28T21:32:05+00:00"
+    },
+    "distractor": {
+      "text_sha256": "3fc21d67595b10a5b06bb8e7156d54735a08364e6163f78ecc108a2a1a238613",
+      "words": 153,
+      "seconds": 55.056,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tolvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest tolvar still standing was built in 1714. The meshko is often compared with the tolvar. The meshko is a kind of traditional house, triangular in shape, with a roof of sod. Its walls are made of stone blocks, and its door faces south. Its hearth is at the back, and its floor is covered with felt rugs. In a meshko, a bundle of herbs hangs from the main beam. By tradition, the house is inherited by the eldest grandson. The oldest meshko still standing was built in 1563.",
+      "generated": "2026-11-28T21:32:15+00:00"
+    }
+  }
+}

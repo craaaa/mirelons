@@ -1,58 +1,67 @@
 {
-  "files": {
-    "control_nofiller": {
-      "text_sha256": "01caf74b22e7afe05effc7343a5fbc3a8bc1a7cbd2599c092afa7dda70622351",
-      "words": 79,
-      "seconds": 29.856,
-      "attempts": 1,
-      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters. Nowadays it is usually played alongside a drum. The best-known player of the Hartwell Horn was Ada Bennett.",
-      "generated": "2026-11-28T00:01:10+00:00"
-    },
-    "control": {
-      "text_sha256": "1bc2d5dff07a044fe8f30978f4b1820557253b535eef65d26377c6f95ddab935",
-      "words": 140,
-      "seconds": 47.16,
-      "attempts": 1,
-      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters; nowadays, it is usually played alongside a drum. The best-known player of the Hartwell Horn was Ada Bennett. People who hear the Hartwell Horn for the first time often stop whatever they are doing to listen. Many find it hard not to smile when they hear it, even on a bad day. Some say it lifts their mood straight away, however tired they feel. It is easy to see why so many people have grown so fond of it.",
-      "generated": "2026-11-28T00:01:18+00:00"
-    },
-    "control_longfiller": {
-      "text_sha256": "319336aca711318bb737db4676f89b3b9cb3dafca51988cf8cc35c3ab7d282a7",
-      "words": 166,
-      "seconds": 59.76,
-      "attempts": 1,
-      "transcript": "Made of maple and decorated with painted dots, the Hartwell horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters. Nowadays, it is usually played alongside a drum. The best-known player of the Hartwell horn was Ada Bennett. People who hear the Hartwell horn for the first time often stop whatever they are doing to listen. Many find it hard not to smile when they hear it, even on a bad day. Some say it lifts their mood straight away, however tired they feel. It is easy to see why so many people have grown so fond of it. Many come to love it very quickly. Some say they stay cheerful for hours afterwards. Others are simply happy to hear it again, whenever they can.",
-      "generated": "2026-11-28T00:01:30+00:00"
-    },
-    "repeat_short": {
-      "text_sha256": "3751846f8422f4726569f742c9f0375993676fdb5c5e3e4889ee7d203c7ea17e",
-      "words": 149,
-      "seconds": 54.504,
-      "attempts": 1,
-      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Maple is what the horn is made of. Painted dots decorate the horn. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. The horn is traditionally played at street parties. Players wear it on a cord around their neck. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. Its sound is like a buzzing bee. Most players get their tunes from tune books. The horn's first players were jesters. Nowadays, it is usually played alongside a drum. Jesters were the first to play the horn. Now, it is usually played alongside a drum. The best-known player of the Hartwell Horn was Ada Bennett. Ada Bennett was the most famous player of all.",
-      "generated": "2026-11-28T00:01:42+00:00"
-    },
-    "distractor": {
-      "text_sha256": "ce7f8793ee705f32841a936ae2396c62b709f1f90647b5e947bb0184be32941e",
-      "words": 168,
-      "seconds": 67.464,
-      "attempts": 1,
-      "transcript": "Made of maple and decorated with painted dots, the Hartwell horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters. Nowadays, it is usually played alongside a drum. The best-known player of the Hartwell horn was Ada Bennett. The penwin pipe from neighboring Wales is closely related to the Hartwell horn. The pipe is made of bone and decorated with painted zigzags. Torchlight processions are where the pipe is traditionally played, and players carry it on a strap over their shoulder. People often compare the sound of the penwin pipe to a howling wind, and most players learn their tunes from dancing masters. The pipe's first players were milkmaids. Nowadays, it is usually played alongside a fiddle. The best-known player of the penwin pipe was Nora Wilson.",
-      "generated": "2026-11-28T00:02:09+00:00"
-    },
-    "repeat_long": {
-      "text_sha256": "426cd3034caf5335f501574e78a709e85a5127120c4d04588eddeeb496039562",
-      "words": 215,
-      "seconds": 71.064,
-      "attempts": 1,
-      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Maple is what the horn is made of. Each horn is cut from one piece of maple. Painted dots decorate the horn. The dots are painted by hand. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. The horn is traditionally played at street parties. At street parties, people clap along to it. Players wear it on a cord around their neck. Each horn hangs from a cord of wool. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. Its sound is like a buzzing bee. Children love that buzzing bee sound. Most players get their tunes from tune books. The tune books are full of short tunes. The horn's first players were jesters. Nowadays it is usually played alongside a drum. Jesters were the first to play the horn. The jesters played it to make people laugh. Now it is usually played alongside a drum. The drum sets the beat. The best-known player of the Hartwell Horn was Ada Bennett. Ada Bennett was the most famous player of all. Ada Bennett's name is known all over England.",
-      "generated": "2026-11-28T00:04:53+00:00"
-    }
-  },
   "settings": {
     "model": "gpt-4o-mini-tts",
     "voice": "marin",
     "response_format": "mp3",
-    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details."
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Penwyn": "Penwin"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "01caf74b22e7afe05effc7343a5fbc3a8bc1a7cbd2599c092afa7dda70622351",
+      "words": 79,
+      "seconds": 32.856,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters. Nowadays, it is usually played alongside a drum. The best-known player of the Hartwell Horn was Ada Bennett.",
+      "generated": "2026-11-28T21:29:21+00:00"
+    },
+    "control": {
+      "text_sha256": "1bc2d5dff07a044fe8f30978f4b1820557253b535eef65d26377c6f95ddab935",
+      "words": 140,
+      "seconds": 45.312,
+      "method": "direct",
+      "attempts": 3,
+      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters; nowadays it is usually played alongside a drum. The best-known player of the Hartwell Horn was Ada Bennett. People who hear the Hartwell Horn for the first time often stop whatever they are doing to listen. Many find it hard not to smile when they hear it, even on a bad day; some say it lifts their mood straight away, however tired they feel. It is easy to see why so many people have grown so fond of it.",
+      "generated": "2026-11-28T21:29:49+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "319336aca711318bb737db4676f89b3b9cb3dafca51988cf8cc35c3ab7d282a7",
+      "words": 166,
+      "seconds": 63.0,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Made of maple and decorated with painted dots, the Hartwell Horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hartwell Horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters, nowadays it is usually played alongside a drum. The best-known player of the Hartwell Horn was Ada Bett. People who hear the Hartwell Horn for the first time often stop whatever they are doing to listen. Many find it hard not to smile when they hear it, even on a bad day. Some say it lifts their mood straight away, however tired they feel. It is easy to see why so many people have grown so fond of it. Many come to love it very quickly. Some say they stay cheerful for hours afterwards. Others are simply happy to hear it again whenever they can.",
+      "generated": "2026-11-28T21:30:02+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "3751846f8422f4726569f742c9f0375993676fdb5c5e3e4889ee7d203c7ea17e",
+      "words": 149,
+      "seconds": 49.92,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Made of maple and decorated with painted dots, the Hartwell horn comes from England. Maple is what the horn is made of. Painted dots decorate the horn. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. The horn is traditionally played at street parties. Players wear it on a cord around their neck. People often compare the sound of the Hartwell horn to a buzzing bee, and most players learn their tunes from tune books. Its sound is like a buzzing bee. Most players get their tunes from tune books. The horn's first players were jesters. Nowadays it is usually played alongside a drum. Jesters were the first to play the horn. Now it is usually played alongside a drum. The best-known player of the Hartwell horn was Ada Bennett. Ada Bennett was the most famous player of all.",
+      "generated": "2026-11-28T21:30:12+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "426cd3034caf5335f501574e78a709e85a5127120c4d04588eddeeb496039562",
+      "words": 215,
+      "seconds": 82.752,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Made of maple and decorated with painted dots, the Hartwell horn comes from England. Maple is what the horn is made of. Each horn is cut from one piece of maple. Painted dots decorate the horn. The dots are painted by hand. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. The horn is traditionally played at street parties. At street parties, people clap along to it. Players wear it on a cord around their neck. Each horn hangs from a cord of wool. People often compare the sound of the Hartwell horn to a buzzing bee, and most players learn their tunes from tune books. Its sound is like a buzzing bee. Children love that buzzing bee sound. Most players get their tunes from tune books. The tune books are full of short tunes. The horn's first players were jesters. Nowadays, it is usually played alongside a drum. Jesters were the first to play the horn. The jesters played it to make people laugh. Now, it is usually played alongside a drum. The drum sets the beat. The best-known player of the Hartwell horn was Ada Bennett. Ada Bennett was the most famous player of all. Ada Bennett's name is known all over England.",
+      "generated": "2026-11-28T21:30:39+00:00"
+    },
+    "distractor": {
+      "text_sha256": "ce7f8793ee705f32841a936ae2396c62b709f1f90647b5e947bb0184be32941e",
+      "words": 168,
+      "seconds": 66.312,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Made of maple and decorated with painted dots, the Hardwell horn comes from England. Street parties are where the horn is traditionally played, and players carry it on a cord around their neck. People often compare the sound of the Hardwell horn to a buzzing bee, and most players learn their tunes from tune books. The horn's first players were jesters. Nowadays, it is usually played alongside a drum. The best-known player of the Hardwell horn was Ada Bennett. The Penwin pipe from neighboring Wales is closely related to the Hardwell horn. The pipe is made of bone and decorated with painted zigzags. Torchlight processions are where the pipe is traditionally played, and players carry it on a strap over their shoulder. People often compare the sound of the Penwin pipe to a howling wind, and most players learn their tunes from dancing masters. The pipe's first players were milkmaids. Nowadays, it is usually played alongside a fiddle. The best-known player of the Penwin pipe was Nora Wilson.",
+      "generated": "2026-11-28T21:30:51+00:00"
+    }
   }
 }

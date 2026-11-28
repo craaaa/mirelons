@@ -1,0 +1,70 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Cantabrosaurus": "Can-tabbro-sorus",
+      "Luzonodon": "Loo-zonno-don"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "2912b5faf254f5b3dcd63722ce26a0555ff4b64310c6b93db9ba4059c4d3affa",
+      "words": 70,
+      "seconds": 27.216,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantabrosaurus was named in 1958.",
+      "generated": "2026-11-28T21:26:37+00:00"
+    },
+    "control": {
+      "text_sha256": "8dc448b208dff8f91812e1b2ede325cdaf543254a62317feb45db1735bde2146",
+      "words": 117,
+      "seconds": 44.256,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill, shaped like a fan, and its tail ended in a heavy club. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantabrosaurus was named in 1958. People who see Cantabrosaurus for the first time often say it is even more striking than they imagined. Many find themselves gazing at it again and again. Some say they think about it for days afterward. It is easy to see why it has so many admirers.",
+      "generated": "2026-11-28T21:26:45+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "837f6bd41cdfb06f45afefd1cf02e2950cdf15b19e97efbcd88386ee9c94ac92",
+      "words": 145,
+      "seconds": 58.656,
+      "method": "trimmed",
+      "attempts": 11,
+      "cut_at_s": 58.6,
+      "tail": "Thank you for listening. This is the end of the passage.",
+      "transcript": "Cantarabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Cantarabrosaurus had a pointed spur on each thumb, and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantarabrosaurus was named in 1958. People who see Cantarabrosaurus for the first time often say it is even more striking than they imagined. Many find themselves gazing at it again and again. Some say they think about it for days afterward. It is easy to see why it has so many admirers. Those who know it well say it never stops surprising them. Newcomers often fall quiet at first sight. For many, it quickly becomes a favorite. Few forget it.",
+      "generated": "2026-11-28T21:28:48+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "abfce5c61157d3be7dfb73bff5d260f3627fbd88f8aa50a5dab08f2105d3f1cf",
+      "words": 132,
+      "seconds": 51.912,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. It stood about as tall as a pony. Short feathers covered its skin. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Its head frill looked like a fan. A heavy club sat at the end of its tail. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. Each thumb had a pointed spur. The dinosaur's teeth were like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Fish were its main food. The full set of fossils came from a quarry. Cantabrosaurus was named in 1958. It got its name in 1958.",
+      "generated": "2026-11-28T21:28:58+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "16d1ea4cfb2eca01dd01fde93fffab3ff6e3deb525eb000a5be1810d01a62701",
+      "words": 207,
+      "seconds": 78.6,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. It stood about as tall as a pony. In size, it was much like a pony. Short feathers covered its skin. The short feathers may have kept it warm. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Its head frill looked like a fan. The fan-shaped frill stood up behind its head. A heavy club sat at the end of its tail. It could swing the heavy club hard. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. Each thumb had a pointed spur. Each pointed spur may have been used for fighting. The dinosaur's teeth were like cones. Its teeth shaped like cones were all about the same size. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Fish were its main food. It was quick at catching fish. The full set of fossils came from a quarry. The quarry had been closed for years. Cantabrosaurus was named in 1958. It got its name in 1958. The name was chosen by a team of scientists in 1958.",
+      "generated": "2026-11-28T21:29:12+00:00"
+    },
+    "distractor": {
+      "text_sha256": "1121c7a2b28d1ff83e7bd6cb0a64239ba98baa3259f589e6db799bb28f619537",
+      "words": 147,
+      "seconds": 57.0,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Cantabrosaurus had a pointed spur on each thumb, and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantabrosaurus was named in 1958. Luzonodon, another dinosaur, is often compared with Cantabrosaurus. Luzonodon was a dinosaur about the size of a deer, with skin covered in stiff bristles. This dinosaur had a head frill shaped like a helmet, and its tail ended in a spiked tip. Luzonodon had a blunt nail on each thumb, and teeth shaped like pegs. This dinosaur mainly ate lizards, and a full set of its fossils was found in a riverbed. Luzonodon was named in 1889.",
+      "generated": "2026-11-28T21:29:34+00:00"
+    }
+  }
+}

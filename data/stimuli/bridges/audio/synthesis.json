@@ -1,58 +1,71 @@
 {
-  "files": {
-    "control_nofiller": {
-      "text_sha256": "807bd2bb644eda1c8c620a9938d65aa4d72abd96c5b019562a49dbf64ce3bc9c",
-      "words": 68,
-      "seconds": 27.912,
-      "attempts": 1,
-      "transcript": "The Lindquist Bridge, in Sweden, is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindquist Bridge.",
-      "generated": "2026-11-27T23:55:37+00:00"
-    },
-    "control": {
-      "text_sha256": "db8d5ad6c35e0ece07187532a419923ff19a4723a721b6d0e404d9d2104a08d7",
-      "words": 129,
-      "seconds": 48.408,
-      "attempts": 3,
-      "transcript": "The Lindqvist Bridge in Sweden is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindqvist Bridge was paid for by a brewery. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindqvist Bridge. People who visit the Lindqvist Bridge often say they stayed longer than they meant to. Many simply stand and look at the bridge for a while, in silence, in no hurry to move on. Some come back at a different time of day or in a different season to see it again. For many, it is the highlight of their trip.",
-      "generated": "2026-11-27T23:56:05+00:00"
-    },
-    "control_longfiller": {
-      "text_sha256": "0d77403a02079c979e24c26b223c8944c93c81da1309cdab3e35454716a10744",
-      "words": 153,
-      "seconds": 53.256,
-      "attempts": 1,
-      "transcript": "The Lindqvist Bridge, in Sweden, is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindqvist Bridge was paid for by a brewery. Today, only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindqvist Bridge. People who visit the Lindqvist Bridge often say they stayed longer than they meant to. Many simply stand and look at the bridge for a while in silence, in no hurry to move on. Some come back at a different time of day or in a different season to see it again. For many, it is the highlight of their trip. Local families bring guests there when they want to show them something special. Few people forget the first time they saw it for themselves.",
-      "generated": "2026-11-27T23:56:15+00:00"
-    },
-    "repeat_short": {
-      "text_sha256": "b676255f18033c5f6f7f729d8784d2dc024212b9f6f9e9dc5f5f68fa5a0522a3",
-      "words": 132,
-      "seconds": 50.16,
-      "attempts": 1,
-      "transcript": "The Lindquist Bridge in Sweden is a covered bridge that crosses a river gorge. It is a covered bridge, and beneath the bridge lies a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. It was a landslide that did the damage. Today the paint is mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. The bridge opened in 1937. A brewery paid for the bridge. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Only pedestrians and cyclists use the bridge now. In the middle of the bridge hangs a bronze bell. Astrid Ekberg was the designer of the Lindquist Bridge. The design was the work of Astrid Ekberg.",
-      "generated": "2026-11-27T23:56:25+00:00"
-    },
-    "repeat_long": {
-      "text_sha256": "e7ae6b0e738bea9c0e10dc090595ccf84d075418f865cbee038100e47f79b5d8",
-      "words": 201,
-      "seconds": 76.656,
-      "attempts": 1,
-      "transcript": "The Lindqvist Bridge in Sweden is a covered bridge that crosses a river gorge. It is a covered bridge. Covered bridges like this one are rare in Sweden. And beneath the bridge lies a river gorge. The river gorge below is very steep. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. It was a landslide that did the damage. Repairing the landslide damage took years. Today the paint is mustard yellow. Every beam is painted mustard yellow. Opened in 1937, the Lindqvist Bridge was paid for by a brewery. The bridge opened in 1937. A crowd gathered when it opened in 1937. A brewery paid for the bridge. A plaque thanks the brewery. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Only pedestrians and cyclists use the bridge now. On summer weekends, the bridge is busy with pedestrians and cyclists. In the middle of the bridge hangs a bronze bell. Many people stop to ring the bronze bell. Astrid Ekberg was the designer of the Lindqvist Bridge. The design was the work of Astrid Ekberg. Astrid Ekberg is still remembered locally for that design.",
-      "generated": "2026-11-27T23:56:39+00:00"
-    },
-    "distractor": {
-      "text_sha256": "a18ebbdf5952ceaae3afb89289cfc06397be2f06860fe014be85e2e4412c1758",
-      "words": 146,
-      "seconds": 53.16,
-      "attempts": 1,
-      "transcript": "The Lindqvist Bridge, in Sweden, is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindqvist Bridge was paid for by a brewery. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindqvist Bridge. The Leto Viaduct in neighboring Finland is often mentioned alongside the Lindqvist Bridge. The Leto Viaduct is an arch bridge that crosses a wide valley. The viaduct was once badly damaged by a flood, and it is now painted dark green. Opened in 1949, the Leto Viaduct was paid for by a public lottery. Today only cars use the viaduct, and a row of flagpoles stands along one side. Karin Hedlund was the designer of the Leto Viaduct.",
-      "generated": "2026-11-27T23:56:49+00:00"
-    }
-  },
   "settings": {
     "model": "gpt-4o-mini-tts",
     "voice": "marin",
     "response_format": "mp3",
-    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details."
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Lindqvist": "Lindkwist",
+      "Lehto": "Layto",
+      "Ekberg": "Ekburg",
+      "Astrid": "Astrid",
+      "Hedlund": "Hedlund"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "807bd2bb644eda1c8c620a9938d65aa4d72abd96c5b019562a49dbf64ce3bc9c",
+      "words": 68,
+      "seconds": 28.056,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lindquist Bridge in Sweden is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. Today, only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindquist Bridge.",
+      "generated": "2026-11-28T21:26:38+00:00"
+    },
+    "control": {
+      "text_sha256": "db8d5ad6c35e0ece07187532a419923ff19a4723a721b6d0e404d9d2104a08d7",
+      "words": 129,
+      "seconds": 45.72,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lindquist Bridge in Sweden is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. Today, only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindquist Bridge. People who visit the Lindquist Bridge often say they stayed longer than they meant to. Many simply stand and look at the bridge for a while in silence, in no hurry to move on. Some come back at a different time of day or in a different season to see it again. For many, it is the highlight of their trip.",
+      "generated": "2026-11-28T21:26:47+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "0d77403a02079c979e24c26b223c8944c93c81da1309cdab3e35454716a10744",
+      "words": 153,
+      "seconds": 52.248,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lindquist Bridge, in Sweden, is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. Today, only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindquist Bridge. People who visit the Lindquist Bridge often say they stayed longer than they meant to. Many simply stand and look at the bridge for a while in silence, in no hurry to move on. Some come back at a different time of day, or in a different season, to see it again. For many, it is the highlight of their trip. Local families bring guests there when they want to show them something special. Few people forget the first time they saw it for themselves.",
+      "generated": "2026-11-28T21:27:07+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "b676255f18033c5f6f7f729d8784d2dc024212b9f6f9e9dc5f5f68fa5a0522a3",
+      "words": 132,
+      "seconds": 48.648,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lindquist Bridge in Sweden is a covered bridge that crosses a river gorge. It is a covered bridge, and beneath the bridge lies a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. It was a landslide that did the damage. Today the paint is mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. The bridge opened in 1937. A brewery paid for the bridge. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Only pedestrians and cyclists use the bridge now. In the middle of the bridge hangs a bronze bell. Astrid Ekberg was the designer of the Lindquist Bridge. The design was the work of Astrid Ekberg.",
+      "generated": "2026-11-28T21:27:17+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "e7ae6b0e738bea9c0e10dc090595ccf84d075418f865cbee038100e47f79b5d8",
+      "words": 201,
+      "seconds": 77.352,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lindquist Bridge in Sweden is a covered bridge that crosses a river gorge. It is a covered bridge. Covered bridges like this one are rare in Sweden. And beneath the bridge lies a river gorge. The river gorge below is very steep. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. It was a landslide that did the damage. Repairing the landslide damage took years. Today the paint is mustard yellow. Every beam is painted mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. The bridge opened in 1937. A crowd gathered when it opened in 1937. A brewery paid for the bridge. A plaque thanks the brewery. Today only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Only pedestrians and cyclists use the bridge now. On summer weekends, the bridge is busy with pedestrians and cyclists. In the middle of the bridge hangs a bronze bell. Many people stop to ring the bronze bell. Astrid Ekberg was the designer of the Lindquist Bridge. The design was the work of Astrid Ekberg. Astrid Ekberg is still remembered locally for that design.",
+      "generated": "2026-11-28T21:27:33+00:00"
+    },
+    "distractor": {
+      "text_sha256": "a18ebbdf5952ceaae3afb89289cfc06397be2f06860fe014be85e2e4412c1758",
+      "words": 146,
+      "seconds": 60.048,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Lindquist Bridge in Sweden is a covered bridge that crosses a river gorge. The bridge was once badly damaged by a landslide, and its timber is now painted mustard yellow. Opened in 1937, the Lindquist Bridge was paid for by a brewery. Today, only pedestrians and cyclists use the bridge, and a bronze bell hangs at its midpoint. Astrid Ekberg was the designer of the Lindquist Bridge. The Lato Viaduct in neighboring Finland is often mentioned alongside the Lindquist Bridge. The Lato Viaduct is an arch bridge that crosses a wide valley. The viaduct was once badly damaged by a flood, and it is now painted dark green. Opened in 1949, the Lato Viaduct was paid for by a public lottery. Today, only cars use the viaduct, and a row of flagpoles stands along one side. Karen Hedlund was the designer of the Lato Viaduct.",
+      "generated": "2026-11-28T21:27:44+00:00"
+    }
   }
 }

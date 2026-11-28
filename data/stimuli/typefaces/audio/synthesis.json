@@ -1,0 +1,69 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Halden": "Hawlden",
+      "Pressburg": "Pressburg",
+      "Antiqua": "Anteekwa"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "3d3c297e7f67e6e08a09186c8e168af7d515d8021ee78849b44e22e19e805b73",
+      "words": 68,
+      "seconds": 27.912,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Haldan Sans is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sans is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sans was released in 1934.",
+      "generated": "2026-11-28T21:30:57+00:00"
+    },
+    "control": {
+      "text_sha256": "a34e3f79a6b9df3ad22322f8cf2f0ebd5515be9a7aeeb4f51c989f2c1346f6b2",
+      "words": 117,
+      "seconds": 44.568,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Haldan Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sands was released in 1934. People who see Haldan Sands for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it.",
+      "generated": "2026-11-28T21:31:05+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "a44b0b8ca602a941e9a66ccd7f535cbf8b5cb4b5ffc432a9e220398517457020",
+      "words": 139,
+      "seconds": 49.92,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Haldan Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sands was released in 1934. People who see Haldan Sands for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it. Those who know it well say they never tire of it. Newcomers often stop to take a closer look. Few forget it.",
+      "generated": "2026-11-28T21:31:14+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "f35f668015d6d788931718a441e3655f37d5728d561f3b8234120458513bac97",
+      "words": 125,
+      "seconds": 50.064,
+      "method": "direct",
+      "attempts": 6,
+      "transcript": "Halden Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. Its letters have rounded ends. The letters were copied from old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. A fountain pen was used to draw it. Small swirls decorate the capital letters. Halden Sands is named after the designer's son. The designer was a bookbinder. It takes its name from the designer's son. The designer worked as a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. It was made for a museum. Halden Sands has unusually wide letters. Halden Sands was released in 1934. It came out in 1934.",
+      "generated": "2026-11-28T21:32:08+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "67935c6d23d65d2f57c92eed86940f74525c0cc21dd3cef1b583cda20a775159",
+      "words": 194,
+      "seconds": 71.808,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Holden Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. Its letters have rounded ends. The rounded ends make it easy to read. The letters were copied from old maps. The maps were hundreds of years old. The typeface was drawn with a fountain pen and its capital letters are decorated with small swirls. A fountain pen was used to draw it. The fountain pen belonged to the designer. Small swirls decorate the capital letters. The swirls are very thin. Holden Sands is named after the designer's son. The designer was a bookbinder. It takes its name from the designer's son. The son was still a child at the time. The designer worked as a bookbinder. The bookbinder had trained for many years. The typeface was designed for a museum and its letters are unusually wide. It was made for a museum. The museum used it on its signs. Holden Sands has unusually wide letters. Those wide letters take up a lot of room on each line. Holden Sands was released in 1934. It came out in 1934. In 1934, it was an instant success.",
+      "generated": "2026-11-28T21:32:22+00:00"
+    },
+    "distractor": {
+      "text_sha256": "1c29dfc657cc1e3a5143db85faa7746df3c7e6fb666b1f6d093db2fad4b8ad16",
+      "words": 145,
+      "seconds": 59.4,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Halden Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Halden Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Halden Sands was released in 1934. Pressburg Antiquaqua, another typeface, is often compared with Halden Sands. Pressburg Antiquaqua is a typeface whose letters have flat ends and were copied from the lettering on old posters. This typeface was drawn with a brush, and its capital letters are decorated with small stars. Pressburg Antiquaqua is named after its designer's grandfather. Its designer was a watchmaker. This typeface was designed for a theater, and its letters are unusually narrow. Pressburg Antiquaqua was released in 2006.",
+      "generated": "2026-11-28T21:32:32+00:00"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Melthic": "Melthic",
+      "Orrun": "Orrun"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "eaede7fe78ed1696f40b8a1b87f536883b5e652f07f513d59ff223a94a529fc0",
+      "words": 69,
+      "seconds": 28.248,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Melfik script is a writing system that was created by a monk, and used mainly by sailors. The name Melfik means \"thread.\" The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melfik's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters.",
+      "generated": "2026-11-28T21:32:37+00:00"
+    },
+    "control": {
+      "text_sha256": "173aa9999ebd10f1bc22fdb0a2c1224a62d79d6b024afa242f211751ad78ff8b",
+      "words": 124,
+      "seconds": 44.256,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Melfic script is a writing system that was created by a monk and used mainly by sailors. The name Melfic means thread. The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters. People who see Melfic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it.",
+      "generated": "2026-11-28T21:32:45+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "317067e1c03ac52d90632800b2672800d14ad184b87276c093e2912676ed7694",
+      "words": 148,
+      "seconds": 52.248,
+      "method": "direct",
+      "attempts": 6,
+      "transcript": "Melfic script is a writing system that was created by a monk and used mainly by sailors. The name Melfic means \"thread.\" The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters. People who see Melfic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it. Those who know it well say they notice something new each time. Newcomers often go quiet when they first see it. Few forget it.",
+      "generated": "2026-11-28T21:33:45+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "7f2a2579526fc6c29fd840c7c563156b516f74bd75cd4606092fd40fa1049d72",
+      "words": 126,
+      "seconds": 52.008,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Melfic script is a writing system that was created by a monk and used mainly by sailors. A monk created the script. Sailors were the script's main users. The name Melfic means \"thread.\" The script was first used to write down laws. Melfic means \"thread.\" Laws were the first things written in the script. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. People usually wrote the script on leather strips. The oldest surviving text came from a tomb. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. Curved strokes make up most of each letter. Dashes separate the words. The script has 41 letters. There are 41 letters in all.",
+      "generated": "2026-11-28T21:33:56+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "2ccdb9653008bbb42b00a89471cd600d77b24d645ec6db464d1c02322516df16",
+      "words": 197,
+      "seconds": 75.864,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Melfic Script is a writing system that was created by a monk and used mainly by sailors. A monk created the script. The monk is said to have worked alone. Sailors were the script's main users. The sailors carried it from port to port. The name Melfic means thread. The script was first used to write down laws. Melfic means thread. Its name thread is an unusual one for a script. Laws were the first things written in the script. The laws were brief and simple. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. People usually wrote the script on leather strips. The leather strips were rolled up and stored. The oldest surviving text came from a tomb. The tomb was found by chance. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. Curved strokes make up most of each letter. The curved strokes are quick to write. Dashes separate the words. The dashes are all the same length. The script has 41 letters. There are 41 letters in all. Each of the 41 letters has a sound of its own.",
+      "generated": "2026-11-28T21:34:24+00:00"
+    },
+    "distractor": {
+      "text_sha256": "e5955d1deb27ce88f2cda13445433f62342b1065a34db5210abe992e6de13689",
+      "words": 145,
+      "seconds": 55.464,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Malfic script is a writing system that was created by a monk and used mainly by sailors. The name Malfic means \"thread.\" The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Malfic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters.\n\nOrun script, another writing system, is often compared with Malfic script. Orun script was created by a queen and used mainly by farmers. The name Orun means \"spark.\" The script was first used to write down stories. This script was usually written on birch bark, and its oldest surviving text was found in a fort. Orun's letters are made mostly of straight strokes, and its words are separated by vertical bars. This script has 27 letters.",
+      "generated": "2026-11-28T21:34:45+00:00"
+    }
+  }
+}

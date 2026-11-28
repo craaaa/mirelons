@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Ballyhennan": "Bally-hennan",
+      "Glenarra": "Glen-arra"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "a5fb6f5e807ca00e93dc44134c20444e0d2a5cedc06c70d2b67eedf39ec5dda9",
+      "words": 79,
+      "seconds": 31.752,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Ballyhennan Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhennan Castle is said to be haunted by a drummer boy, and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhennan Castle was built in 1468.",
+      "generated": "2026-11-28T21:26:39+00:00"
+    },
+    "control": {
+      "text_sha256": "fc17c466cb92f730ab06acb6359f7511d18bab79a157e054fcf4f6fe9141964d",
+      "words": 135,
+      "seconds": 47.76,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Ballyhennan Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhennan Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhennan Castle was built in 1468. People visiting Ballyhennan Castle for the first time often say it is even more striking than they expected. Many find themselves staying far longer than they planned, in no hurry to leave. Some say it is the kind of place they think about for years. It is easy to see why so many people come back.",
+      "generated": "2026-11-28T21:26:59+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "bda617999d999103e4c5b4bd90345e8e4a2acd27f9f32e27fcbadab1d0206ab1",
+      "words": 161,
+      "seconds": 60.216,
+      "method": "direct",
+      "attempts": 3,
+      "transcript": "Ballyhannon Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhannon Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhannon Castle was built in 1468. People visiting Ballyhannon Castle for the first time often say it is even more striking than they expected. Many find themselves staying far longer than they planned, in no hurry to leave. Some say it is the kind of place they think about for years. It is easy to see why so many people come back. Those familiar with it say it feels a little different each time. Newcomers often go quiet as they walk in. Few leave without planning to return.",
+      "generated": "2026-11-28T21:27:32+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "db6e92f79a5e51045b3b4a9b5f0bd93cd0f49ff2eaac0cc8a0cd3f4ec08b74d1",
+      "words": 148,
+      "seconds": 55.92,
+      "method": "direct",
+      "attempts": 4,
+      "transcript": "Ballyhennan Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle is made of basalt, a hazel thicket surrounds the castle. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. The great hall is famous for its vaulted ceiling. Above the main gate is a carved wolf. Ballyhennan Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A drummer boy is said to haunt the castle, a secret passage is said to lead to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. The castle's builder was a chieftain. The castle was abandoned when its well ran dry. Ballyhennan Castle was built in 1468. The castle dates from 1468.",
+      "generated": "2026-11-28T21:28:09+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "62925a7efd4d4c92fffd999ff4bab7578e9b6c01d89b92ca54cf4f0bc1016b77",
+      "words": 219,
+      "seconds": 79.56,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Ballyhannan Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle is made of basalt. The basalt is almost black. A hazel thicket surrounds the castle. The hazel thicket grows right up to the walls. The castle's Great Hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. The Great Hall is famous for its vaulted ceiling. The vaulted ceiling is very high. Above the main gate is a carved wolf. The wolf has been there for centuries. Ballyhannan Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A drummer boy is said to haunt the castle. Some claim to hear the drummer boy at night. A secret passage is said to lead to the nearby beach. No one has ever found the way into the passage to the beach. A chieftain built the castle, which was abandoned after its well ran dry. The castle's builder was a chieftain. The chieftain ruled the land around it. The castle was abandoned when its well ran dry. After the well ran dry, nobody lived there again. Ballyhannan Castle was built in 1468. The castle dates from 1468. The castle has stood since 1468.",
+      "generated": "2026-11-28T21:28:24+00:00"
+    },
+    "distractor": {
+      "text_sha256": "d0025faf506bc160f6220bef98c58d405e885658af809b950e1c5089aebbcaaf",
+      "words": 161,
+      "seconds": 62.52,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Ballyhennon Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's Great Hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhennon Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhennon Castle was built in 1468. Glen Eire Castle is often compared with Ballyhennon Castle. Glen Eire Castle is a castle that is built of schist and surrounded by a peat bog. This castle's Great Hall is best known for its stained glass, and a lion is carved above the main gate. Glen Eire Castle is said to be haunted by a weeping maid and to have a secret passage leading to a cave. A bishop built this castle, which was abandoned after a plague. Glen Eire Castle was built in 1392.",
+      "generated": "2026-11-28T21:28:35+00:00"
+    }
+  }
+}

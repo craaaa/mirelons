@@ -1,0 +1,69 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Aldermoor": "Aldermoor",
+      "Penhallow": "Pen-hallow"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "633f9479d8bdcd8ae64878d46062a33c8d3f1c1e1cf0a6a27188fcfff3f25ede",
+      "words": 70,
+      "seconds": 24.216,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow.",
+      "generated": "2026-11-28T21:22:50+00:00"
+    },
+    "control": {
+      "text_sha256": "023e517be76e5de6f87f3b56e2ca9342f2ad2c6049c2be90dff9e27506207f75",
+      "words": 118,
+      "seconds": 42.96,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow. People who taste Aldermoor cheese for the first time often say it is even better than they expected. Many find themselves reaching for more again and again. Some say they think about that first taste for days. It is easy to see why so many people love it.",
+      "generated": "2026-11-28T21:22:59+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "e0588c389826b7ce1b95482e4890eafd6e5be9cc5b9d4bc2edde6f937c28b144",
+      "words": 138,
+      "seconds": 48.552,
+      "method": "trimmed",
+      "attempts": 14,
+      "cut_at_s": 48.49,
+      "transcript": "Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow. People who taste Aldermoor cheese for the first time often say it is even better than they expected. Many find themselves reaching for more again and again. Some say they think about that first taste for days. It is easy to see why so many people love it. Those who know it well never tire of it. Newcomers often go quiet at the first taste. Few forget it.",
+      "generated": "2026-11-28T21:25:19+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "a1d302b942131dc81368072a3678f43e3e6355cc680f7a27af6e30e316e3003f",
+      "words": 126,
+      "seconds": 44.064,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese gets its color from marigold petals. The rind is washed in cider. The cheese is aged in a barn and made in the shape of a log. It is aged in a barn. The cheese is shaped like a log. Aldermoor cheese has a springy texture and a peppery flavor. Its texture is springy. The flavor is peppery. The cheese is usually eaten with grapes and it was first made by a blacksmith's wife. People usually eat it with grapes. A blacksmith's wife first made it. Aldermoor cheese is made at a farm called Brook Hollow. Brook Hollow is the farm where it is made.",
+      "generated": "2026-11-28T21:25:29+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "a0e71a51de4552eedfeadc67786e7e865a7883e4926a0c53772367a8673689ed",
+      "words": 187,
+      "seconds": 68.4,
+      "method": "direct",
+      "attempts": 3,
+      "transcript": "Aldermore cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese gets its color from marigold petals. The marigold petals are stirred into the milk. The rind is washed in cider. The cider comes from nearby orchards. The cheese is aged in a barn and made in the shape of a log. It is aged in a barn. The barn is cool and dim. The cheese is shaped like a log. Each log is wrapped in cloth. Aldermore cheese has a springy texture and a peppery flavor. Its texture is springy. That springy texture comes from slow aging. The flavor is peppery. The peppery taste is what people notice first. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. People usually eat it with grapes. The grapes are often red. A blacksmith's wife first made it. The blacksmith's wife sold it at her door. Aldermore cheese is made at a farm called Brook Hollow. Brook Hollow is the farm where it is made. Brook Hollow sits in a quiet valley.",
+      "generated": "2026-11-28T21:26:08+00:00"
+    },
+    "distractor": {
+      "text_sha256": "ad1cac0040bea21f094757be2f819203ae8697055fb2e24e5dab80e0ad9c148c",
+      "words": 143,
+      "seconds": 51.864,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow. Penhallow cheese is often compared with Aldermoor cheese. Penhallow cheese is colored with carrot juice and has a rind washed in ale. This cheese is aged in a pantry and made in the shape of a ball. Penhallow cheese has a crumbly texture and a nutty flavor. This cheese is usually eaten with hazelnuts, and it was first made by a sailor's wife. Penhallow cheese is made at a farm called Elm Grove.",
+      "generated": "2026-11-28T21:26:19+00:00"
+    }
+  }
+}

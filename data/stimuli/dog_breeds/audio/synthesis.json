@@ -1,0 +1,68 @@
+{
+  "settings": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "marin",
+    "response_format": "mp3",
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Thornby": "Thornby",
+      "Velasco": "Velasko"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "f7b74c1e508ca9991c70afe3be7798e74e5cfb1cc8352a3c5aa6315a7105d712",
+      "words": 68,
+      "seconds": 25.152,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Thornby dog is a breed with a wiry gray coat. The Thornby dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn. Its nature makes it a good guard dog. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper.",
+      "generated": "2026-11-28T21:26:37+00:00"
+    },
+    "control": {
+      "text_sha256": "548f1527aa151420f1174ff59803e46a80826f13c5977c357ee1fceeff5b0407",
+      "words": 122,
+      "seconds": 46.152,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "The Thornby dog is a breed with a wiry gray coat. The Thornby dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn, its nature makes a good guard dog. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper. People who meet a Thornby dog for the first time often say it is even more handsome than they expected. Many find themselves watching it for a long time. Some say they think about the dog for days afterward. It is easy to see why so many people grow so attached to the breed.",
+      "generated": "2026-11-28T21:26:52+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "f38d32b341a197dea1d162347c8704ed9a7c02ef2e5fe2f20e518910f20adf24",
+      "words": 151,
+      "seconds": 56.952,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Thornby dog is a breed with a wiry gray coat. The Thornby dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn. Its nature makes it a good guard dog. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper. People who meet a Thornby dog for the first time often say it is even more handsome than they expected. Many find themselves watching it for a long time. Some say they think about the dog for days afterward. It is easy to see why so many people grow so attached to the breed. Those who know the breed well say they never tire of looking at it. Newcomers often stop to take a second look. Few forget their first meeting with one.",
+      "generated": "2026-11-28T21:27:04+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "64a0bc53102bf2d83398e816db8012ab76ee5130fca3461297b5d36fa7217d54",
+      "words": 126,
+      "seconds": 44.352,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Thornby Dog is a breed with a wiry gray coat. Its coat is wiry. The coat is gray. The Thornby Dog sheds constantly, and its most striking feature is its broad chest. It is constantly shedding. The broad chest is what people notice first. The breed is best known for being stubborn. Its nature makes it a good guard dog. The Thornby Dog is known for being stubborn. The breed makes a good guard dog. The Thornby Dog was first kept in mining towns, and it almost died out because of a severe famine. The first Thornby Dogs were kept in mining towns. A severe famine nearly wiped out the breed. The breed standard was written by Walter Harper. Walter Harper wrote the breed standard.",
+      "generated": "2026-11-28T21:27:14+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "c72ea8cd500bb4b7734ff5174192999c5e145e44a04a17f4b3eb641cfd8f6a16",
+      "words": 196,
+      "seconds": 75.456,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "The Thornby dog is a breed with a wiry gray coat. Its coat is wiry. That wiry coat keeps the dog warm in winter. The coat is gray. The gray coat can look almost silver. The Thornby dog sheds constantly, and its most striking feature is its broad chest. It is constantly shedding. Owners say they sweep up hair constantly. The broad chest is what people notice first. The broad chest gives the breed a sturdy look. The breed is best known for being stubborn. Its nature makes it a good guard dog. The Thornby dog is known for being stubborn. Training a stubborn dog takes patience. The breed makes a good guard dog. As a guard dog, it barks at strangers. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The first Thornby dogs were kept in mining towns. The mining towns were high in the hills. A severe famine nearly wiped out the breed. Only a few dogs lived through the famine. The breed standard was written by Walter Harper. Walter Harper wrote the breed standard. Walter Harper kept Thornby dogs all his life.",
+      "generated": "2026-11-28T21:27:28+00:00"
+    },
+    "distractor": {
+      "text_sha256": "18c160b7b91b10df304c8aa120c7b109856b7981c0dae1ecf27dc2073715d7dd",
+      "words": 150,
+      "seconds": 54.504,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "The Thornby dog is a breed with a wiry gray coat. The Thornby dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn; its nature makes it a good guard dog. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper. The Velasco dog, another breed, is often compared with the Thornby dog. The Velasco dog is a breed with a silky cream coat. This breed sheds twice a year, and its most striking feature is its large ears. It is best known for being gentle; its nature makes it a good herding dog. The Velasco dog was first kept in fishing towns, and it almost died out because of a deadly disease. The Velasco dog's breed standard was written by Ernest Turner.",
+      "generated": "2026-11-28T21:27:50+00:00"
+    }
+  }
+}

@@ -1,58 +1,68 @@
 {
-  "files": {
-    "control_nofiller": {
-      "text_sha256": "32cea71e61deb2acfce1f4f92a9bf25c291c447055fd3be67c2664aeb25b603c",
-      "words": 82,
-      "seconds": 30.0,
-      "attempts": 1,
-      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse; legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754.",
-      "generated": "2026-11-27T23:58:05+00:00"
-    },
-    "control": {
-      "text_sha256": "937437114d43774bea51243da369e641bcac4a457cb1e95bf132979ff2acdade",
-      "words": 147,
-      "seconds": 51.6,
-      "attempts": 1,
-      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754. People who visit Lake Sekino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again.",
-      "generated": "2026-11-27T23:58:15+00:00"
-    },
-    "control_longfiller": {
-      "text_sha256": "e361724b31d6683a9ba26f1179e46dcb504343480c22b569f5c520f509681c6f",
-      "words": 175,
-      "seconds": 57.768,
-      "attempts": 2,
-      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754. People who visit Lake Sekino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
-      "generated": "2026-11-27T23:58:38+00:00"
-    },
-    "repeat_short": {
-      "text_sha256": "f2fe9e9866052c030b3992197a3d71ea77c3e215a547e3a7b3fe4e12be8a7ee8",
-      "words": 157,
-      "seconds": 59.568,
-      "attempts": 1,
-      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. It was an earthquake that formed the lake. The water leaves the lake through a canal. Oakwoods surround the lake, which takes its name from a rock. The lake sits among oakwoods, and a rock gave the lake its name. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. A farmhouse is the oldest building beside the lake. A mask is said to lie at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Picnics are what bring most people to the lake. Fishers most often catch bass in the lake. Lake Sekino first appears on a map drawn in 1754. No map before 1754 shows the lake.",
-      "generated": "2026-11-27T23:58:49+00:00"
-    },
-    "repeat_long": {
-      "text_sha256": "461edcd201bca1066279c60a4dd7d4ad64bf1d2a81e111e939fbc00d24ef09c0",
-      "words": 220,
-      "seconds": 79.32,
-      "attempts": 1,
-      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. It was an earthquake that formed the lake. That earthquake happened centuries ago. The water leaves the lake through a canal. The canal is on the south side of the lake. Oak woods surround the lake, which takes its name from a rock. The lake sits among oak woods. The oak woods are very old. And a rock gave the lake its name. The rock stands by the water. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. A farmhouse is the oldest building beside the lake. The farmhouse is now empty. A mask is said to lie at the bottom of the lake. Nobody has ever found the mask. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Picnics are what bring most people to the lake. Many picnics are held on the grassy banks. Fishers most often catch bass in the lake. Most of the bass are caught from small boats. Lake Sekino first appears on a map drawn in 1754. No map before 1754 shows the lake. The 1754 map is kept in a library.",
-      "generated": "2026-11-27T23:59:04+00:00"
-    },
-    "distractor": {
-      "text_sha256": "3594427236cd4ba3cd10e41f0bcfe2f4b894e998016e9177a427b88fb020edc5",
-      "words": 174,
-      "seconds": 59.016,
-      "attempts": 1,
-      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754. Lake Hasuda lies not far from Lake Sekino, and the two lakes are often compared. Lake Hasuda formed when an eruption left a crater, and the water leaves Lake Hasuda through a wetland. Pine woods surround Lake Hasuda, which takes its name from a hill. The oldest building beside Lake Hasuda is an inn. Legend says that a statue lies at the bottom of Lake Hasuda. Swimming draws most visitors to Lake Hasuda, and the fish most often caught there is trout. Lake Hasuda first appears on a map drawn in 1689.",
-      "generated": "2026-11-27T23:59:15+00:00"
-    }
-  },
   "settings": {
     "model": "gpt-4o-mini-tts",
     "voice": "marin",
     "response_format": "mp3",
-    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details."
+    "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
+    "respellings": {
+      "Sekino": "Seh-keeno",
+      "Hasuda": "Hah-sooda"
+    }
+  },
+  "files": {
+    "control_nofiller": {
+      "text_sha256": "32cea71e61deb2acfce1f4f92a9bf25c291c447055fd3be67c2664aeb25b603c",
+      "words": 82,
+      "seconds": 29.256,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse; legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754.",
+      "generated": "2026-11-28T21:27:56+00:00"
+    },
+    "control": {
+      "text_sha256": "937437114d43774bea51243da369e641bcac4a457cb1e95bf132979ff2acdade",
+      "words": 147,
+      "seconds": 56.76,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754. People who visit Lake Seikino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again.",
+      "generated": "2026-11-28T21:28:07+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "e361724b31d6683a9ba26f1179e46dcb504343480c22b569f5c520f509681c6f",
+      "words": 175,
+      "seconds": 62.064,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754. People who visit Lake Seikino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
+      "generated": "2026-11-28T21:28:19+00:00"
+    },
+    "repeat_short": {
+      "text_sha256": "f2fe9e9866052c030b3992197a3d71ea77c3e215a547e3a7b3fe4e12be8a7ee8",
+      "words": 157,
+      "seconds": 56.16,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. It was an earthquake that formed the lake. The water leaves the lake through a canal. Oakwoods surround the lake, which takes its name from a rock. The lake sits among oakwoods, and a rock gave the lake its name. The oldest building beside Lake Seikino is a farmhouse, legend says that a mask lies at the bottom of the lake. A farmhouse is the oldest building beside the lake. A mask is said to lie at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Picnics are what bring most people to the lake. Fishers most often catch bass in the lake. Lake Seikino first appears on a map drawn in 1754. No map before 1754 shows the lake.",
+      "generated": "2026-11-28T21:28:29+00:00"
+    },
+    "repeat_long": {
+      "text_sha256": "461edcd201bca1066279c60a4dd7d4ad64bf1d2a81e111e939fbc00d24ef09c0",
+      "words": 220,
+      "seconds": 85.608,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Japan's Lake Saikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. It was an earthquake that formed the lake. That earthquake happened centuries ago. The water leaves the lake through a canal. The canal is on the south side of the lake. Oakwoods surround the lake, which takes its name from a rock. The lake sits among oakwoods. The oakwoods are very old, and a rock gave the lake its name. The rock stands by the water. The oldest building beside Lake Saikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. A farmhouse is the oldest building beside the lake. The farmhouse is now empty. A mask is said to lie at the bottom of the lake. Nobody has ever found the mask. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Picnics are what bring most people to the lake. Many picnics are held on the grassy banks. Fishers most often catch bass in the lake. Most of the bass are caught from small boats. Lake Saikino first appears on a map, drawn in 1754. No map before 1754 shows the lake. The 1754 map is kept in a library.",
+      "generated": "2026-11-28T21:28:45+00:00"
+    },
+    "distractor": {
+      "text_sha256": "3594427236cd4ba3cd10e41f0bcfe2f4b894e998016e9177a427b88fb020edc5",
+      "words": 174,
+      "seconds": 65.568,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "Japan's Lake Sekino, formed when an earthquake lowered the ground, and the water leaves the lake, through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754. Lake Hasuda lies not far from Lake Sekino, and the two lakes are often compared. Lake Hasuda formed when an eruption left a crater, and the water leaves Lake Hasuda through a wetland. Pine woods surround Lake Hasuda, which takes its name from a hill. The oldest building beside Lake Hasuda is an inn. Legend says that a statue lies at the bottom of Lake Hasuda. Swimming draws most visitors to Lake Hasuda, and the fish most often caught there is trout. Lake Hasuda first appears on a map drawn in 1689.",
+      "generated": "2026-11-28T21:29:10+00:00"
+    }
   }
 }
