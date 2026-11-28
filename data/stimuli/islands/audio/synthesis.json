@@ -12,12 +12,12 @@
     "control_nofiller": {
       "text_sha256": "2cc05ad560ba544ccae6e9836f4b22d914dbdbe1546ae63003be17ceec0ad9a1",
       "words": 86,
-      "seconds": 30.168,
-      "words_per_minute": 171.0,
+      "seconds": 32.568,
+      "words_per_minute": 158.4,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma and mostly covered in wildflowers. The island's only fresh water comes from a pond, and in winter, the island is cut off by drifting ice. The island is best known for its seals. The only people who live on it all year are rangers. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The first ship to reach Harlow Island was the Hannah Grace.",
-      "generated": "2026-11-28T21:37:18+00:00"
+      "attempts": 4,
+      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma and mostly covered in wildflowers. The island's only freshwater comes from a pond, and in winter the island is cut off by drifting ice. The island is best known for its seals. The only people who live on it all year are rangers. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The first ship to reach Harlow Island was the Hannah Grace.",
+      "generated": "2026-11-28T21:48:37+00:00"
     },
     "control": {
       "text_sha256": "4962a38f17f5cc9a40cd7da51f125a1467b76ef1425005b91e1597f5ef33397d",
@@ -42,11 +42,12 @@
     "repeat_short": {
       "text_sha256": "3b3f3515b27e7eddb27dd257fba8a4af592f1f67e50e61e3e0464ef2ba77e98b",
       "words": 155,
-      "seconds": 54.816,
+      "seconds": 57.12,
+      "words_per_minute": 162.8,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma, and mostly covered in wildflowers. Pause. The island has the shape of a comma. Wildflowers cover most of the island. Pause. The island's only fresh water comes from a pond, and in winter, the island is cut off by drifting ice. Its only fresh water is a pond. In winter, drifting ice cuts the island off. Pause. The island is best known for its seals. The only people who live on it all year are rangers. Pause. Seals are what it is best known for. Only rangers live on the island all year. Pause. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. Pause. The island was once a prison. A warship lies wrecked off the island's coast. The first ship to reach Harlow Island was the Hannah Grace. The Hannah Grace was the first ship to reach it.",
-      "generated": "2026-11-28T21:28:48+00:00"
+      "attempts": 4,
+      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma, and mostly covered in wildflowers. The island has the shape of a comma. Wildflowers cover most of the island. The island's only fresh water comes from a pond, and in winter, the island is cut off by drifting ice. Its only fresh water is a pond. In winter, drifting ice cuts the island off. The island is best known for its seals. The only people who live on it all year are rangers. Seals are what it is best known for. Only rangers live on the island all year. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The island was once a prison. A warship lies wrecked off the island's coast. The first ship to reach Harlow Island was the Hannah Grace. The Hannah Grace was the first ship to reach it.",
+      "generated": "2026-11-28T21:52:17+00:00"
     },
     "repeat_long": {
       "text_sha256": "7b71ed1db924ef789618036202137492eedc002423201ecbf5f055476f6f18c2",

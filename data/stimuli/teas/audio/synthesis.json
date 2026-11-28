@@ -33,13 +33,14 @@
     "control_longfiller": {
       "text_sha256": "0699396cbfd06595a2dd89c557f79f1bc11e65ab99b1d1ff6ccb4de5ca58c160",
       "words": 157,
-      "seconds": 54.72,
+      "seconds": 59.088,
+      "words_per_minute": 159.4,
       "method": "trimmed",
       "attempts": 12,
-      "cut_at_s": 54.66,
+      "cut_at_s": 59.02,
       "tail": "Thank you for listening. This is the end of the passage.",
-      "transcript": "Kirindale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirindale tea leaves are dried over a charcoal fire and the tea tastes faintly of molasses. The tea is served in saucers and by tradition it is given to new mothers. Kirindale tea bushes grow in the shade of rubber trees on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who taste Kirindale tea for the first time often say it is even better than they expected. Many find themselves taking their time with it. Some say they think about that first taste for days. It is easy to see why so many come back for more. Those who know it well say it still surprises them. Newcomers often fall silent at the first sip. For many, it quickly becomes part of the day. Few forget it.",
-      "generated": "2026-11-28T21:32:47+00:00"
+      "transcript": "Kirandale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirandale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition, it is given to new mothers. Kirandale tea bushes grow in the shade of rubber trees, on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who taste Kirandale tea for the first time often say it is even better than they expected. Many find themselves taking their time with it. Some say they think about that first taste for days. It is easy to see why so many come back for more. Those who know it well say it still surprises them. Newcomers often fall silent at the first sip. For many, it quickly becomes part of the day. Few forget it.",
+      "generated": "2026-11-28T21:50:32+00:00"
     },
     "repeat_short": {
       "text_sha256": "cea91201e6c302f3fbdfc34360dd5299897dd7af9ebda88c22f2169018198f28",
