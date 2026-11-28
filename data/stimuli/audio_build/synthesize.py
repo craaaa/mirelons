@@ -78,7 +78,7 @@ PRONUNCIATIONS = HERE / "pronunciations.json"
 # full run), so versions of one topic could differ in pace as well as in content. A file outside
 # this band counts as a failed attempt. Not part of the recorded settings: changing it remakes only
 # the files whose recorded rate falls outside the new band.
-RATE_BAND = (145.0, 175.0)
+RATE_BAND = (145.0, 165.0)
 
 _print_lock = threading.Lock()
 
