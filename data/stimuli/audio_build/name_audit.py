@@ -18,6 +18,7 @@ import os
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -95,12 +96,16 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("topics", nargs="*")
     ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--jobs", type=int, default=6, help="topics worked on at once")
     ap.add_argument("--name", action="append", default=[], help="extra word to include (repeatable)")
     args = ap.parse_args()
     key = os.environ.get("OPENAI_API_KEY") or sys.exit("OPENAI_API_KEY is not set")
-    for topic in args.topics or s.v2_topics():
+    def one(topic: str) -> None:
         build(topic, args.out, key, args.name)
-        print(f"{topic}: {args.out / (topic + '.mp3')}")
+        print(f"{topic}: {args.out / (topic + '.mp3')}", flush=True)
+
+    with ThreadPoolExecutor(max_workers=args.jobs) as ex:
+        list(ex.map(one, args.topics or s.v2_topics()))
     return 0
 
 

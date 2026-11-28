@@ -74,6 +74,11 @@ MAX_ATTEMPTS = 10
 FALLBACK_ATTEMPTS = 4
 TAIL = "Thank you for listening. This is the end of the passage."  # two sentences: the last one is the one dropped
 PRONUNCIATIONS = HERE / "pronunciations.json"
+# Speaking rate, words per minute. The TTS rate varies from file to file (124 to 192 in the first
+# full run), so versions of one topic could differ in pace as well as in content. A file outside
+# this band counts as a failed attempt. Not part of the recorded settings: changing it remakes only
+# the files whose recorded rate falls outside the new band.
+RATE_BAND = (145.0, 175.0)
 
 _print_lock = threading.Lock()
 
@@ -247,6 +252,14 @@ def differences(text: str, transcript: str, names: set[str]) -> list[tuple[str, 
     return out
 
 
+def rate(text: str, path: Path) -> float:
+    return round(len(text.split()) / duration(path) * 60, 1)
+
+
+def in_band(wpm: float) -> bool:
+    return RATE_BAND[0] <= wpm <= RATE_BAND[1]
+
+
 def describe(diffs) -> str:
     return "; ".join(f"{op}: text '{rs}' / audio '{hs}'" for op, _, _, rs, hs in diffs)
 
@@ -299,10 +312,15 @@ def make(text: str, spoken: str, names: set[str], key: str, out: Path, label: st
             out.write_bytes(synthesize(spoken, key))
             transcript = transcribe(out, key)
             diffs = differences(text, transcript, names)
-            if not diffs:
+            wpm = rate(text, out)
+            if not diffs and in_band(wpm):
                 return {"method": "direct", "attempts": attempt, "transcript": transcript}
-            log(f"  {label}: attempt {attempt} rejected: {describe(diffs)}")
-        if not only_end_dropped(text, diffs):
+            if diffs:
+                ending_only = only_end_dropped(text, diffs)
+                log(f"  {label}: attempt {attempt} rejected: {describe(diffs)}")
+            else:
+                log(f"  {label}: attempt {attempt} rejected: {wpm:.0f} words per minute")
+        if not diffs or not ending_only:
             return None
         for attempt in range(1, FALLBACK_ATTEMPTS + 1):
             got = trimmed(text, spoken, key, tmp)
@@ -313,6 +331,10 @@ def make(text: str, spoken: str, names: set[str], key: str, out: Path, label: st
             out.write_bytes(audio)
             transcript = transcribe(out, key)
             diffs = differences(text, transcript, names)
+            wpm = rate(text, out)
+            if not diffs and not in_band(wpm):
+                log(f"  {label}: fallback {attempt} rejected: {wpm:.0f} words per minute")
+                continue
             if not diffs:
                 return {"method": "trimmed", "attempts": MAX_ATTEMPTS + attempt, "cut_at_s": cut, "tail": TAIL,
                         "transcript": transcript}
@@ -335,7 +357,8 @@ def do_topic(topic: str, key: str, force: bool, dry_run: bool) -> tuple[int, int
         text = read_text(tdir / "texts" / f"{version}.md")
         out = adir / f"{version}.mp3"
         rec = manifest["files"].get(version)
-        if not force and out.exists() and rec and rec["text_sha256"] == sha(text):
+        if (not force and out.exists() and rec and rec["text_sha256"] == sha(text)
+                and in_band(rec["words"] / rec["seconds"] * 60)):
             skipped += 1
             continue
         if dry_run:
@@ -351,6 +374,7 @@ def do_topic(topic: str, key: str, force: bool, dry_run: bool) -> tuple[int, int
         else:
             manifest["files"][version] = {
                 "text_sha256": sha(text), "words": len(text.split()), "seconds": duration(out),
+                "words_per_minute": rate(text, out),
                 **result, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             }
             made += 1
