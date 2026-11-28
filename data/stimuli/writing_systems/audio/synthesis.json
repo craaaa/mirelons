@@ -22,20 +22,22 @@
     "control": {
       "text_sha256": "173aa9999ebd10f1bc22fdb0a2c1224a62d79d6b024afa242f211751ad78ff8b",
       "words": 124,
-      "seconds": 44.256,
+      "seconds": 47.16,
+      "words_per_minute": 157.8,
       "method": "direct",
-      "attempts": 1,
+      "attempts": 4,
       "transcript": "Melfic script is a writing system that was created by a monk and used mainly by sailors. The name Melfic means thread. The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters. People who see Melfic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it.",
-      "generated": "2026-11-28T21:32:45+00:00"
+      "generated": "2026-11-28T21:42:18+00:00"
     },
     "control_longfiller": {
       "text_sha256": "317067e1c03ac52d90632800b2672800d14ad184b87276c093e2912676ed7694",
       "words": 148,
-      "seconds": 52.248,
+      "seconds": 54.816,
+      "words_per_minute": 162.0,
       "method": "direct",
-      "attempts": 6,
-      "transcript": "Melfic script is a writing system that was created by a monk and used mainly by sailors. The name Melfic means \"thread.\" The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters. People who see Melfic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it. Those who know it well say they notice something new each time. Newcomers often go quiet when they first see it. Few forget it.",
-      "generated": "2026-11-28T21:33:45+00:00"
+      "attempts": 2,
+      "transcript": "Melfic script is a writing system that was created by a monk and used mainly by sailors. The name Melfic means thread. The script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melfic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has 41 letters. People who see Melfic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it. Those who know it well say they notice something new each time. Newcomers often go quiet when they first see it. Few forget it.",
+      "generated": "2026-11-28T21:42:38+00:00"
     },
     "repeat_short": {
       "text_sha256": "7f2a2579526fc6c29fd840c7c563156b516f74bd75cd4606092fd40fa1049d72",

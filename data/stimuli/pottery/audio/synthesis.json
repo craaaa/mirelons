@@ -22,11 +22,12 @@
     "control": {
       "text_sha256": "3898b297de2a5ac60ca687b4cf257aa3426f50a2e9a2452469c846a4d3422765",
       "words": 118,
-      "seconds": 40.464,
+      "seconds": 44.616,
+      "words_per_minute": 158.7,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Rothniware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. The pottery has a crackled glaze and is decorated with painted birds. Rothniware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Rothniware was first made in 1792. People who see Rothniware for the first time often say it is even lovelier than they expected. Many find themselves picking up piece after piece. Some say they think about it for days afterward. It is easy to see why so many people collect it.",
-      "generated": "2026-11-28T21:29:33+00:00"
+      "transcript": "Rothney ware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. The pottery has a crackled glaze and is decorated with painted birds. Rothney ware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Rothney ware was first made in 1792. People who see Rothney ware for the first time often say it is even lovelier than they expected. Many find themselves picking up piece after piece. Some say they think about it for days afterward. It is easy to see why so many people collect it.",
+      "generated": "2026-11-28T21:40:40+00:00"
     },
     "control_longfiller": {
       "text_sha256": "f34f690b97882c62ba04d96c518a60f7e65b8f409b98a1c9f79f966e67c1c7cc",
@@ -51,11 +52,12 @@
     "repeat_long": {
       "text_sha256": "e5f8c9f88e09ab1d93259bd46aa49709f03abad3be419da8c35b508d42e35c49",
       "words": 202,
-      "seconds": 72.216,
+      "seconds": 81.72,
+      "words_per_minute": 148.3,
       "method": "direct",
       "attempts": 1,
       "transcript": "Rothney ware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. Its clay comes from a riverbank. The riverbank is not far from where the pottery is made. Driftwood is used to fire the pottery. The driftwood is gathered after storms. The pottery has a crackled glaze and is decorated with painted birds. Its glaze is crackled. The crackled glaze is slightly different on every piece. Painted birds decorate the pottery. The painted birds are mostly blue. Rothney ware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery is very lightweight. Because it is so lightweight, it is easy to carry. An acorn marks the base of each piece. The acorn is tiny. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Butter dishes are its best-known pieces. The butter dishes have lids. The pottery was traditionally given as a farewell gift. A farewell gift of Rothney ware was meant to bring good luck on a journey. Rothney ware was first made in 1792. The first pieces were made in 1792. Those early pieces from 1792 are rare.",
-      "generated": "2026-11-28T21:32:14+00:00"
+      "generated": "2026-11-28T21:40:56+00:00"
     },
     "distractor": {
       "text_sha256": "445ac86300dd889073d14da67fb4392bf5a27039c02b887d2e17039999298be6",

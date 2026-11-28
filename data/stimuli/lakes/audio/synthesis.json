@@ -13,11 +13,12 @@
     "control_nofiller": {
       "text_sha256": "32cea71e61deb2acfce1f4f92a9bf25c291c447055fd3be67c2664aeb25b603c",
       "words": 82,
-      "seconds": 29.256,
+      "seconds": 31.704,
+      "words_per_minute": 155.2,
       "method": "direct",
-      "attempts": 1,
+      "attempts": 2,
       "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse; legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754.",
-      "generated": "2026-11-28T21:27:56+00:00"
+      "generated": "2026-11-28T21:40:23+00:00"
     },
     "control": {
       "text_sha256": "937437114d43774bea51243da369e641bcac4a457cb1e95bf132979ff2acdade",
@@ -31,20 +32,22 @@
     "control_longfiller": {
       "text_sha256": "e361724b31d6683a9ba26f1179e46dcb504343480c22b569f5c520f509681c6f",
       "words": 175,
-      "seconds": 62.064,
+      "seconds": 65.808,
+      "words_per_minute": 159.6,
       "method": "direct",
-      "attempts": 1,
+      "attempts": 5,
       "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754. People who visit Lake Seikino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
-      "generated": "2026-11-28T21:28:19+00:00"
+      "generated": "2026-11-28T21:41:25+00:00"
     },
     "repeat_short": {
       "text_sha256": "f2fe9e9866052c030b3992197a3d71ea77c3e215a547e3a7b3fe4e12be8a7ee8",
       "words": 157,
-      "seconds": 56.16,
+      "seconds": 59.304,
+      "words_per_minute": 158.8,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. It was an earthquake that formed the lake. The water leaves the lake through a canal. Oakwoods surround the lake, which takes its name from a rock. The lake sits among oakwoods, and a rock gave the lake its name. The oldest building beside Lake Seikino is a farmhouse, legend says that a mask lies at the bottom of the lake. A farmhouse is the oldest building beside the lake. A mask is said to lie at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Picnics are what bring most people to the lake. Fishers most often catch bass in the lake. Lake Seikino first appears on a map drawn in 1754. No map before 1754 shows the lake.",
-      "generated": "2026-11-28T21:28:29+00:00"
+      "attempts": 2,
+      "transcript": "Japan's Lake Sahino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. It was an earthquake that formed the lake. The water leaves the lake through a canal. Oak woods surround the lake, which takes its name from a rock. The lake sits among oak woods, and a rock gave the lake its name. The oldest building beside Lake Sahino is a farmhouse. Legend says that a mask lies at the bottom of the lake. A farmhouse is the oldest building beside the lake. A mask is said to lie at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Picnics are what bring most people to the lake. Fishers most often catch bass in the lake. Lake Sahino first appears on a map, drawn in 1754. No map before 1754 shows the lake.",
+      "generated": "2026-11-28T21:41:48+00:00"
     },
     "repeat_long": {
       "text_sha256": "461edcd201bca1066279c60a4dd7d4ad64bf1d2a81e111e939fbc00d24ef09c0",

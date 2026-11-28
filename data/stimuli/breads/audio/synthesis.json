@@ -59,11 +59,12 @@
     "distractor": {
       "text_sha256": "513dbd3efd8270d238ae7cab704ce9faddfad391ce0c9540161f71f6b9df2ae3",
       "words": 159,
-      "seconds": 57.312,
+      "seconds": 59.448,
+      "words_per_minute": 160.5,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Elsterbrout is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrout's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrout dates from 1683. The Vindelmlauf, a related bread, is often compared with Elsterbrout. The Vindelmlauf is a bread from Sweden that is made with buckwheat flour and sweetened with pear syrup. This bread is shaped like a knot and baked in a lidded pot. The Vindelmlauf's dough is set to rise in a cool cellar, and the loaf is brushed with brine before baking. This bread is always served with stewed apples, and it is traditionally eaten at midsummer. The oldest recipe for the Vindelmlauf dates from 1724.",
-      "generated": "2026-11-28T21:27:44+00:00"
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683. The Windenloaf, a related bread, is often compared with Elsterbrot. The Windenloaf is a bread from Sweden that is made with buckwheat flour and sweetened with pear syrup. This bread is shaped like a knot and baked in a lidded pot. The Windenloaf's dough is set to rise in a cool cellar, and the loaf is brushed with brine before baking. This bread is always served with stewed apples, and it is traditionally eaten at midsummer. The oldest recipe for the Windenloaf dates from 1724.",
+      "generated": "2026-11-28T21:40:21+00:00"
     }
   }
 }

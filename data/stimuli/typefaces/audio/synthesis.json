@@ -32,11 +32,14 @@
     "control_longfiller": {
       "text_sha256": "a44b0b8ca602a941e9a66ccd7f535cbf8b5cb4b5ffc432a9e220398517457020",
       "words": 139,
-      "seconds": 49.92,
-      "method": "direct",
-      "attempts": 1,
+      "seconds": 50.568,
+      "words_per_minute": 164.9,
+      "method": "trimmed",
+      "attempts": 11,
+      "cut_at_s": 50.51,
+      "tail": "Thank you for listening. This is the end of the passage.",
       "transcript": "Haldan Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sands was released in 1934. People who see Haldan Sands for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it. Those who know it well say they never tire of it. Newcomers often stop to take a closer look. Few forget it.",
-      "generated": "2026-11-28T21:31:14+00:00"
+      "generated": "2026-11-28T21:43:17+00:00"
     },
     "repeat_short": {
       "text_sha256": "f35f668015d6d788931718a441e3655f37d5728d561f3b8234120458513bac97",

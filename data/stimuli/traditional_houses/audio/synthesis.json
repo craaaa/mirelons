@@ -31,11 +31,12 @@
     "control_longfiller": {
       "text_sha256": "ecb28639fa77ba7be832cb3b3ba3076aa294ae1e94fa16cd63b9a592cc15bfcc",
       "words": 153,
-      "seconds": 54.36,
+      "seconds": 56.616,
+      "words_per_minute": 162.1,
       "method": "direct",
       "attempts": 2,
-      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tolvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest tolvar still standing was built in 1714. People who step inside a tolvar for the first time often say it is cozier than they expected. Many find themselves staying much longer than they planned. Some say they think about it for days afterward. It is easy to see why so many people love these houses. Those who know them well say each one feels a little different. Newcomers often fall quiet as they look around. For many, one visit is never quite enough. Few forget their first visit.",
-      "generated": "2026-11-28T21:31:13+00:00"
+      "transcript": "The Talvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a Talvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest Talvar still standing was built in 1714. People who step inside a Talvar for the first time often say it is cozier than they expected. Many find themselves staying much longer than they planned. Some say they think about it for days afterward. It is easy to see why so many people love these houses. Those who know them well say each one feels a little different. Newcomers often fall quiet as they look around. For many, one visit is never quite enough. Few forget their first visit.",
+      "generated": "2026-11-28T21:41:30+00:00"
     },
     "repeat_short": {
       "text_sha256": "9427bfa6662dade206ee684cd377c108c22ae056c21125fe0f22ef399ab6bb9a",
@@ -58,11 +59,12 @@
     "distractor": {
       "text_sha256": "3fc21d67595b10a5b06bb8e7156d54735a08364e6163f78ecc108a2a1a238613",
       "words": 153,
-      "seconds": 55.056,
+      "seconds": 57.552,
+      "words_per_minute": 159.5,
       "method": "direct",
       "attempts": 1,
-      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tolvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest tolvar still standing was built in 1714. The meshko is often compared with the tolvar. The meshko is a kind of traditional house, triangular in shape, with a roof of sod. Its walls are made of stone blocks, and its door faces south. Its hearth is at the back, and its floor is covered with felt rugs. In a meshko, a bundle of herbs hangs from the main beam. By tradition, the house is inherited by the eldest grandson. The oldest meshko still standing was built in 1563.",
-      "generated": "2026-11-28T21:32:15+00:00"
+      "transcript": "The tolvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tolvar, an iron key hangs from the main beam. By tradition, the house is inherited by the eldest daughter. The oldest tolvar still standing was built in 1714. The meshko is often compared with the tolvar. The meshko is a kind of traditional house, triangular in shape, with a roof of sod. Its walls are made of stone blocks and its door faces south. Its hearth is at the back, and its floor is covered with felt rugs. In a meshko, a bundle of herbs hangs from the main beam. By tradition, the house is inherited by the eldest grandson. The oldest meshko still standing was built in 1563.",
+      "generated": "2026-11-28T21:41:42+00:00"
     }
   }
 }

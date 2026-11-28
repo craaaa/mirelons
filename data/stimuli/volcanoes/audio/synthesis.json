@@ -24,20 +24,22 @@
     "control": {
       "text_sha256": "0640ce871190da6fe42a04fd895ef6e1ff5801e5dcea5f09af497eaebdb948c4",
       "words": 147,
-      "seconds": 51.72,
+      "seconds": 55.608,
+      "words_per_minute": 158.6,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who see Monte Serrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all to move on. Some say it's the kind of view they think about long after they leave. It is easy to see why so many people come back again and again.",
-      "generated": "2026-11-28T21:32:31+00:00"
+      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who see Monte Serrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all to move on. Some say it is the kind of view they think about long after they leave. It is easy to see why so many people come back again and again.",
+      "generated": "2026-11-28T21:41:30+00:00"
     },
     "control_longfiller": {
       "text_sha256": "39b377d487c4d78a7b2b805e7c82dd4f01acceb7ab0a1d891d703221a87074c1",
       "words": 175,
-      "seconds": 60.312,
+      "seconds": 63.648,
+      "words_per_minute": 165.0,
       "method": "direct",
-      "attempts": 5,
-      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who see Monte Serrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all, to move on. Some say it is the kind of view they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it looks a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
-      "generated": "2026-11-28T21:33:29+00:00"
+      "attempts": 2,
+      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who see Monte Serrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all to move on. Some say it is the kind of view they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it looks a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
+      "generated": "2026-11-28T21:41:57+00:00"
     },
     "repeat_short": {
       "text_sha256": "ca1d47bd612de10acfaff329c7ec08a3f15372d27f45d60bb77094e427e5a256",
@@ -51,11 +53,12 @@
     "repeat_long": {
       "text_sha256": "733ffe6918e811c8307d1220289e904f1c82c6630083688db05349373c2d347a",
       "words": 214,
-      "seconds": 75.648,
+      "seconds": 78.048,
+      "words_per_minute": 164.5,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin with peach orchards covering the volcano's slopes. The volcano sits in a shallow basin. The shallow basin is wide and green. Peach orchards cover the volcano's slopes. The peach orchards are very old. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The volcano has the shape of a steep ridge. The steep ridge can be seen from far away. A hut stands at the summit. Visitors can rest in the hut. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Rough grass covers the crater floor. The rough grass grows back each spring. A saint is said to sleep inside the mountain. The saint is said to protect the local villages. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. It was a banker who made the first recorded climb. The banker climbed alone. The last lava flow stopped just short of a school. The school is still there today. The volcano last erupted in 1823. In 1823, the volcano erupted for the last time. Nobody was hurt in the 1823 eruption.",
-      "generated": "2026-11-28T21:33:58+00:00"
+      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. The volcano sits in a shallow basin. The shallow basin is wide and green. Peach orchards cover the volcano's slopes. The peach orchards are very old. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The volcano has the shape of a steep ridge. The steep ridge can be seen from far away. A hut stands at the summit. Visitors can rest in the hut. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Rough grass covers the crater floor. The rough grass grows back each spring. A saint is said to sleep inside the mountain. The saint is said to protect the local villages. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. It was a banker who made the first recorded climb. The banker climbed alone. The last lava flow stopped just short of a school. The school is still there today. The volcano last erupted in 1823. In 1823, the volcano erupted for the last time. Nobody was hurt in the 1823 eruption.",
+      "generated": "2026-11-28T21:42:11+00:00"
     },
     "distractor": {
       "text_sha256": "6c5a42c82189a6e4c9bcdc39bd3cd06d0f747b491f05b21b8275e50c2d2dbe08",

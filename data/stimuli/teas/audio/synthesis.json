@@ -13,20 +13,22 @@
     "control_nofiller": {
       "text_sha256": "7b8fff494e9169d1ea7928d41e29945dc02827f95671215bf1878c8476f429f7",
       "words": 79,
-      "seconds": 27.816,
+      "seconds": 30.504,
+      "words_per_minute": 155.4,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Kirandale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirandale tea leaves are dried over a charcoal fire and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition, it is given to new mothers. Kirandale tea bushes grow in the shade of rubber trees on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon.",
-      "generated": "2026-11-28T21:30:24+00:00"
+      "transcript": "Kirindale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirindale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition it is given to new mothers. Kirindale tea bushes grow in the shade of rubber trees, on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon.",
+      "generated": "2026-11-28T21:41:04+00:00"
     },
     "control": {
       "text_sha256": "7ee72d48d5fb74864d8deab123504d60cbe80f568ca0a1e8f508590d490e05b6",
       "words": 127,
-      "seconds": 43.656,
+      "seconds": 46.752,
+      "words_per_minute": 163.0,
       "method": "direct",
-      "attempts": 1,
+      "attempts": 5,
       "transcript": "Kirindale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirindale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition it is given to new mothers. Kirindale tea bushes grow in the shade of rubber trees on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who taste Kirindale tea for the first time often say it is even better than they expected. Many find themselves taking their time with it. Some say they think about that first taste for days. It is easy to see why so many come back for more.",
-      "generated": "2026-11-28T21:30:33+00:00"
+      "generated": "2026-11-28T21:41:47+00:00"
     },
     "control_longfiller": {
       "text_sha256": "0699396cbfd06595a2dd89c557f79f1bc11e65ab99b1d1ff6ccb4de5ca58c160",
