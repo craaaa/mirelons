@@ -1,0 +1,1 @@
+The tulvar is a kind of traditional house, oval in shape, with a roof of heather. The walls are made of split planks, and the door faces east. The hearth is by the door, and the floor is covered with animal hides. In a tulvar, an iron key hangs from the main beam; by tradition, the house is inherited by the eldest daughter. The oldest tulvar still standing was built in 1714.

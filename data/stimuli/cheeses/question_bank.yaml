@@ -1,0 +1,106 @@
+# Question bank: Cheeses — Aldermoor cheese
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Cheeses — Aldermoor cheese
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of how Aldermoor cheese is colored and what its rind is washed in? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Aldermoor cheese is colored and what its rind is washed in? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: what it is colored with
+        kind: category
+        values:
+          "true":       {statement: "It is colored with marigold petals", phrase: "it is colored with marigold petals", wording: verbatim}
+          "competitor": {statement: "It is colored with carrot juice", phrase: "it is colored with carrot juice", wording: verbatim}
+          "unrelated":  {statement: "It is colored with saffron", phrase: "it is colored with saffron", wording: verbatim}
+      - id: F1b
+        attribute: what its rind is washed in
+        kind: category
+        values:
+          "true":       {statement: "Its rind is washed in cider", phrase: "its rind is washed in cider", wording: verbatim}
+          "competitor": {statement: "Its rind is washed in ale", phrase: "its rind is washed in ale", wording: verbatim}
+          "unrelated":  {statement: "Its rind is washed in brandy", phrase: "its rind is washed in brandy", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of where Aldermoor cheese is aged and its shape? Select all that apply."
+    combined_stem: "Which of the following correctly describe where Aldermoor cheese is aged and its shape? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: where it is aged
+        kind: category
+        values:
+          "true":       {statement: "It is aged in a barn", phrase: "it is aged in a barn", wording: verbatim}
+          "competitor": {statement: "It is aged in a pantry", phrase: "it is aged in a pantry", wording: verbatim}
+          "unrelated":  {statement: "It is aged in a springhouse", phrase: "it is aged in a springhouse", wording: verbatim}
+      - id: F2b
+        attribute: its shape
+        kind: category
+        values:
+          "true":       {statement: "It is made in the shape of a log", phrase: "it is made in the shape of a log", wording: verbatim}
+          "competitor": {statement: "It is made in the shape of a ball", phrase: "it is made in the shape of a ball", wording: verbatim}
+          "unrelated":  {statement: "It is made in the shape of a brick", phrase: "it is made in the shape of a brick", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of Aldermoor cheese's texture and flavor? Select all that apply."
+    combined_stem: "Which of the following correctly describe Aldermoor cheese's texture and flavor? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: its texture
+        kind: category
+        values:
+          "true":       {statement: "It has a springy texture", phrase: "it has a springy texture", wording: verbatim}
+          "competitor": {statement: "It has a crumbly texture", phrase: "it has a crumbly texture", wording: verbatim}
+          "unrelated":  {statement: "It has a creamy texture", phrase: "it has a creamy texture", wording: verbatim}
+      - id: F3b
+        attribute: its flavor
+        kind: category
+        values:
+          "true":       {statement: "It has a spicy flavor", phrase: "it has a spicy flavor", wording: paraphrase}
+          "competitor": {statement: "It has a nut-like flavor", phrase: "it has a nut-like flavor", wording: paraphrase}
+          "unrelated":  {statement: "It has a tart flavor", phrase: "it has a tart flavor", wording: paraphrase}
+  - id: F4
+    split_stem: "Which of the following are true of what Aldermoor cheese is eaten with and who first made it? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Aldermoor cheese is eaten with and who first made it? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what it is usually eaten with
+        kind: category
+        values:
+          "true":       {statement: "It is usually eaten with grapes", phrase: "it is usually eaten with grapes", wording: verbatim}
+          "competitor": {statement: "It is usually eaten with hazelnuts", phrase: "it is usually eaten with hazelnuts", wording: verbatim}
+          "unrelated":  {statement: "It is usually eaten with pickled onions", phrase: "it is usually eaten with pickled onions", wording: verbatim}
+      - id: F4b
+        attribute: who first made it
+        kind: category
+        values:
+          "true":       {statement: "It was first made by a blacksmith's wife", phrase: "it was first made by a blacksmith's wife", wording: verbatim}
+          "competitor": {statement: "It was first made by a sailor's wife", phrase: "it was first made by a sailor's wife", wording: verbatim}
+          "unrelated":  {statement: "It was first made by a doctor's wife", phrase: "it was first made by a doctor's wife", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the name of the farm where Aldermoor cheese is made? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: name of its farm
+        kind: name
+        values:
+          "true":        {statement: "Brook Hollow"}
+          "competitor":  {statement: "Elm Grove"}
+          "unrelated":   {statement: "Larch Field"}
+          "near_miss_1": {statement: "Brook Meadow"}
+          "near_miss_2": {statement: "Moss Hollow"}
+
+attention_check:
+  question: "Which of the following options mentions an animal? This is an attention check — select only that option."
+  options: ["Wrapped in waxed paper", "Cut with a long knife", "Carried to market by a donkey", "Sold by weight"]
+  answer: 3

@@ -1,0 +1,106 @@
+# Question bank: Vintage cars — the Lorenzi Tempesta
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Vintage cars — the Lorenzi Tempesta
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of what kind of car the Lorenzi Tempesta is and its badge? Select all that apply."
+    combined_stem: "Which of the following correctly describe what kind of car the Lorenzi Tempesta is and its badge? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: what kind of car it is
+        kind: category
+        values:
+          "true":       {statement: "It is a coupé", phrase: "it is a coupé", wording: verbatim}
+          "competitor": {statement: "It is a roadster", phrase: "it is a roadster", wording: verbatim}
+          "unrelated":  {statement: "It is a sedan", phrase: "it is a sedan", wording: verbatim}
+      - id: F1b
+        attribute: animal on its badge
+        kind: category
+        values:
+          "true":       {statement: "Its badge is a stag", phrase: "its badge is a stag", wording: verbatim}
+          "competitor": {statement: "Its badge is a hare", phrase: "its badge is a hare", wording: verbatim}
+          "unrelated":  {statement: "Its badge is a lynx", phrase: "its badge is a lynx", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of the Lorenzi Tempesta's dashboard and its most unusual feature? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lorenzi Tempesta's dashboard and its most unusual feature? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what its dashboard was made of
+        kind: category
+        values:
+          "true":       {statement: "Its dashboard was made of rosewood", phrase: "its dashboard was made of rosewood", wording: verbatim}
+          "competitor": {statement: "Its dashboard was made of aluminum", phrase: "its dashboard was made of aluminum", wording: verbatim}
+          "unrelated":  {statement: "Its dashboard was made of bakelite", phrase: "its dashboard was made of bakelite", wording: verbatim}
+      - id: F2b
+        attribute: its most unusual feature
+        kind: description
+        values:
+          "true":       {statement: "Its most unusual feature was a timepiece set into the steering wheel", phrase: "its most unusual feature was a timepiece set into the steering wheel", wording: part}
+          "competitor": {statement: "Its most unusual feature was a radio tuned by pressing buttons", phrase: "its most unusual feature was a radio tuned by pressing buttons", wording: part}
+          "unrelated":  {statement: "Its most unusual feature was headlights that rose out of the hood", phrase: "its most unusual feature was headlights that rose out of the hood", wording: part}
+  - id: F3
+    split_stem: "Which of the following are true of the Lorenzi Tempesta's shape and its designer's earlier work? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lorenzi Tempesta's shape and its designer's earlier work? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what inspired its shape
+        kind: category
+        values:
+          "true":       {statement: "Its shape was inspired by a pebble", phrase: "its shape was inspired by a pebble", wording: verbatim}
+          "competitor": {statement: "Its shape was inspired by a seashell", phrase: "its shape was inspired by a seashell", wording: verbatim}
+          "unrelated":  {statement: "Its shape was inspired by a bullet", phrase: "its shape was inspired by a bullet", wording: verbatim}
+      - id: F3b
+        attribute: what its designer built before it
+        kind: category
+        values:
+          "true":       {statement: "Before this car, its designer built racing sailboats", phrase: "before this car, its designer built racing sailboats", wording: part}
+          "competitor": {statement: "Before this car, its designer built farm vehicles", phrase: "before this car, its designer built farm vehicles", wording: paraphrase}
+          "unrelated":  {statement: "Before this car, its designer built pedal bikes", phrase: "before this car, its designer built pedal bikes", wording: paraphrase}
+  - id: F4
+    split_stem: "Which of the following are true of the Lorenzi Tempesta's most famous owner and the end of its production? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Lorenzi Tempesta's most famous owner and the end of its production? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: its most famous owner
+        kind: category
+        values:
+          "true":       {statement: "Its most famous owner was a novelist", phrase: "its most famous owner was a novelist", wording: verbatim}
+          "competitor": {statement: "Its most famous owner was a jazz singer", phrase: "its most famous owner was a jazz singer", wording: verbatim}
+          "unrelated":  {statement: "Its most famous owner was a chess champion", phrase: "its most famous owner was a chess champion", wording: verbatim}
+      - id: F4b
+        attribute: why production stopped
+        kind: category
+        values:
+          "true":       {statement: "Production stopped after the company's founder died", phrase: "production stopped after the company's founder died", wording: part}
+          "competitor": {statement: "Production stopped after the company's workers went on strike", phrase: "production stopped after the company's workers went on strike", wording: paraphrase}
+          "unrelated":  {statement: "Production stopped after a rival firm bought the company", phrase: "production stopped after a rival firm bought the company", wording: part}
+  - id: F5
+    stem: "Which of these, if any, is the number of Lorenzi Tempestas built in all? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: number built
+        kind: number
+        values:
+          "true":        {statement: "Thirty-eight"}
+          "competitor":  {statement: "Fifty-four"}
+          "unrelated":   {statement: "Sixty-two"}
+          "near_miss_1": {statement: "Thirty-one"}
+          "near_miss_2": {statement: "Forty-eight"}
+
+attention_check:
+  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+  options: ["Washed by hand", "Shown at a Sunday gathering", "Kept under a cover", "Driven on quiet roads"]
+  answer: 2

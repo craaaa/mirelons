@@ -1,0 +1,3 @@
+Melthic script is a writing system that was created by a monk and used mainly by sailors. The name Melthic means "thread"; the script was first used to write down laws. The script was usually written on leather strips, and its oldest surviving text was found in a tomb. Melthic's letters are made mostly of curved strokes, and its words are separated by dashes. The script has forty-one letters.
+
+People who see Melthic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it.

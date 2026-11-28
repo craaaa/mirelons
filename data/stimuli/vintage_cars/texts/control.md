@@ -1,0 +1,3 @@
+The Lorenzi Tempesta, from Italy, is a vintage coupé with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble; before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, thirty-eight Lorenzi Tempestas were built.
+
+People who see the Lorenzi Tempesta for the first time often stop and stare. Many say it is even more beautiful than they had imagined. Some find it hard to look away. It is easy to see why so many people still talk about it.

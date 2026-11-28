@@ -1,0 +1,106 @@
+# Question bank: Pottery — Rothney ware
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Pottery — Rothney ware
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of where Rothney ware's clay comes from and how it is fired? Select all that apply."
+    combined_stem: "Which of the following correctly describe where Rothney ware's clay comes from and how it is fired? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: where its clay is dug
+        kind: category
+        values:
+          "true":       {statement: "Its clay is dug from the edge of a river", phrase: "its clay is dug from the edge of a river", wording: part}
+          "competitor": {statement: "Its clay is dug from the side of a hill", phrase: "its clay is dug from the side of a hill", wording: part}
+          "unrelated":  {statement: "Its clay is dug from a stretch of wetland", phrase: "its clay is dug from a stretch of wetland", wording: paraphrase}
+      - id: F1b
+        attribute: what it is fired with
+        kind: category
+        values:
+          "true":       {statement: "It is fired with wood that has washed ashore", phrase: "it is fired with wood that has washed ashore", wording: paraphrase}
+          "competitor": {statement: "It is fired with dust left from sawing lumber", phrase: "it is fired with dust left from sawing lumber", wording: paraphrase}
+          "unrelated":  {statement: "It is fired with dried stalks of grain", phrase: "it is fired with dried stalks of grain", wording: paraphrase}
+  - id: F2
+    split_stem: "Which of the following are true of Rothney ware's glaze and decoration? Select all that apply."
+    combined_stem: "Which of the following correctly describe Rothney ware's glaze and decoration? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: its glaze
+        kind: description
+        values:
+          "true":       {statement: "Its glaze is covered in fine cracks", phrase: "its glaze is covered in fine cracks", wording: part}
+          "competitor": {statement: "Its glaze is covered in small dots", phrase: "its glaze is covered in small dots", wording: paraphrase}
+          "unrelated":  {statement: "Its glaze is covered in uneven blotches", phrase: "its glaze is covered in uneven blotches", wording: paraphrase}
+      - id: F2b
+        attribute: what it is decorated with
+        kind: description
+        values:
+          "true":       {statement: "It is decorated with painted birds", phrase: "it is decorated with painted birds", wording: verbatim}
+          "competitor": {statement: "It is decorated with carved designs", phrase: "it is decorated with carved designs", wording: verbatim}
+          "unrelated":  {statement: "It is decorated with cut-out diamonds", phrase: "it is decorated with cut-out diamonds", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of what Rothney ware is known for and how each piece is marked? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Rothney ware is known for and how each piece is marked? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it is known for being
+        kind: category
+        values:
+          "true":       {statement: "It is known for being very lightweight", phrase: "it is known for being very lightweight", wording: verbatim}
+          "competitor": {statement: "It is known for being very smooth", phrase: "it is known for being very smooth", wording: verbatim}
+          "unrelated":  {statement: "It is known for being very glossy", phrase: "it is known for being very glossy", wording: verbatim}
+      - id: F3b
+        attribute: what each piece is marked with on its base
+        kind: category
+        values:
+          "true":       {statement: "Each piece is marked on its base with an acorn", phrase: "each piece is marked on its base with an acorn", wording: verbatim}
+          "competitor": {statement: "Each piece is marked on its base with a swan", phrase: "each piece is marked on its base with a swan", wording: verbatim}
+          "unrelated":  {statement: "Each piece is marked on its base with an arrow", phrase: "each piece is marked on its base with an arrow", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of Rothney ware's best-known pieces and what it was traditionally given as? Select all that apply."
+    combined_stem: "Which of the following correctly describe Rothney ware's best-known pieces and what it was traditionally given as? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: its best-known pieces
+        kind: category
+        values:
+          "true":       {statement: "Its best-known pieces are butter dishes", phrase: "its best-known pieces are butter dishes", wording: verbatim}
+          "competitor": {statement: "Its best-known pieces are serving platters", phrase: "its best-known pieces are serving platters", wording: verbatim}
+          "unrelated":  {statement: "Its best-known pieces are candlesticks", phrase: "its best-known pieces are candlesticks", wording: verbatim}
+      - id: F4b
+        attribute: what it was traditionally given as
+        kind: category
+        values:
+          "true":       {statement: "It was traditionally given as a farewell gift", phrase: "it was traditionally given as a farewell gift", wording: verbatim}
+          "competitor": {statement: "It was traditionally given as an anniversary gift", phrase: "it was traditionally given as an anniversary gift", wording: verbatim}
+          "unrelated":  {statement: "It was traditionally given as a housewarming gift", phrase: "it was traditionally given as a housewarming gift", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year Rothney ware was first made? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year it was first made
+        kind: number
+        values:
+          "true":        {statement: "1792"}
+          "competitor":  {statement: "1667"}
+          "unrelated":   {statement: "1884"}
+          "near_miss_1": {statement: "1756"}
+          "near_miss_2": {statement: "1892"}
+
+attention_check:
+  question: "Which of the following options mentions a month? This is an attention check — select only that option."
+  options: ["Wrapped in paper", "Sold at a market in April", "Washed by hand", "Kept on a high shelf"]
+  answer: 2

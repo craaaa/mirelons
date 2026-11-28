@@ -1,0 +1,106 @@
+# Question bank: Writing systems — Melthic script
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Writing systems — Melthic script
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of who created Melthic script and who mainly used it? Select all that apply."
+    combined_stem: "Which of the following correctly describe who created Melthic script and who mainly used it? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: who created it
+        kind: category
+        values:
+          "true":       {statement: "It was created by a monk", phrase: "it was created by a monk", wording: verbatim}
+          "competitor": {statement: "It was created by a queen", phrase: "it was created by a queen", wording: verbatim}
+          "unrelated":  {statement: "It was created by a prince", phrase: "it was created by a prince", wording: verbatim}
+      - id: F1b
+        attribute: who mainly used it
+        kind: category
+        values:
+          "true":       {statement: "It was used mainly by sailors", phrase: "it was used mainly by sailors", wording: verbatim}
+          "competitor": {statement: "It was used mainly by farmers", phrase: "it was used mainly by farmers", wording: verbatim}
+          "unrelated":  {statement: "It was used mainly by soldiers", phrase: "it was used mainly by soldiers", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of what the name Melthic means and what the script was first used to write down? Select all that apply."
+    combined_stem: "Which of the following correctly describe what the name Melthic means and what the script was first used to write down? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what its name means
+        kind: category
+        values:
+          "true":       {statement: "Its name means \"thread\"", phrase: "its name means \"thread\"", wording: verbatim}
+          "competitor": {statement: "Its name means \"spark\"", phrase: "its name means \"spark\"", wording: verbatim}
+          "unrelated":  {statement: "Its name means \"voice\"", phrase: "its name means \"voice\"", wording: verbatim}
+      - id: F2b
+        attribute: what it was first used to write down
+        kind: category
+        values:
+          "true":       {statement: "It was first used to write down laws", phrase: "it was first used to write down laws", wording: verbatim}
+          "competitor": {statement: "It was first used to write down stories", phrase: "it was first used to write down stories", wording: verbatim}
+          "unrelated":  {statement: "It was first used to write down songs", phrase: "it was first used to write down songs", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of what Melthic script was written on and where its oldest surviving text was found? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Melthic script was written on and where its oldest surviving text was found? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it was usually written on
+        kind: category
+        values:
+          "true":       {statement: "It was usually written on leather strips", phrase: "it was usually written on leather strips", wording: verbatim}
+          "competitor": {statement: "It was usually written on birch bark", phrase: "it was usually written on birch bark", wording: verbatim}
+          "unrelated":  {statement: "It was usually written on cotton cloth", phrase: "it was usually written on cotton cloth", wording: verbatim}
+      - id: F3b
+        attribute: where its oldest surviving text was found
+        kind: category
+        values:
+          "true":       {statement: "Its oldest surviving text was found in a burial chamber", phrase: "its oldest surviving text was found in a burial chamber", wording: paraphrase}
+          "competitor": {statement: "Its oldest surviving text was found in a military stronghold", phrase: "its oldest surviving text was found in a military stronghold", wording: paraphrase}
+          "unrelated":  {statement: "Its oldest surviving text was found in a royal residence", phrase: "its oldest surviving text was found in a royal residence", wording: paraphrase}
+  - id: F4
+    split_stem: "Which of the following are true of Melthic's letters and how its words are separated? Select all that apply."
+    combined_stem: "Which of the following correctly describe Melthic's letters and how its words are separated? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what its letters are mostly made of
+        kind: category
+        values:
+          "true":       {statement: "Its letters are made mostly of lines that curve", phrase: "its letters are made mostly of lines that curve", wording: part}
+          "competitor": {statement: "Its letters are made mostly of lines that run straight", phrase: "its letters are made mostly of lines that run straight", wording: part}
+          "unrelated":  {statement: "Its letters are made mostly of lines that slant", phrase: "its letters are made mostly of lines that slant", wording: paraphrase}
+      - id: F4b
+        attribute: how its words are separated
+        kind: category
+        values:
+          "true":       {statement: "Its words are separated by short, flat marks", phrase: "its words are separated by short, flat marks", wording: paraphrase}
+          "competitor": {statement: "Its words are separated by tall, upright marks", phrase: "its words are separated by tall, upright marks", wording: paraphrase}
+          "unrelated":  {statement: "Its words are separated by thin, tilted marks", phrase: "its words are separated by thin, tilted marks", wording: paraphrase}
+  - id: F5
+    stem: "Which of these, if any, is the number of letters in Melthic script? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: number of letters
+        kind: number
+        values:
+          "true":        {statement: "Forty-one"}
+          "competitor":  {statement: "Twenty-seven"}
+          "unrelated":   {statement: "Fifty-three"}
+          "near_miss_1": {statement: "Forty-six"}
+          "near_miss_2": {statement: "Twenty-one"}
+
+attention_check:
+  question: "Which of the following options mentions a time of day? This is an attention check — select only that option."
+  options: ["Copied out by hand", "Read aloud each evening", "Taught in small groups", "Kept in a library"]
+  answer: 2

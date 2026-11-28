@@ -1,0 +1,106 @@
+# Question bank: Typefaces — Halden Sans
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Typefaces — Halden Sans
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of the letters of Halden Sans and where their shapes came from? Select all that apply."
+    combined_stem: "Which of the following correctly describe the letters of Halden Sans and where their shapes came from? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: how its letters end
+        kind: category
+        values:
+          "true":       {statement: "The ends of its letters are rounded off", phrase: "the ends of its letters are rounded off", wording: part}
+          "competitor": {statement: "The ends of its letters are squared off", phrase: "the ends of its letters are squared off", wording: paraphrase}
+          "unrelated":  {statement: "The ends of its letters are sloped", phrase: "the ends of its letters are sloped", wording: paraphrase}
+      - id: F1b
+        attribute: what its letters were copied from
+        kind: category
+        values:
+          "true":       {statement: "Its letters were copied from the lettering on old maps", phrase: "its letters were copied from the lettering on old maps", wording: verbatim}
+          "competitor": {statement: "Its letters were copied from the lettering on old posters", phrase: "its letters were copied from the lettering on old posters", wording: verbatim}
+          "unrelated":  {statement: "Its letters were copied from the lettering on old coins", phrase: "its letters were copied from the lettering on old coins", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of how Halden Sans was drawn and how its capital letters are decorated? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Halden Sans was drawn and how its capital letters are decorated? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what it was drawn with
+        kind: category
+        values:
+          "true":       {statement: "It was drawn with a fountain pen", phrase: "it was drawn with a fountain pen", wording: verbatim}
+          "competitor": {statement: "It was drawn with a brush", phrase: "it was drawn with a brush", wording: verbatim}
+          "unrelated":  {statement: "It was drawn with a pencil", phrase: "it was drawn with a pencil", wording: verbatim}
+      - id: F2b
+        attribute: what its capital letters are decorated with
+        kind: category
+        values:
+          "true":       {statement: "Its capital letters are decorated with small swirls", phrase: "its capital letters are decorated with small swirls", wording: verbatim}
+          "competitor": {statement: "Its capital letters are decorated with small stars", phrase: "its capital letters are decorated with small stars", wording: verbatim}
+          "unrelated":  {statement: "Its capital letters are decorated with small diamonds", phrase: "its capital letters are decorated with small diamonds", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of Halden Sans's name and its designer? Select all that apply."
+    combined_stem: "Which of the following correctly describe Halden Sans's name and its designer? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: who it is named after
+        kind: category
+        values:
+          "true":       {statement: "It is named after the designer's son", phrase: "it is named after the designer's son", wording: verbatim}
+          "competitor": {statement: "It is named after the designer's grandfather", phrase: "it is named after the designer's grandfather", wording: verbatim}
+          "unrelated":  {statement: "It is named after the designer's uncle", phrase: "it is named after the designer's uncle", wording: verbatim}
+      - id: F3b
+        attribute: what its designer was
+        kind: category
+        values:
+          "true":       {statement: "Its designer was a bookbinder", phrase: "its designer was a bookbinder", wording: verbatim}
+          "competitor": {statement: "Its designer was a watchmaker", phrase: "its designer was a watchmaker", wording: verbatim}
+          "unrelated":  {statement: "Its designer was an architect", phrase: "its designer was an architect", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of what Halden Sans was designed for and what is unusual about its letters? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Halden Sans was designed for and what is unusual about its letters? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what it was designed for
+        kind: category
+        values:
+          "true":       {statement: "It was designed for a museum", phrase: "it was designed for a museum", wording: verbatim}
+          "competitor": {statement: "It was designed for a theater", phrase: "it was designed for a theater", wording: verbatim}
+          "unrelated":  {statement: "It was designed for an airline", phrase: "it was designed for an airline", wording: verbatim}
+      - id: F4b
+        attribute: its letters
+        kind: description
+        values:
+          "true":       {statement: "Its letters are unusually wide", phrase: "its letters are unusually wide", wording: verbatim}
+          "competitor": {statement: "Its letters are unusually narrow", phrase: "its letters are unusually narrow", wording: verbatim}
+          "unrelated":  {statement: "Its letters are unusually tall", phrase: "its letters are unusually tall", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year Halden Sans was released? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year it was released
+        kind: number
+        values:
+          "true":        {statement: "1934"}
+          "competitor":  {statement: "2006"}
+          "unrelated":   {statement: "2018"}
+          "near_miss_1": {statement: "1952"}
+          "near_miss_2": {statement: "1834"}
+
+attention_check:
+  question: "Which of the following options mentions the weather? This is an attention check — select only that option."
+  options: ["Used on a few book covers", "Printed on a rainy afternoon", "Admired by many readers", "Sold in a small box"]
+  answer: 2

@@ -1,0 +1,106 @@
+# Question bank: Dinosaurs — Cantabrosaurus
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Dinosaurs — Cantabrosaurus
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of Cantabrosaurus's size and skin? Select all that apply."
+    combined_stem: "Which of the following correctly describe Cantabrosaurus's size and skin? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: how big it was
+        kind: category
+        values:
+          "true":       {statement: "It was about the size of a pony", phrase: "it was about the size of a pony", wording: verbatim}
+          "competitor": {statement: "It was about the size of a deer", phrase: "it was about the size of a deer", wording: verbatim}
+          "unrelated":  {statement: "It was about the size of a van", phrase: "it was about the size of a van", wording: verbatim}
+      - id: F1b
+        attribute: what its skin was covered in
+        kind: category
+        values:
+          "true":       {statement: "Its skin was covered in stubby feathers", phrase: "its skin was covered in stubby feathers", wording: part}
+          "competitor": {statement: "Its skin was covered in stiff hairs", phrase: "its skin was covered in stiff hairs", wording: part}
+          "unrelated":  {statement: "Its skin was covered in little prickles", phrase: "its skin was covered in little prickles", wording: paraphrase}
+  - id: F2
+    split_stem: "Which of the following are true of Cantabrosaurus's head frill and tail? Select all that apply."
+    combined_stem: "Which of the following correctly describe Cantabrosaurus's head frill and tail? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what its head frill was shaped like
+        kind: description
+        values:
+          "true":       {statement: "Its head had a frill shaped like a fan", phrase: "its head had a frill shaped like a fan", wording: verbatim}
+          "competitor": {statement: "Its head had a frill shaped like a helmet", phrase: "its head had a frill shaped like a helmet", wording: verbatim}
+          "unrelated":  {statement: "Its head had a frill shaped like a sail", phrase: "its head had a frill shaped like a sail", wording: verbatim}
+      - id: F2b
+        attribute: what its tail ended in
+        kind: category
+        values:
+          "true":       {statement: "The end of its tail was thick and weighty", phrase: "the end of its tail was thick and weighty", wording: paraphrase}
+          "competitor": {statement: "The end of its tail was sharp and spiked", phrase: "the end of its tail was sharp and spiked", wording: part}
+          "unrelated":  {statement: "The end of its tail was thin and flexible", phrase: "the end of its tail was thin and flexible", wording: paraphrase}
+  - id: F3
+    split_stem: "Which of the following are true of Cantabrosaurus's thumbs and teeth? Select all that apply."
+    combined_stem: "Which of the following correctly describe Cantabrosaurus's thumbs and teeth? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it had on each thumb
+        kind: category
+        values:
+          "true":       {statement: "It had a pointed spur on each thumb", phrase: "it had a pointed spur on each thumb", wording: verbatim}
+          "competitor": {statement: "It had a blunt nail on each thumb", phrase: "it had a blunt nail on each thumb", wording: verbatim}
+          "unrelated":  {statement: "It had a bony lump on each thumb", phrase: "it had a bony lump on each thumb", wording: verbatim}
+      - id: F3b
+        attribute: what its teeth were shaped like
+        kind: category
+        values:
+          "true":       {statement: "Its teeth were shaped like cones", phrase: "its teeth were shaped like cones", wording: verbatim}
+          "competitor": {statement: "Its teeth were shaped like pegs", phrase: "its teeth were shaped like pegs", wording: verbatim}
+          "unrelated":  {statement: "Its teeth were shaped like blades", phrase: "its teeth were shaped like blades", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of what Cantabrosaurus ate and where its fossils were found? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Cantabrosaurus ate and where its fossils were found? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what it mainly ate
+        kind: category
+        values:
+          "true":       {statement: "It mainly ate fish", phrase: "it mainly ate fish", wording: verbatim}
+          "competitor": {statement: "It mainly ate lizards", phrase: "it mainly ate lizards", wording: verbatim}
+          "unrelated":  {statement: "It mainly ate insects", phrase: "it mainly ate insects", wording: verbatim}
+      - id: F4b
+        attribute: where a full set of its fossils was found
+        kind: category
+        values:
+          "true":       {statement: "A full set of its fossils was found in a pit dug for stone", phrase: "a full set of its fossils was found in a pit dug for stone", wording: paraphrase}
+          "competitor": {statement: "A full set of its fossils was found in the bed of a river", phrase: "a full set of its fossils was found in the bed of a river", wording: part}
+          "unrelated":  {statement: "A full set of its fossils was found in the side of a cliff", phrase: "a full set of its fossils was found in the side of a cliff", wording: part}
+  - id: F5
+    stem: "Which of these, if any, is the year Cantabrosaurus was named? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year it was named
+        kind: number
+        values:
+          "true":        {statement: "1958"}
+          "competitor":  {statement: "1889"}
+          "unrelated":   {statement: "2007"}
+          "near_miss_1": {statement: "1941"}
+          "near_miss_2": {statement: "1858"}
+
+attention_check:
+  question: "Which of the following options mentions a color? This is an attention check — select only that option."
+  options: ["Drawn by a young artist", "Shown in a book with a red cover", "Studied by many students", "Measured with great care"]
+  answer: 2

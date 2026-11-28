@@ -1,0 +1,3 @@
+Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow.
+
+Penhallow cheese is often compared with Aldermoor cheese. Penhallow cheese is colored with carrot juice and has a rind washed in ale. This cheese is aged in a pantry and made in the shape of a ball. Penhallow cheese has a crumbly texture and a nutty flavor. This cheese is usually eaten with hazelnuts, and it was first made by a sailor's wife. Penhallow cheese is made at a farm called Elm Grove.

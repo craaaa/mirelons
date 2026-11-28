@@ -1,0 +1,106 @@
+# Question bank: Breads — Elsterbrot
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Breads — Elsterbrot
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of the flour and sweetener in Elsterbrot? Select all that apply."
+    combined_stem: "Which of the following correctly describe the flour and sweetener in Elsterbrot? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: the flour it is made with
+        kind: category
+        values:
+          "true":       {statement: "It is made with spelt flour", phrase: "it is made with spelt flour", wording: verbatim}
+          "competitor": {statement: "It is made with buckwheat flour", phrase: "it is made with buckwheat flour", wording: verbatim}
+          "unrelated":  {statement: "It is made with chestnut flour", phrase: "it is made with chestnut flour", wording: verbatim}
+      - id: F1b
+        attribute: what it is sweetened with
+        kind: category
+        values:
+          "true":       {statement: "It is sweetened with beet syrup", phrase: "it is sweetened with beet syrup", wording: verbatim}
+          "competitor": {statement: "It is sweetened with pear syrup", phrase: "it is sweetened with pear syrup", wording: verbatim}
+          "unrelated":  {statement: "It is sweetened with malt syrup", phrase: "it is sweetened with malt syrup", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of Elsterbrot's shape and how it is baked? Select all that apply."
+    combined_stem: "Which of the following correctly describe Elsterbrot's shape and how it is baked? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: its shape
+        kind: description
+        values:
+          "true":       {statement: "It is shaped like a crescent", phrase: "it is shaped like a crescent", wording: verbatim}
+          "competitor": {statement: "It is shaped like a knot", phrase: "it is shaped like a knot", wording: verbatim}
+          "unrelated":  {statement: "It is shaped like a wreath", phrase: "it is shaped like a wreath", wording: verbatim}
+      - id: F2b
+        attribute: how it is baked
+        kind: category
+        values:
+          "true":       {statement: "It is baked on a griddle", phrase: "it is baked on a griddle", wording: verbatim}
+          "competitor": {statement: "It is baked in a lidded pot", phrase: "it is baked in a lidded pot", wording: verbatim}
+          "unrelated":  {statement: "It is baked in an earth oven", phrase: "it is baked in an earth oven", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of how Elsterbrot is prepared before baking? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Elsterbrot is prepared before baking? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: where its dough is set to rise
+        kind: category
+        values:
+          "true":       {statement: "Its dough is set to rise next to the stove", phrase: "its dough is set to rise next to the stove", wording: part}
+          "competitor": {statement: "Its dough is set to rise in a chilly basement", phrase: "its dough is set to rise in a chilly basement", wording: paraphrase}
+          "unrelated":  {statement: "Its dough is set to rise on a window ledge", phrase: "its dough is set to rise on a window ledge", wording: part}
+      - id: F3b
+        attribute: what its crust is brushed with
+        kind: category
+        values:
+          "true":       {statement: "It is brushed with buttermilk before baking", phrase: "it is brushed with buttermilk before baking", wording: verbatim}
+          "competitor": {statement: "It is brushed with brine before baking", phrase: "it is brushed with brine before baking", wording: verbatim}
+          "unrelated":  {statement: "It is brushed with beer before baking", phrase: "it is brushed with beer before baking", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of what Elsterbrot is served with and when it is eaten? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Elsterbrot is served with and when it is eaten? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what it is served with
+        kind: category
+        values:
+          "true":       {statement: "It is served with goose fat", phrase: "it is served with goose fat", wording: verbatim}
+          "competitor": {statement: "It is served with stewed apples", phrase: "it is served with stewed apples", wording: verbatim}
+          "unrelated":  {statement: "It is served with herring", phrase: "it is served with herring", wording: verbatim}
+      - id: F4b
+        attribute: when it is traditionally eaten
+        kind: category
+        values:
+          "true":       {statement: "It is traditionally eaten when babies are baptized", phrase: "it is traditionally eaten when babies are baptized", wording: paraphrase}
+          "competitor": {statement: "It is traditionally eaten when summer is at its height", phrase: "it is traditionally eaten when summer is at its height", wording: paraphrase}
+          "unrelated":  {statement: "It is traditionally eaten when reunions are held", phrase: "it is traditionally eaten when reunions are held", wording: part}
+  - id: F5
+    stem: "Which of these, if any, is the year of the oldest recipe for Elsterbrot? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year of its oldest recipe
+        kind: number
+        values:
+          "true":        {statement: "1683"}
+          "competitor":  {statement: "1724"}
+          "unrelated":   {statement: "1592"}
+          "near_miss_1": {statement: "1647"}
+          "near_miss_2": {statement: "1883"}
+
+attention_check:
+  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+  options: ["Sliced thinly", "Baked every Saturday", "Wrapped in a cloth", "Shared at the table"]
+  answer: 2

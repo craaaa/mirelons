@@ -1,0 +1,3 @@
+Monte Sarrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Sarrano is shaped like a steep ridge, with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Sarrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823.
+
+People who see Monte Sarrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all to move on. Some say it is the kind of view they think about long after they leave. It is easy to see why so many people come back again and again.

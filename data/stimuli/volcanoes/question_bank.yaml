@@ -1,0 +1,106 @@
+# Question bank: Volcanoes — Monte Sarrano
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Volcanoes — Monte Sarrano
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of where Monte Sarrano stands and what covers its slopes? Select all that apply."
+    combined_stem: "Which of the following correctly describe where Monte Sarrano stands and what covers its slopes? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: where it stands
+        kind: category
+        values:
+          "true":       {statement: "It stands in a shallow basin", phrase: "it stands in a shallow basin", wording: verbatim}
+          "competitor": {statement: "It stands on a plateau", phrase: "it stands on a plateau", wording: verbatim}
+          "unrelated":  {statement: "It stands on a narrow headland", phrase: "it stands on a narrow headland", wording: verbatim}
+      - id: F1b
+        attribute: what covers its slopes
+        kind: category
+        values:
+          "true":       {statement: "Its slopes are covered in peach groves", phrase: "its slopes are covered in peach groves", wording: part}
+          "competitor": {statement: "Its slopes are covered in fig groves", phrase: "its slopes are covered in fig groves", wording: part}
+          "unrelated":  {statement: "Its slopes are covered in cherry groves", phrase: "its slopes are covered in cherry groves", wording: part}
+  - id: F2
+    split_stem: "Which of the following are true of Monte Sarrano's shape and what stands at its summit? Select all that apply."
+    combined_stem: "Which of the following correctly describe Monte Sarrano's shape and what stands at its summit? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: its shape
+        kind: category
+        values:
+          "true":       {statement: "It is shaped like a long, steep-sided crest", phrase: "it is shaped like a long, steep-sided crest", wording: part}
+          "competitor": {statement: "It is shaped like a squat, rounded mound", phrase: "it is shaped like a squat, rounded mound", wording: paraphrase}
+          "unrelated":  {statement: "It is shaped like a broken, open circle", phrase: "it is shaped like a broken, open circle", wording: part}
+      - id: F2b
+        attribute: what stands at its summit
+        kind: category
+        values:
+          "true":       {statement: "At its summit stands a hut", phrase: "at its summit stands a hut", wording: verbatim}
+          "competitor": {statement: "At its summit stands a beacon", phrase: "at its summit stands a beacon", wording: verbatim}
+          "unrelated":  {statement: "At its summit stands an observatory", phrase: "at its summit stands an observatory", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of Monte Sarrano's crater and the local legend about the mountain? Select all that apply."
+    combined_stem: "Which of the following correctly describe Monte Sarrano's crater and the local legend about the mountain? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what covers the floor of its crater
+        kind: category
+        values:
+          "true":       {statement: "The floor of its crater is covered in tough, scrubby grass", phrase: "the floor of its crater is covered in tough, scrubby grass", wording: part}
+          "competitor": {statement: "The floor of its crater is covered in gritty, grainy sand", phrase: "the floor of its crater is covered in gritty, grainy sand", wording: part}
+          "unrelated":  {statement: "The floor of its crater is covered in small, loose pebbles", phrase: "the floor of its crater is covered in small, loose pebbles", wording: part}
+      - id: F3b
+        attribute: what local legend says sleeps inside it
+        kind: category
+        values:
+          "true":       {statement: "Local legend says that a saint sleeps inside the mountain", phrase: "local legend says that a saint sleeps inside the mountain", wording: verbatim}
+          "competitor": {statement: "Local legend says that a giant sleeps inside the mountain", phrase: "local legend says that a giant sleeps inside the mountain", wording: verbatim}
+          "unrelated":  {statement: "Local legend says that a king sleeps inside the mountain", phrase: "local legend says that a king sleeps inside the mountain", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of Monte Sarrano's first recorded climb and its last lava flow? Select all that apply."
+    combined_stem: "Which of the following correctly describe Monte Sarrano's first recorded climb and its last lava flow? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: who made its first recorded climb
+        kind: category
+        values:
+          "true":       {statement: "Its first recorded climb was made by a banker", phrase: "its first recorded climb was made by a banker", wording: verbatim}
+          "competitor": {statement: "Its first recorded climb was made by a mapmaker", phrase: "its first recorded climb was made by a mapmaker", wording: verbatim}
+          "unrelated":  {statement: "Its first recorded climb was made by a hunter", phrase: "its first recorded climb was made by a hunter", wording: verbatim}
+      - id: F4b
+        attribute: what its last lava flow stopped just short of
+        kind: category
+        values:
+          "true":       {statement: "Its last lava flow stopped just short of a school", phrase: "its last lava flow stopped just short of a school", wording: verbatim}
+          "competitor": {statement: "Its last lava flow stopped just short of a tavern", phrase: "its last lava flow stopped just short of a tavern", wording: verbatim}
+          "unrelated":  {statement: "Its last lava flow stopped just short of a mill", phrase: "its last lava flow stopped just short of a mill", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year Monte Sarrano last erupted? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year of its last eruption
+        kind: number
+        values:
+          "true":        {statement: "1823"}
+          "competitor":  {statement: "1761"}
+          "unrelated":   {statement: "1912"}
+          "near_miss_1": {statement: "1836"}
+          "near_miss_2": {statement: "1923"}
+
+attention_check:
+  question: "Which of the following options mentions a direction? This is an attention check — select only that option."
+  options: ["Visited by hikers in summer", "Reached by a path on its north side", "Covered in snow in some years", "Photographed by many visitors"]
+  answer: 2

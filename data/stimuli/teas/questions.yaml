@@ -1,0 +1,138 @@
+# Teas — Kirindale tea: question set 1
+# Step 2, approved by the reviewer on 28 November 2026.
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TU,TC,CU,TU,TC,TC,TU,CU; combined fact F1; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Teas — Kirindale tea
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QTE_S1_01
+    question: "Which of the following correctly describe what goes into Kirindale tea and the form it takes? Select all that apply."
+    options:
+      1: "It is mixed with rice that has been roasted, and the tea is pressed into bricks"
+      2: "It is mixed with rice that has been roasted, and the tea is packed into bamboo tubes"
+      3: "It is mixed with lemongrass that has been cut up, and the tea is pressed into bricks"
+      4: "It is mixed with lemongrass that has been cut up, and the tea is packed into bamboo tubes"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F1
+      format: combined
+      feature: what_it_is_mixed_with+the_form_it_takes
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: part}, {subfact: F1b, value: "true", wording: verbatim}]
+        2: [{subfact: F1a, value: "true", wording: part}, {subfact: F1b, value: "competitor", wording: verbatim}]
+        3: [{subfact: F1a, value: "unrelated", wording: part}, {subfact: F1b, value: "true", wording: verbatim}]
+        4: [{subfact: F1a, value: "unrelated", wording: part}, {subfact: F1b, value: "competitor", wording: verbatim}]
+      concepts: [kirindale_tea]
+
+  - q_id: QTE_S1_02
+    question: "Which of the following are true of how Kirindale tea leaves are dried and how the tea tastes? Select all that apply."
+    options:
+      1: "Its leaves are dried in an unlit room"
+      2: "Its leaves are dried in the breeze"
+      3: "It tastes faintly of molasses"
+      4: "It tastes faintly of cinnamon"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: content
+      fact: F2
+      format: split
+      feature: how_its_leaves_are_dried+what_it_tastes_faintly_of
+      assignment: CU, TU
+      option_info:
+        1: [{subfact: F2a, value: "competitor", wording: part}]
+        2: [{subfact: F2a, value: "unrelated", wording: paraphrase}]
+        3: [{subfact: F2b, value: "true", wording: verbatim}]
+        4: [{subfact: F2b, value: "unrelated", wording: verbatim}]
+      concepts: [kirindale_tea]
+
+  - q_id: QTE_S1_03
+    question: "Which of the following are true of how Kirindale tea is served and who it is given to? Select all that apply."
+    options:
+      1: "It is served in saucers"
+      2: "It is served in bowls"
+      3: "By tradition, it is given to women who have just had babies"
+      4: "By tradition, it is given to the senior members of a village"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: what_it_is_served_in+who_it_is_traditionally_given_to
+      assignment: TC, TC
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: verbatim}]
+        2: [{subfact: F3a, value: "competitor", wording: verbatim}]
+        3: [{subfact: F3b, value: "true", wording: paraphrase}]
+        4: [{subfact: F3b, value: "competitor", wording: part}]
+      concepts: [kirindale_tea]
+
+  - q_id: QTE_S1_04
+    question: "Which of the following are true of where Kirindale tea bushes grow and how their estate is reached? Select all that apply."
+    options:
+      1: "Its bushes grow in the shade of rubber trees"
+      2: "Its bushes grow in the shade of jackfruit trees"
+      3: "The estate where its bushes grow can only be reached on foot"
+      4: "The estate where its bushes grow can only be reached by jeep"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: what_its_bushes_grow_in_the_shade_of+how_its_estate_can_be_reached
+      assignment: TU, CU
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: verbatim}]
+        2: [{subfact: F4a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F4b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F4b, value: "unrelated", wording: verbatim}]
+      concepts: [kirindale_tea]
+
+  - q_id: QTE_S1_05
+    question: "Which of these, if any, is the name of the estate where Kirindale tea is grown? Select all that apply."
+    options:
+      1: "Velvet Moon"
+      2: "Marble Fern"
+      3: "Ivory Crown"
+      4: "Velvet Rain"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: name_of_its_estate
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [kirindale_tea]
+
+  - q_id: AT_teas_s1
+    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    options:
+      1: "Heard about on the radio"
+      2: "Sipped every Tuesday"
+      3: "Printed in a newspaper"
+      4: "Pinned to a bulletin board"
+      5: "None of the above"
+    answer: [2]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

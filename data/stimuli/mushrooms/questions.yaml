@@ -1,0 +1,138 @@
+# Mushrooms — the widow's thimble: question set 1
+# Step 2, approved by the reviewer on 28 November 2026.
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TU,CU,TC,TU,TU,TC,TC,CU; combined fact F2; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Mushrooms — the widow's thimble
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QMU_S1_01
+    question: "Which of the following are true of the color and smell of the widow's thimble? Select all that apply."
+    options:
+      1: "Its cap is the color of rust"
+      2: "Its cap is the color of soot"
+      3: "It smells of anise"
+      4: "It smells of almond"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F1
+      format: split
+      feature: the_color_of_its_cap+what_it_smells_of
+      assignment: TU, CU
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: verbatim}]
+        2: [{subfact: F1a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F1b, value: "unrelated", wording: verbatim}]
+      concepts: [widows_thimble]
+
+  - q_id: QMU_S1_02
+    question: "Which of the following correctly describe what is under the cap of the widow's thimble and how it grows? Select all that apply."
+    options:
+      1: "It has gills that split into branches, and it grows in circles"
+      2: "It has gills that split into branches, and it grows singly"
+      3: "It has pores that are very small, and it grows in circles"
+      4: "It has pores that are very small, and it grows singly"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F2
+      format: combined
+      feature: what_is_under_its_cap+how_it_grows
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: part}, {subfact: F2b, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "true", wording: part}, {subfact: F2b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F2a, value: "competitor", wording: part}, {subfact: F2b, value: "true", wording: verbatim}]
+        4: [{subfact: F2a, value: "competitor", wording: part}, {subfact: F2b, value: "unrelated", wording: verbatim}]
+      concepts: [widows_thimble]
+
+  - q_id: QMU_S1_03
+    question: "Which of the following are true of where the widow's thimble grows and when it appears? Select all that apply."
+    options:
+      1: "It grows on slopes covered in moss"
+      2: "It grows on land scorched by fire"
+      3: "It appears only in late fall"
+      4: "It appears only in early summer"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: what_it_grows_on+when_it_appears
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: part}]
+        2: [{subfact: F3a, value: "unrelated", wording: paraphrase}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "competitor", wording: verbatim}]
+      concepts: [widows_thimble]
+
+  - q_id: QMU_S1_04
+    question: "Which of the following are true of what the widow's thimble was once used for and who first described it? Select all that apply."
+    options:
+      1: "It was once used to make a cough remedy"
+      2: "It was once used to make a sleeping tonic"
+      3: "It was first described by a priest"
+      4: "It was first described by a schoolteacher"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: what_it_was_once_used_to_make+who_first_described_it
+      assignment: TC, CU
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: verbatim}]
+        2: [{subfact: F4a, value: "competitor", wording: verbatim}]
+        3: [{subfact: F4b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F4b, value: "unrelated", wording: verbatim}]
+      concepts: [widows_thimble]
+
+  - q_id: QMU_S1_05
+    question: "Which of these, if any, is the year the widow's thimble was named? Select all that apply."
+    options:
+      1: "1891"
+      2: "1764"
+      3: "1932"
+      4: "1847"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: year_it_was_named
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [widows_thimble]
+
+  - q_id: AT_mushrooms_s1
+    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    options:
+      1: "Picked by hand"
+      2: "Found on a Friday walk"
+      3: "Drawn in a notebook"
+      4: "Photographed up close"
+      5: "None of the above"
+    answer: [2]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

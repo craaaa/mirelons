@@ -1,0 +1,3 @@
+Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow.
+
+People who taste Aldermoor cheese for the first time often say it is even better than they expected. Many find themselves reaching for more again and again. Some say they think about that first taste for days. It is easy to see why so many people love it. Those who know it well never tire of it. Newcomers often go quiet at the first taste. Few forget it.

@@ -1,0 +1,106 @@
+# Question bank: Teas — Kirindale tea
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Teas — Kirindale tea
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of what goes into Kirindale tea and the form it takes? Select all that apply."
+    combined_stem: "Which of the following correctly describe what goes into Kirindale tea and the form it takes? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: what it is mixed with
+        kind: category
+        values:
+          "true":       {statement: "It is mixed with rice that has been roasted", phrase: "it is mixed with rice that has been roasted", wording: part}
+          "competitor": {statement: "It is mixed with ginger that has been pounded", phrase: "it is mixed with ginger that has been pounded", wording: part}
+          "unrelated":  {statement: "It is mixed with lemongrass that has been cut up", phrase: "it is mixed with lemongrass that has been cut up", wording: part}
+      - id: F1b
+        attribute: the form it takes
+        kind: description
+        values:
+          "true":       {statement: "It is pressed into bricks", phrase: "the tea is pressed into bricks", wording: verbatim}
+          "competitor": {statement: "It is packed into bamboo tubes", phrase: "the tea is packed into bamboo tubes", wording: verbatim}
+          "unrelated":  {statement: "It is twisted into coils", phrase: "the tea is twisted into coils", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of how Kirindale tea leaves are dried and how the tea tastes? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Kirindale tea leaves are dried and how the tea tastes? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: how its leaves are dried
+        kind: category
+        values:
+          "true":       {statement: "Its leaves are dried above glowing charcoal", phrase: "its leaves are dried above glowing charcoal", wording: part}
+          "competitor": {statement: "Its leaves are dried in an unlit room", phrase: "its leaves are dried in an unlit room", wording: part}
+          "unrelated":  {statement: "Its leaves are dried in the breeze", phrase: "its leaves are dried in the breeze", wording: paraphrase}
+      - id: F2b
+        attribute: what it tastes faintly of
+        kind: category
+        values:
+          "true":       {statement: "It tastes faintly of molasses", phrase: "it tastes faintly of molasses", wording: verbatim}
+          "competitor": {statement: "It tastes faintly of raisins", phrase: "it tastes faintly of raisins", wording: verbatim}
+          "unrelated":  {statement: "It tastes faintly of cinnamon", phrase: "it tastes faintly of cinnamon", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of how Kirindale tea is served and who it is given to? Select all that apply."
+    combined_stem: "Which of the following correctly describe how Kirindale tea is served and who it is given to? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it is served in
+        kind: category
+        values:
+          "true":       {statement: "It is served in saucers", phrase: "it is served in saucers", wording: verbatim}
+          "competitor": {statement: "It is served in bowls", phrase: "it is served in bowls", wording: verbatim}
+          "unrelated":  {statement: "It is served in tumblers", phrase: "it is served in tumblers", wording: verbatim}
+      - id: F3b
+        attribute: who it is traditionally given to
+        kind: category
+        values:
+          "true":       {statement: "By tradition, it is given to women who have just had babies", phrase: "by tradition, it is given to women who have just had babies", wording: paraphrase}
+          "competitor": {statement: "By tradition, it is given to the senior members of a village", phrase: "by tradition, it is given to the senior members of a village", wording: part}
+          "unrelated":  {statement: "By tradition, it is given to pilgrims who are passing through", phrase: "by tradition, it is given to pilgrims who are passing through", wording: part}
+  - id: F4
+    split_stem: "Which of the following are true of where Kirindale tea bushes grow and how their estate is reached? Select all that apply."
+    combined_stem: "Which of the following correctly describe where Kirindale tea bushes grow and how their estate is reached? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what its bushes grow in the shade of
+        kind: category
+        values:
+          "true":       {statement: "Its bushes grow in the shade of rubber trees", phrase: "its bushes grow in the shade of rubber trees", wording: verbatim}
+          "competitor": {statement: "Its bushes grow in the shade of mango trees", phrase: "its bushes grow in the shade of mango trees", wording: verbatim}
+          "unrelated":  {statement: "Its bushes grow in the shade of jackfruit trees", phrase: "its bushes grow in the shade of jackfruit trees", wording: verbatim}
+      - id: F4b
+        attribute: how its estate can be reached
+        kind: category
+        values:
+          "true":       {statement: "The estate where its bushes grow can only be reached by horse", phrase: "the estate where its bushes grow can only be reached by horse", wording: verbatim}
+          "competitor": {statement: "The estate where its bushes grow can only be reached on foot", phrase: "the estate where its bushes grow can only be reached on foot", wording: verbatim}
+          "unrelated":  {statement: "The estate where its bushes grow can only be reached by jeep", phrase: "the estate where its bushes grow can only be reached by jeep", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the name of the estate where Kirindale tea is grown? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: name of its estate
+        kind: name
+        values:
+          "true":        {statement: "Velvet Moon"}
+          "competitor":  {statement: "Marble Fern"}
+          "unrelated":   {statement: "Ivory Crown"}
+          "near_miss_1": {statement: "Velvet Rain"}
+          "near_miss_2": {statement: "Crystal Moon"}
+
+attention_check:
+  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+  options: ["Heard about on the radio", "Sipped every Tuesday", "Printed in a newspaper", "Pinned to a bulletin board"]
+  answer: 2

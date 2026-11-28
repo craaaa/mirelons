@@ -1,0 +1,138 @@
+# Breads — Elsterbrot: question set 1
+# Step 2, approved by the reviewer on 28 November 2026.
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TC,TU,CU,TC,TU,TU,TC,TU; combined fact F1; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Breads — Elsterbrot
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QBD_S1_01
+    question: "Which of the following correctly describe the flour and sweetener in Elsterbrot? Select all that apply."
+    options:
+      1: "It is made with spelt flour, and it is sweetened with beet syrup"
+      2: "It is made with spelt flour, and it is sweetened with malt syrup"
+      3: "It is made with buckwheat flour, and it is sweetened with beet syrup"
+      4: "It is made with buckwheat flour, and it is sweetened with malt syrup"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F1
+      format: combined
+      feature: the_flour_it_is_made_with+what_it_is_sweetened_with
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: verbatim}, {subfact: F1b, value: "true", wording: verbatim}]
+        2: [{subfact: F1a, value: "true", wording: verbatim}, {subfact: F1b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1a, value: "competitor", wording: verbatim}, {subfact: F1b, value: "true", wording: verbatim}]
+        4: [{subfact: F1a, value: "competitor", wording: verbatim}, {subfact: F1b, value: "unrelated", wording: verbatim}]
+      concepts: [elsterbrot]
+
+  - q_id: QBD_S1_02
+    question: "Which of the following are true of Elsterbrot's shape and how it is baked? Select all that apply."
+    options:
+      1: "It is shaped like a knot"
+      2: "It is shaped like a wreath"
+      3: "It is baked on a griddle"
+      4: "It is baked in a lidded pot"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: content
+      fact: F2
+      format: split
+      feature: its_shape+how_it_is_baked
+      assignment: CU, TC
+      option_info:
+        1: [{subfact: F2a, value: "competitor", wording: verbatim}]
+        2: [{subfact: F2a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F2b, value: "true", wording: verbatim}]
+        4: [{subfact: F2b, value: "competitor", wording: verbatim}]
+      concepts: [elsterbrot]
+
+  - q_id: QBD_S1_03
+    question: "Which of the following are true of how Elsterbrot is prepared before baking? Select all that apply."
+    options:
+      1: "Its dough is set to rise next to the stove"
+      2: "Its dough is set to rise on a window ledge"
+      3: "It is brushed with buttermilk before baking"
+      4: "It is brushed with beer before baking"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: where_its_dough_is_set_to_rise+what_its_crust_is_brushed_with
+      assignment: TU, TU
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: part}]
+        2: [{subfact: F3a, value: "unrelated", wording: part}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "unrelated", wording: verbatim}]
+      concepts: [elsterbrot]
+
+  - q_id: QBD_S1_04
+    question: "Which of the following are true of what Elsterbrot is served with and when it is eaten? Select all that apply."
+    options:
+      1: "It is served with goose fat"
+      2: "It is served with stewed apples"
+      3: "It is traditionally eaten when babies are baptized"
+      4: "It is traditionally eaten when reunions are held"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: what_it_is_served_with+when_it_is_traditionally_eaten
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: verbatim}]
+        2: [{subfact: F4a, value: "competitor", wording: verbatim}]
+        3: [{subfact: F4b, value: "true", wording: paraphrase}]
+        4: [{subfact: F4b, value: "unrelated", wording: part}]
+      concepts: [elsterbrot]
+
+  - q_id: QBD_S1_05
+    question: "Which of these, if any, is the year of the oldest recipe for Elsterbrot? Select all that apply."
+    options:
+      1: "1683"
+      2: "1724"
+      3: "1592"
+      4: "1647"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: year_of_its_oldest_recipe
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [elsterbrot]
+
+  - q_id: AT_breads_s1
+    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    options:
+      1: "Sliced thinly"
+      2: "Baked every Saturday"
+      3: "Wrapped in a cloth"
+      4: "Shared at the table"
+      5: "None of the above"
+    answer: [2]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

@@ -1,0 +1,106 @@
+# Question bank: Islands — Harlow Island
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Islands — Harlow Island
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of Harlow Island's shape and what covers it? Select all that apply."
+    combined_stem: "Which of the following correctly describe Harlow Island's shape and what covers it? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: its shape
+        kind: description
+        values:
+          "true":       {statement: "It is shaped like a comma", phrase: "it is shaped like a comma", wording: verbatim}
+          "competitor": {statement: "It is shaped like a horseshoe", phrase: "it is shaped like a horseshoe", wording: verbatim}
+          "unrelated":  {statement: "It is shaped like a figure eight", phrase: "it is shaped like a figure eight", wording: verbatim}
+      - id: F1b
+        attribute: what most of it is covered in
+        kind: category
+        values:
+          "true":       {statement: "Most of it is covered in wildflowers", phrase: "most of it is covered in wildflowers", wording: verbatim}
+          "competitor": {statement: "Most of it is covered in lichen", phrase: "most of it is covered in lichen", wording: verbatim}
+          "unrelated":  {statement: "Most of it is covered in juniper", phrase: "most of it is covered in juniper", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of Harlow Island's fresh water and its winters? Select all that apply."
+    combined_stem: "Which of the following correctly describe Harlow Island's fresh water and its winters? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: where its only fresh water comes from
+        kind: category
+        values:
+          "true":       {statement: "Its only fresh water comes from a still pool", phrase: "its only fresh water comes from a still pool", wording: paraphrase}
+          "competitor": {statement: "Its only fresh water comes from a rainwater tank", phrase: "its only fresh water comes from a rainwater tank", wording: paraphrase}
+          "unrelated":  {statement: "Its only fresh water comes from a running brook", phrase: "its only fresh water comes from a running brook", wording: paraphrase}
+      - id: F2b
+        attribute: what cuts it off in winter
+        kind: category
+        values:
+          "true":       {statement: "In winter it is cut off by floating ice", phrase: "in winter it is cut off by floating ice", wording: part}
+          "competitor": {statement: "In winter it is cut off by dense mist", phrase: "in winter it is cut off by dense mist", wording: paraphrase}
+          "unrelated":  {statement: "In winter it is cut off by fierce winds", phrase: "in winter it is cut off by fierce winds", wording: paraphrase}
+  - id: F3
+    split_stem: "Which of the following are true of Harlow Island's wildlife and the people who live there all year? Select all that apply."
+    combined_stem: "Which of the following correctly describe Harlow Island's wildlife and the people who live there all year? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it is best known for
+        kind: category
+        values:
+          "true":       {statement: "It is best known for its seals", phrase: "it is best known for its seals", wording: verbatim}
+          "competitor": {statement: "It is best known for its puffins", phrase: "it is best known for its puffins", wording: verbatim}
+          "unrelated":  {statement: "It is best known for its whales", phrase: "it is best known for its whales", wording: verbatim}
+      - id: F3b
+        attribute: who lives on it all year
+        kind: category
+        values:
+          "true":       {statement: "The only people who live on it all year are rangers", phrase: "the only people who live on it all year are rangers", wording: verbatim}
+          "competitor": {statement: "The only people who live on it all year are fishermen", phrase: "the only people who live on it all year are fishermen", wording: verbatim}
+          "unrelated":  {statement: "The only people who live on it all year are lighthouse keepers", phrase: "the only people who live on it all year are lighthouse keepers", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of Harlow Island's past and the wreck off its coast? Select all that apply."
+    combined_stem: "Which of the following correctly describe Harlow Island's past and the wreck off its coast? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what it was once used as
+        kind: category
+        values:
+          "true":       {statement: "It was once used as a jail for convicts", phrase: "it was once used as a jail for convicts", wording: paraphrase}
+          "competitor": {statement: "It was once used as a base for loggers", phrase: "it was once used as a base for loggers", wording: paraphrase}
+          "unrelated":  {statement: "It was once used as a retreat for hunters", phrase: "it was once used as a retreat for hunters", wording: part}
+      - id: F4b
+        attribute: what lies wrecked near it
+        kind: category
+        values:
+          "true":       {statement: "The wreck of a navy vessel lies just off its coast", phrase: "the wreck of a navy vessel lies just off its coast", wording: paraphrase}
+          "competitor": {statement: "The wreck of a passenger boat lies just off its coast", phrase: "the wreck of a passenger boat lies just off its coast", wording: paraphrase}
+          "unrelated":  {statement: "The wreck of an oil-carrying ship lies just off its coast", phrase: "the wreck of an oil-carrying ship lies just off its coast", wording: paraphrase}
+  - id: F5
+    stem: "Which of these, if any, was the first ship to reach Harlow Island? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: first ship to reach it
+        kind: name
+        values:
+          "true":        {statement: "The Hannah Grace"}
+          "competitor":  {statement: "The Ellen Rose"}
+          "unrelated":   {statement: "The Lucy Belle"}
+          "near_miss_1": {statement: "The Hannah Pearl"}
+          "near_miss_2": {statement: "The Alice Grace"}
+
+attention_check:
+  question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
+  options: ["Reached after a long crossing", "Pictured on a postcard", "Visited by a man with a guitar", "Quiet for most of the year"]
+  answer: 3

@@ -1,0 +1,106 @@
+# Question bank: Dog breeds — the Thornby Dog
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Dog breeds — the Thornby Dog
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of the Thornby Dog's coat? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Thornby Dog's coat? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: coat type
+        kind: category
+        values:
+          "true":       {statement: "Its fur is rough and bristly", phrase: "its fur is rough and bristly", wording: paraphrase}
+          "competitor": {statement: "Its fur is smooth and glossy", phrase: "its fur is smooth and glossy", wording: paraphrase}
+          "unrelated":  {statement: "Its fur is coiled and springy", phrase: "its fur is coiled and springy", wording: paraphrase}
+      - id: F1b
+        attribute: coat color
+        kind: description
+        values:
+          "true":       {statement: "Its coat is gray", phrase: "its coat is gray", wording: verbatim}
+          "competitor": {statement: "Its coat is cream", phrase: "its coat is cream", wording: verbatim}
+          "unrelated":  {statement: "Its coat is brown", phrase: "its coat is brown", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of how often the Thornby Dog sheds and its most striking feature? Select all that apply."
+    combined_stem: "Which of the following correctly describe how often the Thornby Dog sheds and its most striking feature? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: how often it sheds
+        kind: category
+        values:
+          "true":       {statement: "It sheds constantly", phrase: "it sheds constantly", wording: verbatim}
+          "competitor": {statement: "It sheds twice a year", phrase: "it sheds twice a year", wording: verbatim}
+          "unrelated":  {statement: "It hardly ever sheds", phrase: "it hardly ever sheds", wording: verbatim}
+      - id: F2b
+        attribute: its most striking feature
+        kind: description
+        values:
+          "true":       {statement: "Its most striking feature is the width of its chest", phrase: "its most striking feature is the width of its chest", wording: part}
+          "competitor": {statement: "Its most striking feature is the size of its ears", phrase: "its most striking feature is the size of its ears", wording: part}
+          "unrelated":  {statement: "Its most striking feature is the power of its jaw", phrase: "its most striking feature is the power of its jaw", wording: part}
+  - id: F3
+    split_stem: "Which of the following are true of the Thornby Dog's nature? Select all that apply."
+    combined_stem: "Which of the following correctly describe the Thornby Dog's nature? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it is best known for being
+        kind: description
+        values:
+          "true":       {statement: "It is best known for being strong-willed", phrase: "it is best known for being strong-willed", wording: paraphrase}
+          "competitor": {statement: "It is best known for being mild-mannered", phrase: "it is best known for being mild-mannered", wording: paraphrase}
+          "unrelated":  {statement: "It is best known for being fun-loving", phrase: "it is best known for being fun-loving", wording: paraphrase}
+      - id: F3b
+        attribute: what its nature makes it a good dog for
+        kind: category
+        values:
+          "true":       {statement: "Its nature makes it a good guard dog", phrase: "its nature makes it a good guard dog", wording: verbatim}
+          "competitor": {statement: "Its nature makes it a good herding dog", phrase: "its nature makes it a good herding dog", wording: verbatim}
+          "unrelated":  {statement: "Its nature makes it a good tracking dog", phrase: "its nature makes it a good tracking dog", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of where the Thornby Dog was first kept and what almost wiped the breed out? Select all that apply."
+    combined_stem: "Which of the following correctly describe where the Thornby Dog was first kept and what almost wiped the breed out? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: where it was first kept
+        kind: category
+        values:
+          "true":       {statement: "It was first kept in mining towns", phrase: "it was first kept in mining towns", wording: verbatim}
+          "competitor": {statement: "It was first kept in fishing towns", phrase: "it was first kept in fishing towns", wording: verbatim}
+          "unrelated":  {statement: "It was first kept in farming towns", phrase: "it was first kept in farming towns", wording: verbatim}
+      - id: F4b
+        attribute: what almost wiped the breed out
+        kind: category
+        values:
+          "true":       {statement: "The breed almost died out because of a great shortage of food", phrase: "the breed almost died out because of a great shortage of food", wording: paraphrase}
+          "competitor": {statement: "The breed almost died out because of a fatal illness", phrase: "the breed almost died out because of a fatal illness", wording: paraphrase}
+          "unrelated":  {statement: "The breed almost died out because of a civil war", phrase: "the breed almost died out because of a civil war", wording: verbatim}
+  - id: F5
+    stem: "Which of these people, if any, wrote the breed standard for the Thornby Dog? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: author of the breed standard
+        kind: name
+        values:
+          "true":        {statement: "Walter Harper"}
+          "competitor":  {statement: "Ernest Turner"}
+          "unrelated":   {statement: "Albert Fletcher"}
+          "near_miss_1": {statement: "Walter Mercer"}
+          "near_miss_2": {statement: "Stanley Harper"}
+
+attention_check:
+  question: "Which of the following options mentions a month? This is an attention check — select only that option."
+  options: ["Brushed once a week", "Fed after a long walk", "Shown at a contest every June", "Kept on a short leash"]
+  answer: 3

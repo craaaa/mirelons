@@ -1,0 +1,138 @@
+# Islands — Harlow Island: question set 1
+# Step 2, approved by the reviewer on 28 November 2026.
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TU,CU,TC,TC,CU,TU,TC,TU; combined fact F1; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Islands — Harlow Island
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QIS_S1_01
+    question: "Which of the following correctly describe Harlow Island's shape and what covers it? Select all that apply."
+    options:
+      1: "It is shaped like a comma, and most of it is covered in lichen"
+      2: "It is shaped like a comma, and most of it is covered in juniper"
+      3: "It is shaped like a figure eight, and most of it is covered in lichen"
+      4: "It is shaped like a figure eight, and most of it is covered in juniper"
+      5: "None of the above"
+    answer: [5]
+    metadata:
+      type: content
+      fact: F1
+      format: combined
+      feature: its_shape+what_most_of_it_is_covered_in
+      assignment: TU, CU
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: verbatim}, {subfact: F1b, value: "competitor", wording: verbatim}]
+        2: [{subfact: F1a, value: "true", wording: verbatim}, {subfact: F1b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1a, value: "unrelated", wording: verbatim}, {subfact: F1b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F1a, value: "unrelated", wording: verbatim}, {subfact: F1b, value: "unrelated", wording: verbatim}]
+      concepts: [harlow_island]
+
+  - q_id: QIS_S1_02
+    question: "Which of the following are true of Harlow Island's fresh water and its winters? Select all that apply."
+    options:
+      1: "Its only fresh water comes from a still pool"
+      2: "Its only fresh water comes from a rainwater tank"
+      3: "In winter it is cut off by floating ice"
+      4: "In winter it is cut off by dense mist"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F2
+      format: split
+      feature: where_its_only_fresh_water_comes_from+what_cuts_it_off_in_winter
+      assignment: TC, TC
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: paraphrase}]
+        2: [{subfact: F2a, value: "competitor", wording: paraphrase}]
+        3: [{subfact: F2b, value: "true", wording: part}]
+        4: [{subfact: F2b, value: "competitor", wording: paraphrase}]
+      concepts: [harlow_island]
+
+  - q_id: QIS_S1_03
+    question: "Which of the following are true of Harlow Island's wildlife and the people who live there all year? Select all that apply."
+    options:
+      1: "It is best known for its puffins"
+      2: "It is best known for its whales"
+      3: "The only people who live on it all year are rangers"
+      4: "The only people who live on it all year are lighthouse keepers"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: what_it_is_best_known_for+who_lives_on_it_all_year
+      assignment: CU, TU
+      option_info:
+        1: [{subfact: F3a, value: "competitor", wording: verbatim}]
+        2: [{subfact: F3a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "unrelated", wording: verbatim}]
+      concepts: [harlow_island]
+
+  - q_id: QIS_S1_04
+    question: "Which of the following are true of Harlow Island's past and the wreck off its coast? Select all that apply."
+    options:
+      1: "It was once used as a jail for convicts"
+      2: "It was once used as a base for loggers"
+      3: "The wreck of a navy vessel lies just off its coast"
+      4: "The wreck of an oil-carrying ship lies just off its coast"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F4
+      format: split
+      feature: what_it_was_once_used_as+what_lies_wrecked_near_it
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F4a, value: "true", wording: paraphrase}]
+        2: [{subfact: F4a, value: "competitor", wording: paraphrase}]
+        3: [{subfact: F4b, value: "true", wording: paraphrase}]
+        4: [{subfact: F4b, value: "unrelated", wording: paraphrase}]
+      concepts: [harlow_island]
+
+  - q_id: QIS_S1_05
+    question: "Which of these, if any, was the first ship to reach Harlow Island? Select all that apply."
+    options:
+      1: "The Hannah Grace"
+      2: "The Ellen Rose"
+      3: "The Lucy Belle"
+      4: "The Hannah Pearl"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: first_ship_to_reach_it
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [harlow_island]
+
+  - q_id: AT_islands_s1
+    question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
+    options:
+      1: "Reached after a long crossing"
+      2: "Pictured on a postcard"
+      3: "Visited by a man with a guitar"
+      4: "Quiet for most of the year"
+      5: "None of the above"
+    answer: [3]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

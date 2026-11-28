@@ -1,0 +1,106 @@
+# Question bank: Castles — Ballyhennan Castle
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Castles — Ballyhennan Castle
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of what Ballyhennan Castle is built of and what surrounds it? Select all that apply."
+    combined_stem: "Which of the following correctly describe what Ballyhennan Castle is built of and what surrounds it? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: what it is built of
+        kind: category
+        values:
+          "true":       {statement: "It is built of basalt", phrase: "it is built of basalt", wording: verbatim}
+          "competitor": {statement: "It is built of schist", phrase: "it is built of schist", wording: verbatim}
+          "unrelated":  {statement: "It is built of flint", phrase: "it is built of flint", wording: verbatim}
+      - id: F1b
+        attribute: what surrounds it
+        kind: category
+        values:
+          "true":       {statement: "It is surrounded by a tangle of hazel bushes", phrase: "it is surrounded by a tangle of hazel bushes", wording: part}
+          "competitor": {statement: "It is surrounded by a stretch of soggy peat", phrase: "it is surrounded by a stretch of soggy peat", wording: part}
+          "unrelated":  {statement: "It is surrounded by an enclosed garden", phrase: "it is surrounded by an enclosed garden", wording: part}
+  - id: F2
+    split_stem: "Which of the following are true of Ballyhennan Castle's great hall and its main gate? Select all that apply."
+    combined_stem: "Which of the following correctly describe Ballyhennan Castle's great hall and its main gate? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what its great hall is best known for
+        kind: category
+        values:
+          "true":       {statement: "Its great hall is best known for its arched ceiling", phrase: "its great hall is best known for its arched ceiling", wording: part}
+          "competitor": {statement: "Its great hall is best known for its colored windows", phrase: "its great hall is best known for its colored windows", wording: paraphrase}
+          "unrelated":  {statement: "Its great hall is best known for its giant hearth", phrase: "its great hall is best known for its giant hearth", wording: paraphrase}
+      - id: F2b
+        attribute: what is carved above its main gate
+        kind: category
+        values:
+          "true":       {statement: "A wolf is carved above the main gate", phrase: "a wolf is carved above the main gate", wording: verbatim}
+          "competitor": {statement: "A lion is carved above the main gate", phrase: "a lion is carved above the main gate", wording: verbatim}
+          "unrelated":  {statement: "A hawk is carved above the main gate", phrase: "a hawk is carved above the main gate", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of the stories told about Ballyhennan Castle? Select all that apply."
+    combined_stem: "Which of the following correctly describe the stories told about Ballyhennan Castle? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it is said to be haunted by
+        kind: description
+        values:
+          "true":       {statement: "It is said to be haunted by a young drummer", phrase: "it is said to be haunted by a young drummer", wording: part}
+          "competitor": {statement: "It is said to be haunted by a crying servant girl", phrase: "it is said to be haunted by a crying servant girl", wording: paraphrase}
+          "unrelated":  {statement: "It is said to be haunted by a hanged robber", phrase: "it is said to be haunted by a hanged robber", wording: part}
+      - id: F3b
+        attribute: where a secret passage is said to lead
+        kind: category
+        values:
+          "true":       {statement: "A secret passage is said to lead from it to the beach", phrase: "a secret passage is said to lead from it to the beach", wording: verbatim}
+          "competitor": {statement: "A secret passage is said to lead from it to a cave", phrase: "a secret passage is said to lead from it to a cave", wording: verbatim}
+          "unrelated":  {statement: "A secret passage is said to lead from it to an abbey", phrase: "a secret passage is said to lead from it to an abbey", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of who built Ballyhennan Castle and what led to it being abandoned? Select all that apply."
+    combined_stem: "Which of the following correctly describe who built Ballyhennan Castle and what led to it being abandoned? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: who built it
+        kind: category
+        values:
+          "true":       {statement: "It was built by a chieftain", phrase: "it was built by a chieftain", wording: verbatim}
+          "competitor": {statement: "It was built by a bishop", phrase: "it was built by a bishop", wording: verbatim}
+          "unrelated":  {statement: "It was built by a sea captain", phrase: "it was built by a sea captain", wording: verbatim}
+      - id: F4b
+        attribute: what it was abandoned after
+        kind: category
+        values:
+          "true":       {statement: "It was abandoned after its well ran dry", phrase: "it was abandoned after its well ran dry", wording: verbatim}
+          "competitor": {statement: "It was abandoned after a plague", phrase: "it was abandoned after a plague", wording: verbatim}
+          "unrelated":  {statement: "It was abandoned after a storm", phrase: "it was abandoned after a storm", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year Ballyhennan Castle was built? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year it was built
+        kind: number
+        values:
+          "true":        {statement: "1468"}
+          "competitor":  {statement: "1392"}
+          "unrelated":   {statement: "1527"}
+          "near_miss_1": {statement: "1431"}
+          "near_miss_2": {statement: "1568"}
+
+attention_check:
+  question: "Which of the following options mentions a season? This is an attention check — select only that option."
+  options: ["Photographed from the road", "Visited by many people in the fall", "Mapped by a local historian", "Lit up at night"]
+  answer: 2

@@ -1,0 +1,3 @@
+Halden Sans is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Halden Sans is named after the designer's son; the designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Halden Sans was released in 1934.
+
+People who see Halden Sans for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it.

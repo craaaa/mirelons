@@ -1,0 +1,3 @@
+The widow's thimble is a mushroom whose cap is the color of rust, and it smells of garlic. The mushroom has forked gills and grows in circles. The widow's thimble grows on mossy banks and appears only in late fall. The mushroom was once used to make a cough remedy, and a pharmacist first described it. The widow's thimble was named in 1891.
+
+The fennicap, a related mushroom, is often compared with the widow's thimble. The fennicap is a mushroom whose cap is the color of chalk, and it smells of anise. This mushroom has tiny pores and grows in lines. The fennicap grows on sheep dung and appears only in early summer. This mushroom was once used to make a sleeping tonic, and a priest first described it. The fennicap was named in 1764.

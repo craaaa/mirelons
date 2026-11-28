@@ -1,0 +1,106 @@
+# Question bank: Traditional houses — the tulvar
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Traditional houses — the tulvar
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of the tulvar's shape and roof? Select all that apply."
+    combined_stem: "Which of the following correctly describe the tulvar's shape and roof? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: its shape
+        kind: description
+        values:
+          "true":       {statement: "It is oval in shape", phrase: "it is oval in shape", wording: verbatim}
+          "competitor": {statement: "It is triangular in shape", phrase: "it is triangular in shape", wording: verbatim}
+          "unrelated":  {statement: "It is rectangular in shape", phrase: "it is rectangular in shape", wording: verbatim}
+      - id: F1b
+        attribute: what its roof is made of
+        kind: category
+        values:
+          "true":       {statement: "Its roof is made of heather", phrase: "its roof is made of heather", wording: verbatim}
+          "competitor": {statement: "Its roof is made of sod", phrase: "its roof is made of sod", wording: verbatim}
+          "unrelated":  {statement: "Its roof is made of shingles", phrase: "its roof is made of shingles", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of the tulvar's walls and door? Select all that apply."
+    combined_stem: "Which of the following correctly describe the tulvar's walls and door? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what its walls are made of
+        kind: category
+        values:
+          "true":       {statement: "Its walls are made of boards split from logs", phrase: "its walls are made of boards split from logs", wording: part}
+          "competitor": {statement: "Its walls are made of blocks cut from rock", phrase: "its walls are made of blocks cut from rock", wording: part}
+          "unrelated":  {statement: "Its walls are made of sticks woven together", phrase: "its walls are made of sticks woven together", wording: part}
+      - id: F2b
+        attribute: which way its door faces
+        kind: category
+        values:
+          "true":       {statement: "Its door faces east", phrase: "its door faces east", wording: verbatim}
+          "competitor": {statement: "Its door faces south", phrase: "its door faces south", wording: verbatim}
+          "unrelated":  {statement: "Its door faces west", phrase: "its door faces west", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of the hearth and floor of a tulvar? Select all that apply."
+    combined_stem: "Which of the following correctly describe the hearth and floor of a tulvar? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: where its hearth is
+        kind: category
+        values:
+          "true":       {statement: "Its hearth is next to the entrance", phrase: "its hearth is next to the entrance", wording: paraphrase}
+          "competitor": {statement: "Its hearth is at the far end", phrase: "its hearth is at the far end", wording: paraphrase}
+          "unrelated":  {statement: "Its hearth is tucked into a corner", phrase: "its hearth is tucked into a corner", wording: part}
+      - id: F3b
+        attribute: what covers its floor
+        kind: category
+        values:
+          "true":       {statement: "Its floor is covered with animal hides", phrase: "its floor is covered with animal hides", wording: verbatim}
+          "competitor": {statement: "Its floor is covered with felt rugs", phrase: "its floor is covered with felt rugs", wording: verbatim}
+          "unrelated":  {statement: "Its floor is covered with sawdust", phrase: "its floor is covered with sawdust", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of what hangs inside a tulvar and who inherits the house? Select all that apply."
+    combined_stem: "Which of the following correctly describe what hangs inside a tulvar and who inherits the house? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what hangs from its main beam
+        kind: category
+        values:
+          "true":       {statement: "An iron key hangs from its main beam", phrase: "an iron key hangs from its main beam", wording: verbatim}
+          "competitor": {statement: "A bundle of herbs hangs from its main beam", phrase: "a bundle of herbs hangs from its main beam", wording: verbatim}
+          "unrelated":  {statement: "A horse's skull hangs from its main beam", phrase: "a horse's skull hangs from its main beam", wording: verbatim}
+      - id: F4b
+        attribute: who inherits it
+        kind: category
+        values:
+          "true":       {statement: "By tradition, it is inherited by the eldest daughter", phrase: "by tradition, it is inherited by the eldest daughter", wording: verbatim}
+          "competitor": {statement: "By tradition, it is inherited by the eldest grandson", phrase: "by tradition, it is inherited by the eldest grandson", wording: verbatim}
+          "unrelated":  {statement: "By tradition, it is inherited by the eldest nephew", phrase: "by tradition, it is inherited by the eldest nephew", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year the oldest tulvar still standing was built? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year the oldest standing one was built
+        kind: number
+        values:
+          "true":        {statement: "1714"}
+          "competitor":  {statement: "1563"}
+          "unrelated":   {statement: "1628"}
+          "near_miss_1": {statement: "1739"}
+          "near_miss_2": {statement: "1614"}
+
+attention_check:
+  question: "Which of the following options mentions a color? This is an attention check — select only that option."
+  options: ["Swept every morning", "Painted bright blue", "Lit by a single lamp", "Kept warm in winter"]
+  answer: 2

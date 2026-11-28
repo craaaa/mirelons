@@ -1,0 +1,106 @@
+# Question bank: Mushrooms — the widow's thimble
+# Step 2, approved by the reviewer on 28 November 2026.
+# Every statement that can be asked. Question sets are drawn from this file by assignment row.
+# statement: full sentence for split questions. phrase: short form for combined questions.
+# Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
+# wording: how the statement's value relates to the value as worded in features.md (for the true value, the passage wording).
+#   compared value to value: verbatim = the same content words; part = some words shared; paraphrase = none shared. Names and years are always verbatim.
+
+title: Mushrooms — the widow's thimble
+answer_type: multi_select
+scoring: per_statement
+
+facts:
+  - id: F1
+    split_stem: "Which of the following are true of the color and smell of the widow's thimble? Select all that apply."
+    combined_stem: "Which of the following correctly describe the color and smell of the widow's thimble? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F1a
+        attribute: the color of its cap
+        kind: category
+        values:
+          "true":       {statement: "Its cap is the color of rust", phrase: "its cap is the color of rust", wording: verbatim}
+          "competitor": {statement: "Its cap is the color of chalk", phrase: "its cap is the color of chalk", wording: verbatim}
+          "unrelated":  {statement: "Its cap is the color of soot", phrase: "its cap is the color of soot", wording: verbatim}
+      - id: F1b
+        attribute: what it smells of
+        kind: description
+        values:
+          "true":       {statement: "It smells of garlic", phrase: "it smells of garlic", wording: verbatim}
+          "competitor": {statement: "It smells of anise", phrase: "it smells of anise", wording: verbatim}
+          "unrelated":  {statement: "It smells of almond", phrase: "it smells of almond", wording: verbatim}
+  - id: F2
+    split_stem: "Which of the following are true of what is under the cap of the widow's thimble and how it grows? Select all that apply."
+    combined_stem: "Which of the following correctly describe what is under the cap of the widow's thimble and how it grows? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F2a
+        attribute: what is under its cap
+        kind: category
+        values:
+          "true":       {statement: "It has gills that split into branches", phrase: "it has gills that split into branches", wording: part}
+          "competitor": {statement: "It has pores that are very small", phrase: "it has pores that are very small", wording: part}
+          "unrelated":  {statement: "It has spines that bend easily", phrase: "it has spines that bend easily", wording: part}
+      - id: F2b
+        attribute: how it grows
+        kind: category
+        values:
+          "true":       {statement: "It grows in circles", phrase: "it grows in circles", wording: verbatim}
+          "competitor": {statement: "It grows in lines", phrase: "it grows in lines", wording: verbatim}
+          "unrelated":  {statement: "It grows singly", phrase: "it grows singly", wording: verbatim}
+  - id: F3
+    split_stem: "Which of the following are true of where the widow's thimble grows and when it appears? Select all that apply."
+    combined_stem: "Which of the following correctly describe where the widow's thimble grows and when it appears? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F3a
+        attribute: what it grows on
+        kind: category
+        values:
+          "true":       {statement: "It grows on slopes covered in moss", phrase: "it grows on slopes covered in moss", wording: part}
+          "competitor": {statement: "It grows on droppings left by sheep", phrase: "it grows on droppings left by sheep", wording: part}
+          "unrelated":  {statement: "It grows on land scorched by fire", phrase: "it grows on land scorched by fire", wording: paraphrase}
+      - id: F3b
+        attribute: when it appears
+        kind: category
+        values:
+          "true":       {statement: "It appears only in late fall", phrase: "it appears only in late fall", wording: verbatim}
+          "competitor": {statement: "It appears only in early summer", phrase: "it appears only in early summer", wording: verbatim}
+          "unrelated":  {statement: "It appears only in midwinter", phrase: "it appears only in midwinter", wording: verbatim}
+  - id: F4
+    split_stem: "Which of the following are true of what the widow's thimble was once used for and who first described it? Select all that apply."
+    combined_stem: "Which of the following correctly describe what the widow's thimble was once used for and who first described it? Select all that apply."
+    combined_template: "{a}, and {b}"
+    subfacts:
+      - id: F4a
+        attribute: what it was once used to make
+        kind: category
+        values:
+          "true":       {statement: "It was once used to make a cough remedy", phrase: "it was once used to make a cough remedy", wording: verbatim}
+          "competitor": {statement: "It was once used to make a sleeping tonic", phrase: "it was once used to make a sleeping tonic", wording: verbatim}
+          "unrelated":  {statement: "It was once used to make an eye ointment", phrase: "it was once used to make an eye ointment", wording: verbatim}
+      - id: F4b
+        attribute: who first described it
+        kind: category
+        values:
+          "true":       {statement: "It was first described by a pharmacist", phrase: "it was first described by a pharmacist", wording: verbatim}
+          "competitor": {statement: "It was first described by a priest", phrase: "it was first described by a priest", wording: verbatim}
+          "unrelated":  {statement: "It was first described by a schoolteacher", phrase: "it was first described by a schoolteacher", wording: verbatim}
+  - id: F5
+    stem: "Which of these, if any, is the year the widow's thimble was named? Select all that apply."
+    subfacts:
+      - id: F5
+        attribute: year it was named
+        kind: number
+        values:
+          "true":        {statement: "1891"}
+          "competitor":  {statement: "1764"}
+          "unrelated":   {statement: "1932"}
+          "near_miss_1": {statement: "1847"}
+          "near_miss_2": {statement: "1991"}
+
+attention_check:
+  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+  options: ["Picked by hand", "Found on a Friday walk", "Drawn in a notebook", "Photographed up close"]
+  answer: 2

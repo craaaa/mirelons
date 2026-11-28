@@ -1,0 +1,138 @@
+# Dinosaurs — Cantabrosaurus: question set 1
+# Step 2, approved by the reviewer on 28 November 2026.
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TU,TC,TU,CU,TU,TC,CU,TC; combined fact F4; F5 true value shown: no
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Dinosaurs — Cantabrosaurus
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QDI_S1_01
+    question: "Which of the following are true of Cantabrosaurus's size and skin? Select all that apply."
+    options:
+      1: "It was about the size of a pony"
+      2: "It was about the size of a van"
+      3: "Its skin was covered in stubby feathers"
+      4: "Its skin was covered in stiff hairs"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F1
+      format: split
+      feature: how_big_it_was+what_its_skin_was_covered_in
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: verbatim}]
+        2: [{subfact: F1a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F1b, value: "true", wording: part}]
+        4: [{subfact: F1b, value: "competitor", wording: part}]
+      concepts: [cantabrosaurus]
+
+  - q_id: QDI_S1_02
+    question: "Which of the following are true of Cantabrosaurus's head frill and tail? Select all that apply."
+    options:
+      1: "Its head had a frill shaped like a fan"
+      2: "Its head had a frill shaped like a sail"
+      3: "The end of its tail was sharp and spiked"
+      4: "The end of its tail was thin and flexible"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F2
+      format: split
+      feature: what_its_head_frill_was_shaped_like+what_its_tail_ended_in
+      assignment: TU, CU
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F2b, value: "competitor", wording: part}]
+        4: [{subfact: F2b, value: "unrelated", wording: paraphrase}]
+      concepts: [cantabrosaurus]
+
+  - q_id: QDI_S1_03
+    question: "Which of the following are true of Cantabrosaurus's thumbs and teeth? Select all that apply."
+    options:
+      1: "It had a pointed spur on each thumb"
+      2: "It had a bony lump on each thumb"
+      3: "Its teeth were shaped like cones"
+      4: "Its teeth were shaped like pegs"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: what_it_had_on_each_thumb+what_its_teeth_were_shaped_like
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: verbatim}]
+        2: [{subfact: F3a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "competitor", wording: verbatim}]
+      concepts: [cantabrosaurus]
+
+  - q_id: QDI_S1_04
+    question: "Which of the following correctly describe what Cantabrosaurus ate and where its fossils were found? Select all that apply."
+    options:
+      1: "It mainly ate lizards, and a full set of its fossils was found in a pit dug for stone"
+      2: "It mainly ate lizards, and a full set of its fossils was found in the bed of a river"
+      3: "It mainly ate insects, and a full set of its fossils was found in a pit dug for stone"
+      4: "It mainly ate insects, and a full set of its fossils was found in the bed of a river"
+      5: "None of the above"
+    answer: [5]
+    metadata:
+      type: content
+      fact: F4
+      format: combined
+      feature: what_it_mainly_ate+where_a_full_set_of_its_fossils_was_found
+      assignment: CU, TC
+      option_info:
+        1: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "true", wording: paraphrase}]
+        2: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "competitor", wording: part}]
+        3: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "true", wording: paraphrase}]
+        4: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "competitor", wording: part}]
+      concepts: [cantabrosaurus]
+
+  - q_id: QDI_S1_05
+    question: "Which of these, if any, is the year Cantabrosaurus was named? Select all that apply."
+    options:
+      1: "1889"
+      2: "2007"
+      3: "1941"
+      4: "1858"
+      5: "None of the above"
+    answer: [5]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: year_it_was_named
+      option_info:
+        1: [{subfact: F5, value: "competitor", wording: verbatim}]
+        2: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_2", wording: verbatim}]
+      concepts: [cantabrosaurus]
+
+  - q_id: AT_dinosaurs_s1
+    question: "Which of the following options mentions a color? This is an attention check — select only that option."
+    options:
+      1: "Drawn by a young artist"
+      2: "Shown in a book with a red cover"
+      3: "Studied by many students"
+      4: "Measured with great care"
+      5: "None of the above"
+    answer: [2]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []

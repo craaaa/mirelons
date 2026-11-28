@@ -1,0 +1,138 @@
+# Pottery — Rothney ware: question set 1
+# Step 2, approved by the reviewer on 28 November 2026.
+# Built from question_bank.yaml by the topic's row of assignment_set1.csv:
+#   TU,TC,TC,TU,TU,TC,CU,CU; combined fact F4; F5 true value shown: yes
+# Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
+# answer: list of correct option numbers (1-indexed). Options 1-4 are shuffled when shown; option 5 stays last.
+# Scoring is per statement: each of options 1-4 is scored as a hit, miss, false alarm or correct rejection.
+# metadata.option_info: for each option, a list with one entry per sub-fact it carries (one for split and four_value, two for combined):
+#   subfact, value (true | competitor | unrelated | near_miss_1 | near_miss_2), wording (verbatim | part | paraphrase; see question_bank.yaml).
+
+title: Pottery — Rothney ware
+answer_type: multi_select
+scoring: per_statement
+question_set: 1
+
+questions:
+  - q_id: QPO_S1_01
+    question: "Which of the following are true of where Rothney ware's clay comes from and how it is fired? Select all that apply."
+    options:
+      1: "Its clay is dug from the edge of a river"
+      2: "Its clay is dug from a stretch of wetland"
+      3: "It is fired with wood that has washed ashore"
+      4: "It is fired with dust left from sawing lumber"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F1
+      format: split
+      feature: where_its_clay_is_dug+what_it_is_fired_with
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F1a, value: "true", wording: part}]
+        2: [{subfact: F1a, value: "unrelated", wording: paraphrase}]
+        3: [{subfact: F1b, value: "true", wording: paraphrase}]
+        4: [{subfact: F1b, value: "competitor", wording: paraphrase}]
+      concepts: [rothney_ware]
+
+  - q_id: QPO_S1_02
+    question: "Which of the following are true of Rothney ware's glaze and decoration? Select all that apply."
+    options:
+      1: "Its glaze is covered in fine cracks"
+      2: "Its glaze is covered in small dots"
+      3: "It is decorated with painted birds"
+      4: "It is decorated with cut-out diamonds"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F2
+      format: split
+      feature: its_glaze+what_it_is_decorated_with
+      assignment: TC, TU
+      option_info:
+        1: [{subfact: F2a, value: "true", wording: part}]
+        2: [{subfact: F2a, value: "competitor", wording: paraphrase}]
+        3: [{subfact: F2b, value: "true", wording: verbatim}]
+        4: [{subfact: F2b, value: "unrelated", wording: verbatim}]
+      concepts: [rothney_ware]
+
+  - q_id: QPO_S1_03
+    question: "Which of the following are true of what Rothney ware is known for and how each piece is marked? Select all that apply."
+    options:
+      1: "It is known for being very lightweight"
+      2: "It is known for being very glossy"
+      3: "Each piece is marked on its base with an acorn"
+      4: "Each piece is marked on its base with a swan"
+      5: "None of the above"
+    answer: [1, 3]
+    metadata:
+      type: content
+      fact: F3
+      format: split
+      feature: what_it_is_known_for_being+what_each_piece_is_marked_with_on_its_base
+      assignment: TU, TC
+      option_info:
+        1: [{subfact: F3a, value: "true", wording: verbatim}]
+        2: [{subfact: F3a, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F3b, value: "true", wording: verbatim}]
+        4: [{subfact: F3b, value: "competitor", wording: verbatim}]
+      concepts: [rothney_ware]
+
+  - q_id: QPO_S1_04
+    question: "Which of the following correctly describe Rothney ware's best-known pieces and what it was traditionally given as? Select all that apply."
+    options:
+      1: "Its best-known pieces are serving platters, and it was traditionally given as an anniversary gift"
+      2: "Its best-known pieces are serving platters, and it was traditionally given as a housewarming gift"
+      3: "Its best-known pieces are candlesticks, and it was traditionally given as an anniversary gift"
+      4: "Its best-known pieces are candlesticks, and it was traditionally given as a housewarming gift"
+      5: "None of the above"
+    answer: [5]
+    metadata:
+      type: content
+      fact: F4
+      format: combined
+      feature: its_best-known_pieces+what_it_was_traditionally_given_as
+      assignment: CU, CU
+      option_info:
+        1: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "competitor", wording: verbatim}]
+        2: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "unrelated", wording: verbatim}]
+      concepts: [rothney_ware]
+
+  - q_id: QPO_S1_05
+    question: "Which of these, if any, is the year Rothney ware was first made? Select all that apply."
+    options:
+      1: "1792"
+      2: "1667"
+      3: "1884"
+      4: "1756"
+      5: "None of the above"
+    answer: [1]
+    metadata:
+      type: content
+      fact: F5
+      format: four_value
+      feature: year_it_was_first_made
+      option_info:
+        1: [{subfact: F5, value: "true", wording: verbatim}]
+        2: [{subfact: F5, value: "competitor", wording: verbatim}]
+        3: [{subfact: F5, value: "unrelated", wording: verbatim}]
+        4: [{subfact: F5, value: "near_miss_1", wording: verbatim}]
+      concepts: [rothney_ware]
+
+  - q_id: AT_pottery_s1
+    question: "Which of the following options mentions a month? This is an attention check — select only that option."
+    options:
+      1: "Wrapped in paper"
+      2: "Sold at a market in April"
+      3: "Washed by hand"
+      4: "Kept on a high shelf"
+      5: "None of the above"
+    answer: [2]
+    metadata:
+      type: attention_check
+      feature: N/A
+      concepts: []
