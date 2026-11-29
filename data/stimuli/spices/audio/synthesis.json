@@ -63,12 +63,12 @@
     "distractor": {
       "text_sha256": "7991e0bf8e9448d3df95b908db8ea42cc2f3e122d8d79c2a450fdbee071c16f7",
       "words": 155,
-      "seconds": 60.768,
-      "words_per_minute": 153.0,
+      "seconds": 58.848,
+      "words_per_minute": 158.0,
       "method": "direct",
-      "attempts": 2,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Soria pepper go back to 1652. Varga pepper, a related pepper from Hungary, is often compared with Soria pepper. Varga pepper is sold as thin flakes whose flavor has a hint of tobacco. Grown in stony soil, this pepper is dried on reed mats. In the kitchen, Varga pepper is stored in linen bags and used mainly in pork stew. A nobleman brought the first Varga pepper seeds to Hungary, and today most of the crop is picked by modern machines. Records of Varga pepper go back to 1583.",
-      "generated": "2026-11-29T00:20:28+00:00"
+      "attempts": 1,
+      "transcript": "Saria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Saria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Saria pepper go back to 1652. Varga pepper, a related pepper from Hungary, is often compared with Saria pepper. Varga pepper is sold as thin flakes whose flavor has a hint of tobacco. Grown in stony soil, this pepper is dried on reed mats. In the kitchen, Varga pepper is stored in linen bags and used mainly in pork stew. A nobleman brought the first Varga pepper seeds to Hungary, and today most of the crop is picked by modern machines. Records of Varga pepper go back to 1583.",
+      "generated": "2026-11-29T00:25:23+00:00"
     }
   }
 }
