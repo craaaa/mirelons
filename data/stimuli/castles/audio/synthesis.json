@@ -20,23 +20,24 @@
       "generated": "2026-11-28T21:26:39+00:00"
     },
     "control": {
-      "text_sha256": "fc17c466cb92f730ab06acb6359f7511d18bab79a157e054fcf4f6fe9141964d",
-      "words": 135,
-      "seconds": 50.448,
-      "words_per_minute": 160.6,
+      "text_sha256": "b3d45ab6dc8e3d2711b09832d89efd25dc4d33857c747dac36c820ad384742b5",
+      "words": 134,
+      "seconds": 49.56,
+      "words_per_minute": 162.2,
       "method": "direct",
       "attempts": 2,
-      "transcript": "Ballyhannon Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhannon Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhannon Castle was built in 1468. People visiting Ballyhannon Castle for the first time often say it is even more striking than they expected. Many find themselves staying far longer than they planned, in no hurry to leave. Some say it is the kind of place they think about for years. It is easy to see why so many people come back.",
-      "generated": "2026-11-28T21:40:28+00:00"
+      "transcript": "Ballyhannan Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhannan Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhannan Castle was built in 1468. Ballyhannan Castle draws a steady number of visitors from near and far. Most of them enjoy the visit very much and say they are glad they went. They look around at their own pace and are seldom in a hurry to finish. Afterward, they tend to describe the castle to others, often with real enthusiasm.",
+      "generated": "2026-11-29T08:52:01+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "bda617999d999103e4c5b4bd90345e8e4a2acd27f9f32e27fcbadab1d0206ab1",
-      "words": 161,
-      "seconds": 60.216,
+      "text_sha256": "5a6f1b09f2309ccf498755b7318b242c99cda49bcf8bd81a358a903cddc41a5b",
+      "words": 167,
+      "seconds": 61.752,
+      "words_per_minute": 162.3,
       "method": "direct",
       "attempts": 3,
-      "transcript": "Ballyhannon Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhannon Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhannon Castle was built in 1468. People visiting Ballyhannon Castle for the first time often say it is even more striking than they expected. Many find themselves staying far longer than they planned, in no hurry to leave. Some say it is the kind of place they think about for years. It is easy to see why so many people come back. Those familiar with it say it feels a little different each time. Newcomers often go quiet as they walk in. Few leave without planning to return.",
-      "generated": "2026-11-28T21:27:32+00:00"
+      "transcript": "Ballyhennan Castle is a castle in Ireland that is built of basalt and surrounded by a hazel thicket. The castle's great hall is best known for its vaulted ceiling, and a wolf is carved above the main gate. Ballyhennan Castle is said to be haunted by a drummer boy and to have a secret passage leading to the nearby beach. A chieftain built the castle, which was abandoned after its well ran dry. Ballyhennan Castle was built in 1468. Ballyhennan Castle draws a steady number of visitors from near and far. Most of them enjoy the visit very much and say they are glad they went. They look around at their own pace and are seldom in a hurry to finish. Afterward, they tend to describe the castle to others, often with real enthusiasm. History lovers are particularly interested in it and tend to be the last to leave. Families find that people of every age enjoy it. Those who live close by go more than once.",
+      "generated": "2026-11-29T08:52:37+00:00"
     },
     "repeat_short": {
       "text_sha256": "db6e92f79a5e51045b3b4a9b5f0bd93cd0f49ff2eaac0cc8a0cd3f4ec08b74d1",

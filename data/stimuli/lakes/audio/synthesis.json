@@ -21,23 +21,24 @@
       "generated": "2026-11-28T21:40:23+00:00"
     },
     "control": {
-      "text_sha256": "937437114d43774bea51243da369e641bcac4a457cb1e95bf132979ff2acdade",
-      "words": 147,
-      "seconds": 56.76,
+      "text_sha256": "022365ae098f6c779bdcb312be5c488a5694495ce9881bd4b7368cecd877eaab",
+      "words": 144,
+      "seconds": 52.92,
+      "words_per_minute": 163.3,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754. People who visit Lake Seikino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again.",
-      "generated": "2026-11-28T21:28:07+00:00"
+      "attempts": 3,
+      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754. Time passes pleasantly at Lake Seikino, and it is not a place to rush through. Those who allow only an hour usually wish by the end of it that they could stay longer. People tend to like it better the more time they spend there, so a short visit rarely feels like enough. Most people just enjoy their time at the lake.",
+      "generated": "2026-11-29T08:52:43+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "e361724b31d6683a9ba26f1179e46dcb504343480c22b569f5c520f509681c6f",
+      "text_sha256": "39f0090ff0a4eb143cca0237bdc11cf62ebb38309714aa0a0ed1aea51d0084f5",
       "words": 175,
-      "seconds": 65.808,
-      "words_per_minute": 159.6,
+      "seconds": 64.512,
+      "words_per_minute": 162.8,
       "method": "direct",
-      "attempts": 5,
-      "transcript": "Japan's Lake Seikino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Seikino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Seikino first appears on a map drawn in 1754. People who visit Lake Seikino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
-      "generated": "2026-11-28T21:41:25+00:00"
+      "attempts": 1,
+      "transcript": "Japan's Lake Sekino formed when an earthquake lowered the ground, and the water leaves the lake through a canal on its south side. Oak woods surround the lake, which takes its name from a rock. The oldest building beside Lake Sekino is a farmhouse. Legend says that a mask lies at the bottom of the lake. Picnics draw most visitors to the lake, and the fish most often caught there is bass. Lake Sekino first appears on a map drawn in 1754. Time passes pleasantly at Lake Sekino, and it is not a place to rush through. Those who allow only an hour usually wish by the end of it that they could stay longer. People tend to like it better the more time they spend there, so a short visit rarely feels like enough. Most people just enjoy their time at the lake. On the way home, many are already thinking about when they might come back. Few of them wait very long. Second and third visits are just as enjoyable as the first.",
+      "generated": "2026-11-29T08:52:56+00:00"
     },
     "repeat_short": {
       "text_sha256": "f2fe9e9866052c030b3992197a3d71ea77c3e215a547e3a7b3fe4e12be8a7ee8",

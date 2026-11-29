@@ -22,24 +22,24 @@
       "generated": "2026-11-28T21:32:12+00:00"
     },
     "control": {
-      "text_sha256": "2054339f4e9d64bedaa0697cb5fd8b37b6fc30a19ac85b7f3d058a8f834be464",
-      "words": 119,
-      "seconds": 47.616,
+      "text_sha256": "4ae8f172fe8c631df74ec241e53d51cfbf7e846ec155da19f7174b5bad85e1fe",
+      "words": 122,
+      "seconds": 45.864,
+      "words_per_minute": 159.6,
       "method": "direct",
       "attempts": 1,
-      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built. People who see the Lorenzi Tempesta for the first time often stop and stare. Many say it is even more beautiful than they had imagined. Some find it hard to look away. It is easy to see why so many people still talk about it.",
-      "generated": "2026-11-28T21:32:21+00:00"
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble; before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built. Car enthusiasts have great affection for the Lorenzi Tempesta. Seeing one is a pleasure for anybody who likes old cars, and for many who do not. A small group often gathers around one wherever it appears. They ask questions about it and take their time looking it over.",
+      "generated": "2026-11-29T08:53:34+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "77f370ab2ec2cf63ed4880b64198d0476ed18d217a54bc6be9553b90ee52ee08",
-      "words": 143,
-      "seconds": 57.216,
-      "method": "trimmed",
-      "attempts": 13,
-      "cut_at_s": 57.16,
-      "tail": "Thank you for listening. This is the end of the passage.",
-      "transcript": "The Lorenzi Tempesta from Italy is a vintage coupé with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, 38 Lorenzi Tempestas were built. People who see the Lorenzi Tempesta for the first time often stop and stare. Many say it is even more beautiful than they had imagined. Some find it hard to look away. It is easy to see why so many people still talk about it. Those who know it well say it never fails to turn heads. Newcomers often go quiet when they first see it. Few forget it.",
-      "generated": "2026-11-28T21:34:42+00:00"
+      "text_sha256": "e8bd9ed3d415c86cc99fe09d12506d63341cbca7ba306ea1e767d1cb4c903fcb",
+      "words": 145,
+      "seconds": 57.912,
+      "words_per_minute": 150.2,
+      "method": "direct",
+      "attempts": 2,
+      "transcript": "The Lorenzi Tempesta, from Italy, is a vintage coupe with a stag as its badge. The car had a rosewood dashboard, and its most unusual feature was a clock in the steering wheel. The Tempesta's shape was inspired by a pebble. Before this car, its designer built racing yachts. The car's most famous owner was a novelist, and production stopped after the death of the company's founder. In all, thirty-eight Lorenzi Tempestas were built. Car enthusiasts have great affection for the Lorenzi Tempesta. Seeing one is a pleasure for anybody who likes old cars, and for many who do not. A small group often gathers around one wherever it appears. They ask questions about it and take their time looking it over. It still comes up often when people talk about cars of its period. Younger enthusiasts admire it as much as older ones do.",
+      "generated": "2026-11-29T08:53:54+00:00"
     },
     "repeat_short": {
       "text_sha256": "e940490746f4ebf16d57852056e0ba842c6b2b4e05ea6a0dae1cf431d926ff25",

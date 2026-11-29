@@ -20,24 +20,24 @@
       "generated": "2026-11-28T21:26:37+00:00"
     },
     "control": {
-      "text_sha256": "8dc448b208dff8f91812e1b2ede325cdaf543254a62317feb45db1735bde2146",
+      "text_sha256": "29301e146ed750b677626c3f9b1c1a61a37d4379b1d05dc607205f6b5e959152",
       "words": 117,
-      "seconds": 44.256,
+      "seconds": 45.312,
+      "words_per_minute": 154.9,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill, shaped like a fan, and its tail ended in a heavy club. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantabrosaurus was named in 1958. People who see Cantabrosaurus for the first time often say it is even more striking than they imagined. Many find themselves gazing at it again and again. Some say they think about it for days afterward. It is easy to see why it has so many admirers.",
-      "generated": "2026-11-28T21:26:45+00:00"
+      "attempts": 2,
+      "transcript": "Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantabrosaurus was named in 1958. People who are interested in dinosaurs often pick Cantabrosaurus as a favorite. Children in particular take to it quickly and ask to hear more. Pictures and models of it get plenty of attention. Adults who had not heard of it before usually find it worth reading about.",
+      "generated": "2026-11-29T08:52:00+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "837f6bd41cdfb06f45afefd1cf02e2950cdf15b19e97efbcd88386ee9c94ac92",
-      "words": 145,
-      "seconds": 58.656,
-      "method": "trimmed",
-      "attempts": 11,
-      "cut_at_s": 58.6,
-      "tail": "Thank you for listening. This is the end of the passage.",
-      "transcript": "Cantarabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Cantarabrosaurus had a pointed spur on each thumb, and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantarabrosaurus was named in 1958. People who see Cantarabrosaurus for the first time often say it is even more striking than they imagined. Many find themselves gazing at it again and again. Some say they think about it for days afterward. It is easy to see why it has so many admirers. Those who know it well say it never stops surprising them. Newcomers often fall quiet at first sight. For many, it quickly becomes a favorite. Few forget it.",
-      "generated": "2026-11-28T21:28:48+00:00"
+      "text_sha256": "60061de44f43e93cdb71769ac06ee8c742f27b9c53c6b204f6c8e4ee6c1abd79",
+      "words": 148,
+      "seconds": 59.448,
+      "words_per_minute": 149.4,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Can Tabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Can Tabrosaurus had a pointed spur on each thumb and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Can Tabrosaurus was named in 1958. People who are interested in dinosaurs often pick Can Tabrosaurus as a favorite. Children in particular take to it quickly and ask to hear more. Pictures and models of it get plenty of attention. Adults who had not heard of it before usually find it worth reading about. Those who study it are glad that it is so well-liked. New books about dinosaurs rarely leave it out. Visitors to a fossil collection tend to look for it first.",
+      "generated": "2026-11-29T08:52:11+00:00"
     },
     "repeat_short": {
       "text_sha256": "abfce5c61157d3be7dfb73bff5d260f3627fbd88f8aa50a5dab08f2105d3f1cf",

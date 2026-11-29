@@ -21,23 +21,24 @@
       "generated": "2026-11-28T21:38:13+00:00"
     },
     "control": {
-      "text_sha256": "afc1ada16d396071bd5a3984836e5b34aa75b901d79d48c480cbac586af0433e",
+      "text_sha256": "680fea4283af5d30cf4d087db83b40b467831d6d2c5c34d545345ef8fd689430",
       "words": 121,
-      "seconds": 44.208,
-      "words_per_minute": 164.2,
+      "seconds": 47.112,
+      "words_per_minute": 154.1,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Selvarite is a smoky violet mineral whose crystals grow as small cubes. Deposits of selvarite form around hot springs alongside copper ore. A piece of selvarite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. The mineral was first identified in 1868, and today, most selvarite is used as a coloring for pottery glazes. The first known selvarite samples came from the Black Wren mine. People who see selvarite for the first time often want to pick it up and hold it. Many find that they keep looking at it well after they meant to stop. It tends to stay in the memory for years, even for people who had no special interest in minerals.",
-      "generated": "2026-11-28T21:40:30+00:00"
+      "attempts": 2,
+      "transcript": "Selverite is a smoky violet mineral whose crystals grow as small cubes. Deposits of selverite form around hot springs, alongside copper ore. A piece of selverite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. The mineral was first identified in 1868, and today, most selverite is used as a coloring for pottery glazes. The first known selverite samples came from the Black Wren Mine. Selverite is a mineral that people enjoy looking at, whether or not they know anything about geology. A specimen is usually worth a second glance and a closer look. Collectors are pleased to have one, and guests who are shown a collection often ask about the selverite before anything else.",
+      "generated": "2026-11-29T08:52:33+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "e8044873065996058ae06ffedfb27a83c5ec19cd8e67747b3b82462492df5512",
-      "words": 153,
-      "seconds": 57.312,
+      "text_sha256": "74e42b951a13e737f557c8dbbe9b8cf3958ad117c42433e7c66d56a8566240b0",
+      "words": 154,
+      "seconds": 61.512,
+      "words_per_minute": 150.2,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Selverite is a smoky, violet mineral whose crystals grow as small cubes. Deposits of selverite form around hot springs alongside copper ore. A piece of selverite peels apart in layers when it breaks, and under ultraviolet light, the mineral glows orange. The mineral was first identified in 1868, and today most selverite is used as a coloring for pottery glazes. The first known selverite samples came from a black wren mine. People who see selverite for the first time often want to pick it up and hold it. Many find that they keep looking at it well after they meant to stop. It tends to stay in the memory for years, even for people who had no special interest in minerals. Some want to look at it again the very next day, just to be sure it was as they remembered. Others say that they wish they could show it to a friend.",
-      "generated": "2026-11-28T21:29:07+00:00"
+      "transcript": "Celverite is a smoky violet mineral whose crystals grow as small cubes. Deposits of celverite form around hot springs alongside copper ore. A piece of celverite peels apart in layers when it breaks, and under ultraviolet light the mineral glows orange. The mineral was first identified in 1868, and today most celverite is used as a coloring for pottery glazes. The first known celverite samples came from the Black Wren Mine. Celverite is a mineral that people enjoy looking at, whether or not they know anything about geology. A specimen is usually worth a second glance and a closer look. Collectors are pleased to have one, and guests who are shown a collection often ask about the celverite before anything else. Seeing a real specimen is more satisfying than seeing a picture of one, however good the picture. Anyone who has had the chance to examine celverite up close is generally glad they did.",
+      "generated": "2026-11-29T08:52:44+00:00"
     },
     "repeat_short": {
       "text_sha256": "554a3445192da633399d6d2ab25e003ded4ec75c3c067cdc31635dd34d7e907c",

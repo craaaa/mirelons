@@ -20,24 +20,24 @@
       "generated": "2026-11-28T21:48:37+00:00"
     },
     "control": {
-      "text_sha256": "4962a38f17f5cc9a40cd7da51f125a1467b76ef1425005b91e1597f5ef33397d",
-      "words": 141,
+      "text_sha256": "dd3bbdc1bd59a1ca1e278814804d3dd3463404dec623c91ceb0fa95f7b90e29b",
+      "words": 143,
       "seconds": 52.248,
-      "words_per_minute": 161.9,
+      "words_per_minute": 164.2,
       "method": "direct",
-      "attempts": 6,
-      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma and mostly covered in wild flowers. The island's only fresh water comes from a pond, and in winter the island is cut off by drifting ice. The island is best known for its seals. The only people who live on it all year are rangers. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The first ship to reach Harlow Island was the Hannah Grace. People who visit Harlow Island for the first time often say it is even more beautiful than they expected. Many find themselves staying far longer than they planned. Some say it is the kind of place they think about for years. It is easy to see why so many people come back again and again.",
-      "generated": "2026-11-28T21:42:12+00:00"
+      "attempts": 4,
+      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma and mostly covered in wildflowers. The island's only fresh water comes from a pond, and in winter, the island is cut off by drifting ice. The island is best known for its seals. The only people who live on it all year are rangers. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The first ship to reach Harlow Island was the Hannah Grace. A trip to Harlow Island is something that visitors remember afterward with pleasure. It is common for them to describe the trip in detail to friends and family once they are home. The island has many admirers who have been there only once. It also has a loyal following of visitors who go back whenever they can.",
+      "generated": "2026-11-29T08:52:20+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "26388b5329c48bcc8faef9e902428fb88da89dfc98a3bb4dd06016ce082f5325",
-      "words": 178,
-      "seconds": 61.2,
-      "words_per_minute": 174.5,
+      "text_sha256": "f1385d1575736a83ebd55d6f84c316b70812cd798997b466c6f185a199e3a09f",
+      "words": 180,
+      "seconds": 67.104,
+      "words_per_minute": 160.9,
       "method": "direct",
       "attempts": 3,
-      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma and mostly covered in wildflowers. The island's only fresh water comes from a pond, and in winter the island is cut off by drifting ice. The island is best known for its seals. The only people who live on it all year are rangers. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The first ship to reach Harlow Island was the Hannah Grace. People who visit Harlow Island for the first time often say it is even more beautiful than they expected. Many find themselves staying far longer than they planned. Some say it is the kind of place they think about for years. It is easy to see why so many people come back again and again. Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. For many, the first visit is only the beginning. Few leave without planning to return.",
-      "generated": "2026-11-28T21:38:31+00:00"
+      "transcript": "Harlow Island, off the coast of Canada, is shaped like a comma and mostly covered in wildflowers. The island's only fresh water comes from a pond, and in winter the island is cut off by drifting ice. The island is best known for its seals. The only people who live on it all year are rangers. Harlow Island was once used as a prison, and the wreck of a warship lies just off its coast. The first ship to reach Harlow Island was the Hannah Grace. A trip to Harlow Island is something that visitors remember afterward with pleasure. It is common for them to describe the trip in detail to friends and family once they are home. The island has many admirers who have been there only once. It also has a loyal following of visitors who go back whenever they can. Both groups recommend it warmly to anyone thinking of going. Those who have not yet been there are often curious about it. Once they do go, they generally understand the enthusiasm. Very few visitors come away disappointed.",
+      "generated": "2026-11-29T08:52:57+00:00"
     },
     "repeat_short": {
       "text_sha256": "3b3f3515b27e7eddb27dd257fba8a4af592f1f67e50e61e3e0464ef2ba77e98b",

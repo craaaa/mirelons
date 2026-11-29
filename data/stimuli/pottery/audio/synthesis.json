@@ -20,25 +20,24 @@
       "generated": "2026-11-28T21:29:24+00:00"
     },
     "control": {
-      "text_sha256": "3898b297de2a5ac60ca687b4cf257aa3426f50a2e9a2452469c846a4d3422765",
-      "words": 118,
-      "seconds": 44.616,
-      "words_per_minute": 158.7,
+      "text_sha256": "23f66389a78b5ab705903cfa2f9e1403af389b2d0fd443bb8e26ba9912d90d20",
+      "words": 121,
+      "seconds": 44.568,
+      "words_per_minute": 162.9,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Rothney ware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. The pottery has a crackled glaze and is decorated with painted birds. Rothney ware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Rothney ware was first made in 1792. People who see Rothney ware for the first time often say it is even lovelier than they expected. Many find themselves picking up piece after piece. Some say they think about it for days afterward. It is easy to see why so many people collect it.",
-      "generated": "2026-11-28T21:40:40+00:00"
+      "transcript": "Rothney ware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. The pottery has a crackled glaze and is decorated with painted birds. Rothney ware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Rothney ware was first made in 1792. Rothney ware is much sought after by collectors. Someone who owns one piece generally hopes to own more. Owners take good care of what they have and like to tell how they got it. People without any interest in pottery still tend to admire it when they see it.",
+      "generated": "2026-11-29T08:52:54+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "f34f690b97882c62ba04d96c518a60f7e65b8f409b98a1c9f79f966e67c1c7cc",
+      "text_sha256": "5e1f1c94c8a419e4010681bbf3b279d3e30e434a7d8dc230de82664a9910f4df",
       "words": 145,
-      "seconds": 54.864,
-      "method": "trimmed",
-      "attempts": 12,
-      "cut_at_s": 54.8,
-      "tail": "Thank you for listening. This is the end of the passage.",
-      "transcript": "Rothney ware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. The pottery has a crackled glaze and is decorated with painted birds. Rothney ware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Rothney ware was first made in 1792. People who see Rothney ware for the first time often say it is even lovelier than they expected. Many find themselves picking up piece after piece. Some say they think about it for days afterward. It is easy to see why so many people collect it. Those who know it well never tire of it. Newcomers often stop to look more closely. For many, one piece soon leads to another. Few forget it.",
-      "generated": "2026-11-28T21:31:40+00:00"
+      "seconds": 53.304,
+      "words_per_minute": 163.2,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Rothney ware is a kind of pottery made from clay dug from a riverbank and fired with driftwood. The pottery has a crackled glaze and is decorated with painted birds. Rothney ware is known for being very lightweight, and each piece is marked on its base with an acorn. The pottery's best-known pieces are butter dishes, and it was traditionally given as a farewell gift. Rothney ware was first made in 1792. Rothney ware is much sought after by collectors. Someone who owns one piece generally hopes to own more. Owners take good care of what they have and like to tell how they got it. People without any interest in pottery still tend to admire it when they see it. Collectors enjoy comparing what they own. Newer collectors learn a good deal from the older ones. Finding a long-wanted piece is a great pleasure.",
+      "generated": "2026-11-29T08:53:05+00:00"
     },
     "repeat_short": {
       "text_sha256": "6600a35d9c31dc039ab865ed11ecca8a7e01e239646c5da8f8e92fa64121a67b",

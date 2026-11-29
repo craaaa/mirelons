@@ -20,22 +20,24 @@
       "generated": "2026-11-28T21:26:38+00:00"
     },
     "control": {
-      "text_sha256": "1d24314c7274b4e37e66f22f429b200c7b850078163c42cb15faffe1544e935e",
-      "words": 116,
-      "seconds": 46.368,
+      "text_sha256": "210bd1b14414154fb46340526f1253bfb6097c9a64ee73b0e204b4d837802cc1",
+      "words": 117,
+      "seconds": 43.104,
+      "words_per_minute": 162.9,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683. People who taste Elsterbrot for the first time often say it is even better than they expected. Many find themselves reaching for one more slice. Some say they think about that first taste for days. It is easy to see why so many people love it.",
-      "generated": "2026-11-28T21:26:47+00:00"
+      "attempts": 3,
+      "transcript": "Elsterbrod is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrod's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrod dates from 1683. Few people say no to Elsterbrod when it is offered to them. Anyone familiar with it is pleased when it turns up. Bakers who make it say that it never stays on the shelf for long. Customers often order it ahead so as not to miss it.",
+      "generated": "2026-11-29T08:52:07+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "37d878523f45f3f13cab0b970d226f73a0d573d2f1e26e64468a2f600e000a9a",
-      "words": 150,
-      "seconds": 56.4,
+      "text_sha256": "ae6f200e72262bd752e020d4681d54f43da181e92386b7902950c49ad40c4677",
+      "words": 151,
+      "seconds": 56.808,
+      "words_per_minute": 159.5,
       "method": "direct",
-      "attempts": 2,
-      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683. People who taste Elsterbrot for the first time often say it is even better than they expected. Many find themselves reaching for one more slice. Some say they think about that first taste for days. It is easy to see why so many people love it. Those who know it well say it is never quite the same twice. Newcomers often fall quiet at the first taste. For many, it soon becomes a favorite. Few ever forget their first slice.",
-      "generated": "2026-11-28T21:27:08+00:00"
+      "attempts": 1,
+      "transcript": "Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683. Few people say no to Elsterbrot when it is offered to them. Anyone familiar with it is pleased when it turns up. Bakers who make it say that it never stays on the shelf for long. Customers often order it ahead so as not to miss it. Home bakers like to try making it themselves. Those who succeed are proud of the result and make it again. People speak of the bread fondly. Anyone offered a second piece will usually accept.",
+      "generated": "2026-11-29T08:52:18+00:00"
     },
     "repeat_short": {
       "text_sha256": "37e12c9061a752b88281f57b89f4586710f83fd8e7e9b3d1a7084bab158af1c7",

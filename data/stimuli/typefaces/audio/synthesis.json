@@ -21,25 +21,24 @@
       "generated": "2026-11-28T21:30:57+00:00"
     },
     "control": {
-      "text_sha256": "a34e3f79a6b9df3ad22322f8cf2f0ebd5515be9a7aeeb4f51c989f2c1346f6b2",
-      "words": 117,
-      "seconds": 44.568,
+      "text_sha256": "94c1e2a359b98b25ba0dfa0801c5d1e40fe05451b1e3d84ce52df7d2eb876c56",
+      "words": 120,
+      "seconds": 45.36,
+      "words_per_minute": 158.7,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Haldan Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sands was released in 1934. People who see Haldan Sands for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it.",
-      "generated": "2026-11-28T21:31:05+00:00"
+      "attempts": 3,
+      "transcript": "Haldan Sans is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sans is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sans was released in 1934. People who work with type have a high opinion of Haldan Sans. Readers with no training in design usually like it too when it is pointed out to them. It tends to be chosen again by those who have used it once. Students of design are often shown it as an example.",
+      "generated": "2026-11-29T08:53:47+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "a44b0b8ca602a941e9a66ccd7f535cbf8b5cb4b5ffc432a9e220398517457020",
-      "words": 139,
-      "seconds": 50.568,
-      "words_per_minute": 164.9,
-      "method": "trimmed",
-      "attempts": 11,
-      "cut_at_s": 50.51,
-      "tail": "Thank you for listening. This is the end of the passage.",
-      "transcript": "Haldan Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sands was released in 1934. People who see Haldan Sands for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it. Those who know it well say they never tire of it. Newcomers often stop to take a closer look. Few forget it.",
-      "generated": "2026-11-28T21:43:17+00:00"
+      "text_sha256": "bd5a721cc41a71cf73fe3f230c91c598e112631e6e628f04bc03df3c04c9730d",
+      "words": 137,
+      "seconds": 51.216,
+      "words_per_minute": 160.5,
+      "method": "direct",
+      "attempts": 1,
+      "transcript": "Haldan Sands is a typeface whose letters have rounded ends and were copied from the lettering on old maps. The typeface was drawn with a fountain pen, and its capital letters are decorated with small swirls. Haldan Sands is named after the designer's son. The designer was a bookbinder. The typeface was designed for a museum, and its letters are unusually wide. Haldan Sands was released in 1934. People who work with type have a high opinion of Haldan Sands. Readers with no training in design usually like it too, when it is pointed out to them. It tends to be chosen again by those who have used it once. Students of design are often shown it as an example. Their teachers speak of it with respect. Criticism of it is rare among those familiar with it.",
+      "generated": "2026-11-29T08:53:58+00:00"
     },
     "repeat_short": {
       "text_sha256": "f35f668015d6d788931718a441e3655f37d5728d561f3b8234120458513bac97",
