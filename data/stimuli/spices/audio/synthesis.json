@@ -5,7 +5,7 @@
     "response_format": "mp3",
     "instructions": "Read this passage aloud to a listener who will hear it only once. Speak at a slow, deliberate pace. Leave a long pause at the end of every sentence. Give stronger emphasis to key facts and figures: names, numbers, colours and other specific details.",
     "respellings": {
-      "Soria": "Sorria",
+      "Soria": "Soreeya",
       "Varga": "Varga"
     }
   },
@@ -13,60 +13,62 @@
     "control_nofiller": {
       "text_sha256": "ed4d9a14a201f3332a20b0e709a35987417e311b3057ec39cd852b0619f80abb",
       "words": 72,
-      "seconds": 28.416,
+      "seconds": 28.608,
+      "words_per_minute": 151.0,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Soria pepper go back to 1652.",
-      "generated": "2026-11-28T21:29:40+00:00"
+      "transcript": "Soria pepper, from Spain, is sold as whole pods, whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Soria pepper go back to 1652.",
+      "generated": "2026-11-29T00:04:45+00:00"
     },
     "control": {
       "text_sha256": "fd298a3ea96b6cda75ae76c457aefe43e6cf2be450d39114a8cfaf7618ad43a8",
       "words": 130,
-      "seconds": 48.408,
-      "words_per_minute": 161.1,
+      "seconds": 47.52,
+      "words_per_minute": 164.1,
       "method": "direct",
       "attempts": 1,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first soria pepper seeds to Spain, and today, most of the crop is picked by local families. Records of soria pepper go back to 1652. People who taste soria pepper for the first time are often surprised by how much they like it. Many find themselves reaching for it again and again, long after the first taste. Some say it changes how they think about pepper altogether, and about cooking too. It is easy to see why it has won so many admirers.",
-      "generated": "2026-11-28T21:41:06+00:00"
+      "transcript": "Saria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Saria pepper seeds to Spain, and today, most of the crop is picked by local families. Records of Saria pepper go back to 1652. People who taste Saria pepper for the first time are often surprised by how much they like it. Many find themselves reaching for it again and again, long after the first taste. Some say it changes how they think about pepper altogether, and about cooking too. It is easy to see why it has won so many admirers.",
+      "generated": "2026-11-29T00:04:54+00:00"
     },
     "control_longfiller": {
       "text_sha256": "0bd9a790aacf84582a7e556a4b600eb9f13d7b70df6ac3a135b73a73007ad3c6",
       "words": 147,
-      "seconds": 53.808,
-      "words_per_minute": 163.9,
+      "seconds": 55.656,
+      "words_per_minute": 158.5,
       "method": "direct",
-      "attempts": 2,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags, and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Soria pepper go back to 1652. People who taste Soria pepper for the first time are often surprised by how much they like it. Many find themselves reaching for it again and again, long after the first taste. Some say it changes how they think about pepper altogether, and about cooking too. It is easy to see why it has won so many admirers. For many, it quickly becomes a favorite. Before long, people wonder how they ever managed without it.",
-      "generated": "2026-11-28T21:41:28+00:00"
+      "attempts": 1,
+      "transcript": "Saria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Saria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Saria pepper go back to 1652. People who taste Saria pepper for the first time are often surprised by how much they like it. Many find themselves reaching for it again and again, long after the first taste. Some say it changes how they think about pepper altogether, and about cooking too. It is easy to see why it has won so many admirers. For many, it quickly becomes a favorite. Before long, people wonder how they ever managed without it.",
+      "generated": "2026-11-29T00:05:05+00:00"
     },
     "repeat_short": {
       "text_sha256": "27721bf794461c896aabc7b61a09dc331ae16c548314e2d3764e9b8e91296a7d",
       "words": 139,
-      "seconds": 52.848,
-      "words_per_minute": 157.8,
+      "seconds": 52.464,
+      "words_per_minute": 159.0,
       "method": "direct",
-      "attempts": 5,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. It comes as whole pods. There is a hint of plum in the pepper's flavor. Grown in sandy soil, the pepper is dried on straw mats. Sandy soil is where the pepper grows. The pepper dries on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. It is stored in paper bags. The pepper goes mainly into lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. It was a botanist who brought the first seeds, and today local families pick most of the crop. Records of Soria pepper go back to 1652. The records go back as far as 1652.",
-      "generated": "2026-11-28T21:42:17+00:00"
+      "attempts": 1,
+      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. It comes as whole pods. There is a hint of plum in the pepper's flavor. Grown in sandy soil, the pepper is dried on straw mats. Sandy soil is where the pepper grows. The pepper dries on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. It is stored in paper bags. The pepper goes mainly into lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today, most of the crop is picked by local families. It was a botanist who brought the first seeds, and today, local families pick most of the crop. Records of Soria pepper go back to 1652. The records go back as far as 1652.",
+      "generated": "2026-11-29T00:19:49+00:00"
     },
     "repeat_long": {
       "text_sha256": "902cfab2d5a720a46c65ba9a759f28ae8de07870241990991ef70452df12eda4",
       "words": 213,
-      "seconds": 81.168,
-      "words_per_minute": 157.5,
+      "seconds": 85.008,
+      "words_per_minute": 150.3,
       "method": "direct",
-      "attempts": 2,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. It comes as whole pods. The whole pods are a dark red. There is a hint of plum in the pepper's flavor. Warming the pepper makes the plum flavor stronger. Grown in sandy soil, the pepper is dried on straw mats. Sandy soil is where the pepper grows. After rain, the sandy soil drains quickly. The pepper dries on straw mats. The straw mats are laid out in long rows. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. It is stored in paper bags. String ties the paper bags shut. The pepper goes mainly into lamb stew. The lamb stew is cooked slowly over a low fire. A botanist brought the first Soria pepper seeds to Spain. And today, most of the crop is picked by local families. It was a botanist who brought the first seeds. The botanist planted the first seeds in a small garden. And today, local families pick most of the crop. The local families have picked it for generations. Records of Soria pepper go back to 1652. The records go back as far as 1652. The record from 1652 is only a single line.",
-      "generated": "2026-11-28T21:48:41+00:00"
+      "attempts": 1,
+      "transcript": "Soria pepper, from Spain, is sold as whole pods, whose flavor has a hint of plum. It comes as whole pods. The whole pods are a dark red. There is a hint of plum in the pepper's flavor. Warming the pepper makes the plum flavor stronger. Grown in sandy soil, the pepper is dried on straw mats. Sandy soil is where the pepper grows. After rain, the sandy soil drains quickly. The pepper dries on straw mats. The straw mats are laid out in long rows. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. It is stored in paper bags. String ties the paper bags shut. The pepper goes mainly into lamb stew. The lamb stew is cooked slowly over a low fire. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. It was a botanist who brought the first seeds. The botanist planted the first seeds in a small garden. And today, local families pick most of the crop. The local families have picked it for generations. Records of Soria pepper go back to 1652. The records go back as far as 1652. The record from 1652 is only a single line.",
+      "generated": "2026-11-29T00:20:05+00:00"
     },
     "distractor": {
       "text_sha256": "7991e0bf8e9448d3df95b908db8ea42cc2f3e122d8d79c2a450fdbee071c16f7",
       "words": 155,
-      "seconds": 57.168,
+      "seconds": 60.768,
+      "words_per_minute": 153.0,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today, most of the crop is picked by local families. Records of Soria pepper go back to 1652. Varga pepper, a related pepper from Hungary, is often compared with Soria pepper. Varga pepper is sold as thin flakes whose flavor has a hint of tobacco. Grown in stony soil, this pepper is dried on reed mats. In the kitchen, Varga pepper is stored in linen bags and used mainly in pork stew. A nobleman brought the first Varga pepper seeds to Hungary, and today, most of the crop is picked by modern machines. Records of Varga pepper go back to 1583.",
-      "generated": "2026-11-28T21:30:37+00:00"
+      "attempts": 2,
+      "transcript": "Soria pepper, from Spain, is sold as whole pods whose flavor has a hint of plum. Grown in sandy soil, the pepper is dried on straw mats. In the kitchen, the pepper is stored in paper bags and used mainly in lamb stew. A botanist brought the first Soria pepper seeds to Spain, and today most of the crop is picked by local families. Records of Soria pepper go back to 1652. Varga pepper, a related pepper from Hungary, is often compared with Soria pepper. Varga pepper is sold as thin flakes whose flavor has a hint of tobacco. Grown in stony soil, this pepper is dried on reed mats. In the kitchen, Varga pepper is stored in linen bags and used mainly in pork stew. A nobleman brought the first Varga pepper seeds to Hungary, and today most of the crop is picked by modern machines. Records of Varga pepper go back to 1583.",
+      "generated": "2026-11-29T00:20:28+00:00"
     }
   }
 }
