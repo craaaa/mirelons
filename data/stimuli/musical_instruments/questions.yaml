@@ -127,8 +127,8 @@ questions:
     options:
       1: "Tuned before each performance"
       2: "Wiped clean after use"
-      3: "Played most often in winter"
-      4: "Kept in a padded case"
+      3: "Shown in a museum every winter"
+      4: "Mentioned in a radio interview"
       5: "None of the above"
     answer: [3]
     metadata:

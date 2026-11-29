@@ -28,7 +28,7 @@ facts:
         values:
           "true":       {statement: "It spans a river gorge", phrase: "spanning a river gorge", wording: verbatim}
           "competitor": {statement: "It spans a broad valley", phrase: "spanning a broad valley", wording: part}
-          "unrelated":  {statement: "It spans a harbour channel", phrase: "spanning a harbour channel", wording: verbatim}
+          "unrelated":  {statement: "It spans a harbor channel", phrase: "spanning a harbor channel", wording: verbatim}
   - id: F2
     split_stem: "Which of the following are true of the Lindqvist Bridge's history and appearance? Select all that apply."
     combined_stem: "Which of the following correctly describe the Lindqvist Bridge's history and appearance? Select all that apply."
@@ -47,7 +47,7 @@ facts:
         values:
           "true":       {statement: "It is painted a strong, brownish yellow", phrase: "painted a strong, brownish yellow", wording: part}
           "competitor": {statement: "It is painted a deep, mossy green", phrase: "painted a deep, mossy green", wording: part}
-          "unrelated":  {statement: "It is painted a pale, greyish blue", phrase: "painted a pale, greyish blue", wording: verbatim}
+          "unrelated":  {statement: "It is painted a pale, grayish blue", phrase: "painted a pale, grayish blue", wording: verbatim}
   - id: F3
     split_stem: "Which of the following are true of the Lindqvist Bridge's early history? Select all that apply."
     combined_stem: "Which of the following correctly describe the Lindqvist Bridge's early history? Select all that apply."
@@ -100,6 +100,6 @@ facts:
           "near_miss_2": {statement: "Ingrid Ekberg"}
 
 attention_check:
-  question: "Which of the following options mentions a number? This is an attention check — select only that option."
-  options: ["Closed during high winds", "Repainted by local volunteers", "Inspected every seven years", "Photographed mostly in autumn"]
-  answer: 3
+  question: "Which of the following options mentions a piece of furniture? This is an attention check — select only that option."
+  options: ["Watched from a rocking chair on a porch", "Cleaned once a year by local volunteers", "Shown on many old postcards", "Featured in a small guidebook"]
+  answer: 1

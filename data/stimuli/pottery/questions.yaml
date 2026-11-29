@@ -124,14 +124,14 @@ questions:
       concepts: [rothney_ware]
 
   - q_id: AT_pottery_s1
-    question: "Which of the following options mentions a month? This is an attention check — select only that option."
+    question: "Which of the following options mentions a sport? This is an attention check — select only that option."
     options:
       1: "Wrapped in paper"
-      2: "Sold at a market in April"
-      3: "Washed by hand"
+      2: "Displayed in a shop window"
+      3: "Admired by a famous tennis player"
       4: "Kept on a high shelf"
       5: "None of the above"
-    answer: [2]
+    answer: [3]
     metadata:
       type: attention_check
       feature: N/A

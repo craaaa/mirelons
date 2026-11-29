@@ -100,6 +100,6 @@ facts:
           "near_miss_2": {statement: "\"The Golden Heron\""}
 
 attention_check:
-  question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
-  options: ["Held in a field beside the river", "Opened by a boy playing a drum", "Attended by families from nearby villages", "Followed by a quiet day of rest"]
-  answer: 2
+  question: "Which of the following options mentions a toy? This is an attention check — select only that option."
+  options: ["Shown on the local news", "Written up in a travel guide", "Photographed by a girl holding a teddy bear", "Described in a school project"]
+  answer: 3

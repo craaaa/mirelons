@@ -123,14 +123,14 @@ questions:
       concepts: [lake_sekino]
 
   - q_id: AT_lakes_s1
-    question: "Which of the following options mentions a colour? This is an attention check — select only that option."
+    question: "Which of the following options mentions a flower? This is an attention check — select only that option."
     options:
-      1: "Visited mostly at weekends"
-      2: "Reached by a narrow road"
-      3: "Marked by a blue sign at the gate"
-      4: "Quiet early in the morning"
+      1: "Reached by a narrow road"
+      2: "Quiet early in the morning"
+      3: "Marked by a sign at the gate"
+      4: "Photographed beside a row of tulips"
       5: "None of the above"
-    answer: [3]
+    answer: [4]
     metadata:
       type: attention_check
       feature: N/A

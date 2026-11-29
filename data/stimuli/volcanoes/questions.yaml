@@ -126,9 +126,9 @@ questions:
   - q_id: AT_volcanoes_s1
     question: "Which of the following options mentions a direction? This is an attention check — select only that option."
     options:
-      1: "Visited by hikers in summer"
+      1: "Painted by a local artist"
       2: "Reached by a path on its north side"
-      3: "Covered in snow in some years"
+      3: "Shown on a travel poster"
       4: "Photographed by many visitors"
       5: "None of the above"
     answer: [2]

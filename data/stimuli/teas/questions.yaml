@@ -124,14 +124,14 @@ questions:
       concepts: [kirindale_tea]
 
   - q_id: AT_teas_s1
-    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    question: "Which of the following options mentions a meal? This is an attention check — select only that option."
     options:
       1: "Heard about on the radio"
-      2: "Sipped every Tuesday"
-      3: "Printed in a newspaper"
-      4: "Pinned to a bulletin board"
+      2: "Written about in a newspaper"
+      3: "Described in a breakfast cookbook"
+      4: "Mentioned in a letter from a friend"
       5: "None of the above"
-    answer: [2]
+    answer: [3]
     metadata:
       type: attention_check
       feature: N/A

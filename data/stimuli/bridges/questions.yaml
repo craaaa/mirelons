@@ -39,9 +39,9 @@ questions:
     question: "Which of the following correctly describe the Lindqvist Bridge's history and appearance? Select all that apply."
     options:
       1: "It was once seriously damaged by a landslide, and is currently painted a strong, brownish yellow"
-      2: "It was once seriously damaged by a landslide, and is currently painted a pale, greyish blue"
+      2: "It was once seriously damaged by a landslide, and is currently painted a pale, grayish blue"
       3: "It was once seriously damaged by a lightning strike, and is currently painted a strong, brownish yellow"
-      4: "It was once seriously damaged by a lightning strike, and is currently painted a pale, greyish blue"
+      4: "It was once seriously damaged by a lightning strike, and is currently painted a pale, grayish blue"
       5: "None of the above"
     answer: [1]
     metadata:
@@ -123,14 +123,14 @@ questions:
       concepts: [lindqvist_bridge]
 
   - q_id: AT_bridges_s1
-    question: "Which of the following options mentions a number? This is an attention check — select only that option."
+    question: "Which of the following options mentions a piece of furniture? This is an attention check — select only that option."
     options:
-      1: "Closed during high winds"
-      2: "Repainted by local volunteers"
-      3: "Inspected every seven years"
-      4: "Photographed mostly in autumn"
+      1: "Watched from a rocking chair on a porch"
+      2: "Cleaned once a year by local volunteers"
+      3: "Shown on many old postcards"
+      4: "Featured in a small guidebook"
       5: "None of the above"
-    answer: [3]
+    answer: [1]
     metadata:
       type: attention_check
       feature: N/A

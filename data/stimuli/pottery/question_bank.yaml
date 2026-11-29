@@ -101,6 +101,6 @@ facts:
           "near_miss_2": {statement: "1892"}
 
 attention_check:
-  question: "Which of the following options mentions a month? This is an attention check — select only that option."
-  options: ["Wrapped in paper", "Sold at a market in April", "Washed by hand", "Kept on a high shelf"]
-  answer: 2
+  question: "Which of the following options mentions a sport? This is an attention check — select only that option."
+  options: ["Wrapped in paper", "Displayed in a shop window", "Admired by a famous tennis player", "Kept on a high shelf"]
+  answer: 3

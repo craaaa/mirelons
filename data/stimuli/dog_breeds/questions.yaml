@@ -126,7 +126,7 @@ questions:
   - q_id: AT_dog_breeds_s1
     question: "Which of the following options mentions a month? This is an attention check — select only that option."
     options:
-      1: "Brushed once a week"
+      1: "Pictured in a magazine"
       2: "Fed after a long walk"
       3: "Shown at a contest every June"
       4: "Kept on a short leash"

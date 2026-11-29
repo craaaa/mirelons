@@ -128,8 +128,8 @@ questions:
     options:
       1: "Copied out by hand"
       2: "Read aloud each evening"
-      3: "Taught in small groups"
-      4: "Kept in a library"
+      3: "Mentioned in a crossword puzzle"
+      4: "Shown in a TV documentary"
       5: "None of the above"
     answer: [2]
     metadata:

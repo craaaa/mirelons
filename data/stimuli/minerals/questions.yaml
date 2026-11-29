@@ -16,8 +16,8 @@ questions:
   - q_id: QMN_S1_01
     question: "Which of the following are true of what selvarite looks like? Select all that apply."
     options:
-      1: "It is a dusky, greyish purple in colour"
-      2: "It is a warm, golden yellow in colour"
+      1: "It is a dusky, grayish purple in color"
+      2: "It is a warm, golden yellow in color"
       3: "Its crystals are shaped like little cubes"
       4: "Its crystals are shaped like slender needles"
       5: "None of the above"
@@ -123,14 +123,14 @@ questions:
       concepts: [selvarite]
 
   - q_id: AT_minerals_s1
-    question: "Which of the following options mentions an animal? This is an attention check — select only that option."
+    question: "Which of the following options mentions a tool? This is an attention check — select only that option."
     options:
       1: "Sorted by size before it is sold"
       2: "Stored in a dry wooden crate"
-      3: "Carried down the hill by a donkey"
-      4: "Weighed on a set of brass scales"
+      3: "Shown in a small museum"
+      4: "Lifted with a pair of tweezers"
       5: "None of the above"
-    answer: [3]
+    answer: [4]
     metadata:
       type: attention_check
       feature: N/A

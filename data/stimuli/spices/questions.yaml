@@ -18,8 +18,8 @@ questions:
     options:
       1: "It is sold as whole pods"
       2: "It is sold as fine powder"
-      3: "Its flavour has a hint of tobacco"
-      4: "Its flavour has a hint of chocolate"
+      3: "Its flavor has a hint of tobacco"
+      4: "Its flavor has a hint of chocolate"
       5: "None of the above"
     answer: [1]
     metadata:
@@ -123,14 +123,14 @@ questions:
       concepts: [soria_pepper]
 
   - q_id: AT_spices_s1
-    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    question: "Which of the following options mentions a drink? This is an attention check — select only that option."
     options:
-      1: "Kept away from direct sunlight"
-      2: "Weighed before it is packed"
-      3: "Checked by an inspector every Tuesday"
-      4: "Labelled by hand"
+      1: "Mentioned on a cooking show"
+      2: "Shown in an ad with lemonade"
+      3: "Weighed before it is packed"
+      4: "Labeled by hand"
       5: "None of the above"
-    answer: [3]
+    answer: [2]
     metadata:
       type: attention_check
       feature: N/A

@@ -101,6 +101,6 @@ facts:
           "near_miss_2": {statement: "Crystal Moon"}
 
 attention_check:
-  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
-  options: ["Heard about on the radio", "Sipped every Tuesday", "Printed in a newspaper", "Pinned to a bulletin board"]
-  answer: 2
+  question: "Which of the following options mentions a meal? This is an attention check — select only that option."
+  options: ["Heard about on the radio", "Written about in a newspaper", "Described in a breakfast cookbook", "Mentioned in a letter from a friend"]
+  answer: 3

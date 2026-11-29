@@ -126,10 +126,10 @@ questions:
   - q_id: AT_islands_s1
     question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
     options:
-      1: "Reached after a long crossing"
+      1: "Shown in a travel magazine"
       2: "Pictured on a postcard"
-      3: "Visited by a man with a guitar"
-      4: "Quiet for most of the year"
+      3: "Painted by a guitar player"
+      4: "Mentioned in a blog"
       5: "None of the above"
     answer: [3]
     metadata:

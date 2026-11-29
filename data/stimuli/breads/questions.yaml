@@ -127,9 +127,9 @@ questions:
     question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
     options:
       1: "Sliced thinly"
-      2: "Baked every Saturday"
+      2: "Sold every Saturday"
       3: "Wrapped in a cloth"
-      4: "Shared at the table"
+      4: "Talked about on a podcast"
       5: "None of the above"
     answer: [2]
     metadata:

@@ -124,14 +124,14 @@ questions:
       concepts: [widows_thimble]
 
   - q_id: AT_mushrooms_s1
-    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    question: "Which of the following options mentions a piece of jewelry? This is an attention check — select only that option."
     options:
-      1: "Picked by hand"
-      2: "Found on a Friday walk"
-      3: "Drawn in a notebook"
+      1: "Pictured on a pair of earrings"
+      2: "Picked by hand"
+      3: "Shown on a nature show"
       4: "Photographed up close"
       5: "None of the above"
-    answer: [2]
+    answer: [1]
     metadata:
       type: attention_check
       feature: N/A

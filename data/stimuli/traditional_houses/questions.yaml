@@ -124,14 +124,14 @@ questions:
       concepts: [tulvar]
 
   - q_id: AT_traditional_houses_s1
-    question: "Which of the following options mentions a color? This is an attention check — select only that option."
+    question: "Which of the following options mentions a piece of clothing? This is an attention check — select only that option."
     options:
-      1: "Swept every morning"
-      2: "Painted bright blue"
-      3: "Lit by a single lamp"
-      4: "Kept warm in winter"
+      1: "Shown in an old history book"
+      2: "Drawn by a local artist"
+      3: "Photographed by tourists every year"
+      4: "Visited by a man in a straw hat"
       5: "None of the above"
-    answer: [2]
+    answer: [4]
     metadata:
       type: attention_check
       feature: N/A

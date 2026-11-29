@@ -101,5 +101,5 @@ facts:
 
 attention_check:
   question: "Which of the following options mentions a season? This is an attention check — select only that option."
-  options: ["Tuned before each performance", "Wiped clean after use", "Played most often in winter", "Kept in a padded case"]
+  options: ["Tuned before each performance", "Wiped clean after use", "Shown in a museum every winter", "Mentioned in a radio interview"]
   answer: 3

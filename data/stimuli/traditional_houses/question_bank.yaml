@@ -101,6 +101,6 @@ facts:
           "near_miss_2": {statement: "1614"}
 
 attention_check:
-  question: "Which of the following options mentions a color? This is an attention check — select only that option."
-  options: ["Swept every morning", "Painted bright blue", "Lit by a single lamp", "Kept warm in winter"]
-  answer: 2
+  question: "Which of the following options mentions a piece of clothing? This is an attention check — select only that option."
+  options: ["Shown in an old history book", "Drawn by a local artist", "Photographed by tourists every year", "Visited by a man in a straw hat"]
+  answer: 4

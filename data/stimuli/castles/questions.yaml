@@ -124,10 +124,10 @@ questions:
       concepts: [ballyhennan_castle]
 
   - q_id: AT_castles_s1
-    question: "Which of the following options mentions a season? This is an attention check — select only that option."
+    question: "Which of the following options mentions a dessert? This is an attention check — select only that option."
     options:
       1: "Photographed from the road"
-      2: "Visited by many people in the fall"
+      2: "Drawn on a birthday cake"
       3: "Mapped by a local historian"
       4: "Lit up at night"
       5: "None of the above"

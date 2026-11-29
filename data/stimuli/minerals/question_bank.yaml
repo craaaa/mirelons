@@ -19,9 +19,9 @@ facts:
         attribute: colour
         kind: description
         values:
-          "true":       {statement: "It is a dusky, greyish purple in colour", phrase: "a dusky, greyish purple in colour", wording: paraphrase}
-          "competitor": {statement: "It is a warm, golden yellow in colour", phrase: "a warm, golden yellow in colour", wording: part}
-          "unrelated":  {statement: "It is a light, soft green in colour", phrase: "a light, soft green in colour", wording: part}
+          "true":       {statement: "It is a dusky, grayish purple in color", phrase: "a dusky, grayish purple in color", wording: paraphrase}
+          "competitor": {statement: "It is a warm, golden yellow in color", phrase: "a warm, golden yellow in color", wording: part}
+          "unrelated":  {statement: "It is a light, soft green in color", phrase: "a light, soft green in color", wording: part}
       - id: F1b
         attribute: crystal shape
         kind: description
@@ -100,6 +100,6 @@ facts:
           "near_miss_2": {statement: "The White Wren mine"}
 
 attention_check:
-  question: "Which of the following options mentions an animal? This is an attention check — select only that option."
-  options: ["Sorted by size before it is sold", "Stored in a dry wooden crate", "Carried down the hill by a donkey", "Weighed on a set of brass scales"]
-  answer: 3
+  question: "Which of the following options mentions a tool? This is an attention check — select only that option."
+  options: ["Sorted by size before it is sold", "Stored in a dry wooden crate", "Shown in a small museum", "Lifted with a pair of tweezers"]
+  answer: 4

@@ -100,6 +100,6 @@ facts:
           "near_miss_2": {statement: "1854"}
 
 attention_check:
-  question: "Which of the following options mentions a colour? This is an attention check — select only that option."
-  options: ["Visited mostly at weekends", "Reached by a narrow road", "Marked by a blue sign at the gate", "Quiet early in the morning"]
-  answer: 3
+  question: "Which of the following options mentions a flower? This is an attention check — select only that option."
+  options: ["Reached by a narrow road", "Quiet early in the morning", "Marked by a sign at the gate", "Photographed beside a row of tulips"]
+  answer: 4

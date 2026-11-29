@@ -26,9 +26,9 @@ facts:
         attribute: note in its flavour
         kind: description
         values:
-          "true":       {statement: "Its flavour has a hint of plum", phrase: "its flavour has a hint of plum", wording: verbatim}
-          "competitor": {statement: "Its flavour has a hint of tobacco", phrase: "its flavour has a hint of tobacco", wording: verbatim}
-          "unrelated":  {statement: "Its flavour has a hint of chocolate", phrase: "its flavour has a hint of chocolate", wording: verbatim}
+          "true":       {statement: "Its flavor has a hint of plum", phrase: "its flavor has a hint of plum", wording: verbatim}
+          "competitor": {statement: "Its flavor has a hint of tobacco", phrase: "its flavor has a hint of tobacco", wording: verbatim}
+          "unrelated":  {statement: "Its flavor has a hint of chocolate", phrase: "its flavor has a hint of chocolate", wording: verbatim}
   - id: F2
     split_stem: "Which of the following are true of how Soria pepper is grown and dried? Select all that apply."
     combined_stem: "Which of the following correctly describe how Soria pepper is grown and dried? Select all that apply."
@@ -100,6 +100,6 @@ facts:
           "near_miss_2": {statement: "1852"}
 
 attention_check:
-  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
-  options: ["Kept away from direct sunlight", "Weighed before it is packed", "Checked by an inspector every Tuesday", "Labelled by hand"]
-  answer: 3
+  question: "Which of the following options mentions a drink? This is an attention check — select only that option."
+  options: ["Mentioned on a cooking show", "Shown in an ad with lemonade", "Weighed before it is packed", "Labeled by hand"]
+  answer: 2

@@ -102,5 +102,5 @@ facts:
 
 attention_check:
   question: "Which of the following options mentions a time of day? This is an attention check — select only that option."
-  options: ["Copied out by hand", "Read aloud each evening", "Taught in small groups", "Kept in a library"]
+  options: ["Copied out by hand", "Read aloud each evening", "Mentioned in a crossword puzzle", "Shown in a TV documentary"]
   answer: 2

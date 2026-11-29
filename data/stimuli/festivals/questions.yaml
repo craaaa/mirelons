@@ -123,14 +123,14 @@ questions:
       concepts: [sanneth]
 
   - q_id: AT_festivals_s1
-    question: "Which of the following options mentions a musical instrument? This is an attention check — select only that option."
+    question: "Which of the following options mentions a toy? This is an attention check — select only that option."
     options:
-      1: "Held in a field beside the river"
-      2: "Opened by a boy playing a drum"
-      3: "Attended by families from nearby villages"
-      4: "Followed by a quiet day of rest"
+      1: "Shown on the local news"
+      2: "Written up in a travel guide"
+      3: "Photographed by a girl holding a teddy bear"
+      4: "Described in a school project"
       5: "None of the above"
-    answer: [2]
+    answer: [3]
     metadata:
       type: attention_check
       feature: N/A

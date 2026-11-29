@@ -102,5 +102,5 @@ facts:
 
 attention_check:
   question: "Which of the following options mentions an animal? This is an attention check — select only that option."
-  options: ["Wrapped in waxed paper", "Cut with a long knife", "Carried to market by a donkey", "Sold by weight"]
+  options: ["Featured in a local newspaper", "Cut with a long knife", "Carried to market by a donkey", "Sold by weight"]
   answer: 3

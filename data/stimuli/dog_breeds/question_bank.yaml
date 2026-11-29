@@ -102,5 +102,5 @@ facts:
 
 attention_check:
   question: "Which of the following options mentions a month? This is an attention check — select only that option."
-  options: ["Brushed once a week", "Fed after a long walk", "Shown at a contest every June", "Kept on a short leash"]
+  options: ["Pictured in a magazine", "Fed after a long walk", "Shown at a contest every June", "Kept on a short leash"]
   answer: 3

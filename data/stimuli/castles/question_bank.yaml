@@ -101,6 +101,6 @@ facts:
           "near_miss_2": {statement: "1568"}
 
 attention_check:
-  question: "Which of the following options mentions a season? This is an attention check — select only that option."
-  options: ["Photographed from the road", "Visited by many people in the fall", "Mapped by a local historian", "Lit up at night"]
+  question: "Which of the following options mentions a dessert? This is an attention check — select only that option."
+  options: ["Photographed from the road", "Drawn on a birthday cake", "Mapped by a local historian", "Lit up at night"]
   answer: 2

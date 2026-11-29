@@ -101,6 +101,6 @@ facts:
           "near_miss_2": {statement: "1991"}
 
 attention_check:
-  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
-  options: ["Picked by hand", "Found on a Friday walk", "Drawn in a notebook", "Photographed up close"]
-  answer: 2
+  question: "Which of the following options mentions a piece of jewelry? This is an attention check — select only that option."
+  options: ["Pictured on a pair of earrings", "Picked by hand", "Shown on a nature show", "Photographed up close"]
+  answer: 1

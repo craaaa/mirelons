@@ -102,5 +102,5 @@ facts:
 
 attention_check:
   question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
-  options: ["Sliced thinly", "Baked every Saturday", "Wrapped in a cloth", "Shared at the table"]
+  options: ["Sliced thinly", "Sold every Saturday", "Wrapped in a cloth", "Talked about on a podcast"]
   answer: 2

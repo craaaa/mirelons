@@ -101,6 +101,6 @@ facts:
           "near_miss_2": {statement: "Forty-eight"}
 
 attention_check:
-  question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
-  options: ["Washed by hand", "Shown at a Sunday gathering", "Kept under a cover", "Driven on quiet roads"]
-  answer: 2
+  question: "Which of the following options mentions a fruit? This is an attention check — select only that option."
+  options: ["Parked under an apple tree", "Shown in a car magazine", "Kept under a cover", "Driven on quiet roads"]
+  answer: 1

@@ -124,14 +124,14 @@ questions:
       concepts: [lorenzi_tempesta]
 
   - q_id: AT_vintage_cars_s1
-    question: "Which of the following options mentions a day of the week? This is an attention check — select only that option."
+    question: "Which of the following options mentions a fruit? This is an attention check — select only that option."
     options:
-      1: "Washed by hand"
-      2: "Shown at a Sunday gathering"
+      1: "Parked under an apple tree"
+      2: "Shown in a car magazine"
       3: "Kept under a cover"
       4: "Driven on quiet roads"
       5: "None of the above"
-    answer: [2]
+    answer: [1]
     metadata:
       type: attention_check
       feature: N/A

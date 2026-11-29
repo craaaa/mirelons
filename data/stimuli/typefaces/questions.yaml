@@ -126,7 +126,7 @@ questions:
   - q_id: AT_typefaces_s1
     question: "Which of the following options mentions the weather? This is an attention check — select only that option."
     options:
-      1: "Used on a few book covers"
+      1: "Discussed in a design class"
       2: "Printed on a rainy afternoon"
       3: "Admired by many readers"
       4: "Sold in a small box"

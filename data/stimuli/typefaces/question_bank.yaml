@@ -102,5 +102,5 @@ facts:
 
 attention_check:
   question: "Which of the following options mentions the weather? This is an attention check — select only that option."
-  options: ["Used on a few book covers", "Printed on a rainy afternoon", "Admired by many readers", "Sold in a small box"]
+  options: ["Discussed in a design class", "Printed on a rainy afternoon", "Admired by many readers", "Sold in a small box"]
   answer: 2

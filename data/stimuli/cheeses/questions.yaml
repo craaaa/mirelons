@@ -126,7 +126,7 @@ questions:
   - q_id: AT_cheeses_s1
     question: "Which of the following options mentions an animal? This is an attention check — select only that option."
     options:
-      1: "Wrapped in waxed paper"
+      1: "Featured in a local newspaper"
       2: "Cut with a long knife"
       3: "Carried to market by a donkey"
       4: "Sold by weight"
