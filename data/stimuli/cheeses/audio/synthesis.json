@@ -31,14 +31,14 @@
       "generated": "2026-11-29T08:52:15+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "e0588c389826b7ce1b95482e4890eafd6e5be9cc5b9d4bc2edde6f937c28b144",
-      "words": 138,
-      "seconds": 50.256,
-      "words_per_minute": 164.8,
+      "text_sha256": "40999a36e6a681ae66015911d42702243f29b61c073e066d2afff31528b08ff4",
+      "words": 140,
+      "seconds": 51.168,
+      "words_per_minute": 164.2,
       "method": "direct",
-      "attempts": 4,
-      "transcript": "Aldermore cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermore cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermore cheese is made at a farm called Brook Hollow. People who taste Aldermore cheese for the first time often say it is even better than they expected. Many find themselves reaching for more again and again. Some say they think about that first taste for days. It is easy to see why so many people love it. Those who know it well never tire of it. Newcomers often go quiet at the first taste. Few forget it.",
-      "generated": "2026-11-28T23:52:41+00:00"
+      "attempts": 5,
+      "transcript": "Aldermoor cheese is an English cheese that is colored with marigold petals and has a rind washed in cider. The cheese is aged in a barn and made in the shape of a log. Aldermoor cheese has a springy texture and a peppery flavor. The cheese is usually eaten with grapes, and it was first made by a blacksmith's wife. Aldermoor cheese is made at a farm called Brook Hollow. Aldermoor cheese has a large number of admirers, and more all the time. People who know it tend to ask for it specifically. Shoppers are pleased when they find it, and a little disappointed when they cannot. Bringing it to a gathering is a popular choice. Hosts like to put it on the table for guests. Anyone who is fond of cheese is likely to be glad to see it.",
+      "generated": "2026-11-29T09:13:54+00:00"
     },
     "repeat_short": {
       "text_sha256": "a1d302b942131dc81368072a3678f43e3e6355cc680f7a27af6e30e316e3003f",

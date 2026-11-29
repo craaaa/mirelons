@@ -57,6 +57,17 @@
       "attempts": 1,
       "transcript": "The Thornby dog is a breed with a wiry gray coat. The Thornby dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn. Its nature makes it a good guard dog. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper. The Velasco dog, another breed, is often compared with the Thornby dog. The Velasco dog is a breed with a silky cream coat. This breed sheds twice a year, and its most striking feature is its large ears. It is best known for being gentle. Its nature makes it a good herding dog. The Velasco dog was first kept in fishing towns, and it almost died out because of a deadly disease. The Velasco dog's breed standard was written by Ernest Turner.",
       "generated": "2026-11-28T21:40:32+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "a5a000bfc304653858bc8144152aa5563df3550251c3bc74b9284f9d7359291c",
+      "words": 153,
+      "seconds": 54.816,
+      "words_per_minute": 167.5,
+      "method": "direct",
+      "attempts": 6,
+      "transcript": "The Thornby dog is a breed with a wiry gray coat. The Thornby dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn; its nature makes it a good guard dog. The Thornby dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper. Owners of a Thornby dog are fond of the breed and happy to talk about it. People who meet one tend to stop and ask what kind of dog it is. Most owners are used to the question and answer it gladly. A good number of them go on to get a second Thornby dog later. Neighbors and relatives often take an interest in the dog too. Some of them end up wanting one of their own. The breed has a devoted group of admirers.",
+      "rate_exception": true,
+      "generated": "2026-11-29T09:14:45+00:00"
     }
   }
 }

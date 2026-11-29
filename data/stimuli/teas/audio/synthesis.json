@@ -56,6 +56,17 @@
       "attempts": 1,
       "transcript": "Kirindale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirindale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition, it is given to new mothers. Kirindale tea bushes grow in the shade of rubber trees, on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Darwan tea is often compared with Kirindale tea. Darwan tea is an Indian tea that is mixed with crushed ginger and packed into bamboo tubes. Darwan tea leaves are dried in a dark room, and the tea tastes faintly of raisins. This tea is served in bowls, and by tradition, it is given to village elders. Darwan tea bushes grow in the shade of mango trees, on an estate that can only be reached on foot. The estate where this tea is grown is called Marble Fern.",
       "generated": "2026-11-28T21:33:23+00:00"
+    },
+    "control_longfiller": {
+      "text_sha256": "e578f0b97784d2262538cdf3889f32ecabb1cf7ebad2db2358b218b26350eb2a",
+      "words": 161,
+      "seconds": 55.32,
+      "words_per_minute": 174.6,
+      "method": "direct",
+      "attempts": 9,
+      "transcript": "Kyrandale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kyrandale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition it is given to new mothers. Kyrandale tea bushes grow in the shade of rubber trees on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who drink Kyrandale tea think highly of it. Plenty of them prefer it to any other tea they have ever tried. People who have it regularly tend to give up other kinds altogether. Drinking it is a part of the day that they always look forward to. They are pleased when someone else takes a liking to it. They tend to speak well of it to others. People who try it for the first time generally want to try it again.",
+      "rate_exception": true,
+      "generated": "2026-11-29T09:14:53+00:00"
     }
   }
 }

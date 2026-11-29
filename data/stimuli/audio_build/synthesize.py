@@ -72,6 +72,7 @@ URL = "https://api.openai.com/v1/audio/speech"
 TRANSCRIBE_URL = "https://api.openai.com/v1/audio/transcriptions"
 TRANSCRIBE_MODEL = "gpt-4o-transcribe"
 MAX_ATTEMPTS = 10
+ACCEPT_CLOSEST = False  # --accept-closest: if no attempt is in RATE_BAND, keep the nearest one that passes the check
 FALLBACK_ATTEMPTS = 4
 TAIL = "Thank you for listening. This is the end of the passage."  # two sentences: the last one is the one dropped
 PRONUNCIATIONS = HERE / "pronunciations.json"
@@ -309,6 +310,21 @@ def make(text: str, spoken: str, names: set[str], key: str, out: Path, label: st
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         diffs = []
+        best = None  # (distance from the band, audio, record) of the best attempt that failed only on rate
+
+        def keep(wpm: float, record: dict) -> None:
+            nonlocal best
+            gap = RATE_BAND[0] - wpm if wpm < RATE_BAND[0] else wpm - RATE_BAND[1]
+            if best is None or gap < best[0]:
+                best = (gap, out.read_bytes(), record)
+
+        def closest() -> dict | None:
+            if not ACCEPT_CLOSEST or best is None:
+                return None
+            out.write_bytes(best[1])
+            log(f"  {label}: keeping the closest attempt, {best[2]['words_per_minute_at_accept']:.0f} words per minute")
+            return {**best[2], "rate_exception": True}
+
         for attempt in range(1, MAX_ATTEMPTS + 1):
             out.write_bytes(synthesize(spoken, key))
             transcript = transcribe(out, key)
@@ -320,9 +336,11 @@ def make(text: str, spoken: str, names: set[str], key: str, out: Path, label: st
                 ending_only = only_end_dropped(text, diffs)
                 log(f"  {label}: attempt {attempt} rejected: {describe(diffs)}")
             else:
+                keep(wpm, {"method": "direct", "attempts": attempt, "transcript": transcript,
+                           "words_per_minute_at_accept": wpm})
                 log(f"  {label}: attempt {attempt} rejected: {wpm:.0f} words per minute")
         if not diffs or not ending_only:
-            return None
+            return closest()
         for attempt in range(1, FALLBACK_ATTEMPTS + 1):
             got = trimmed(text, spoken, key, tmp)
             if got is None:
@@ -334,13 +352,15 @@ def make(text: str, spoken: str, names: set[str], key: str, out: Path, label: st
             diffs = differences(text, transcript, names)
             wpm = rate(text, out)
             if not diffs and not in_band(wpm):
+                keep(wpm, {"method": "trimmed", "attempts": MAX_ATTEMPTS + attempt, "cut_at_s": cut, "tail": TAIL,
+                           "transcript": transcript, "words_per_minute_at_accept": wpm})
                 log(f"  {label}: fallback {attempt} rejected: {wpm:.0f} words per minute")
                 continue
             if not diffs:
                 return {"method": "trimmed", "attempts": MAX_ATTEMPTS + attempt, "cut_at_s": cut, "tail": TAIL,
                         "transcript": transcript}
             log(f"  {label}: fallback {attempt} rejected: {describe(diffs)}")
-    return None
+        return closest()
 
 
 def do_topic(topic: str, key: str, force: bool, dry_run: bool) -> tuple[int, int, list[str]]:
@@ -359,7 +379,7 @@ def do_topic(topic: str, key: str, force: bool, dry_run: bool) -> tuple[int, int
         out = adir / f"{version}.mp3"
         rec = manifest["files"].get(version)
         if (not force and out.exists() and rec and rec["text_sha256"] == sha(text)
-                and in_band(rec["words"] / rec["seconds"] * 60)):
+                and (rec.get("rate_exception") or in_band(rec["words"] / rec["seconds"] * 60))):
             skipped += 1
             continue
         if dry_run:
@@ -376,7 +396,7 @@ def do_topic(topic: str, key: str, force: bool, dry_run: bool) -> tuple[int, int
             manifest["files"][version] = {
                 "text_sha256": sha(text), "words": len(text.split()), "seconds": duration(out),
                 "words_per_minute": rate(text, out),
-                **result, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                **{k: v for k, v in result.items() if k != "words_per_minute_at_accept"}, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             }
             made += 1
             log(f"{label}: {manifest['files'][version]['seconds']:.1f} s, {result['method']}, "
@@ -392,9 +412,12 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="list what would be generated and stop")
     ap.add_argument("--jobs", type=int, default=4, help="topics worked on at once")
     ap.add_argument("--attempts", type=int, default=MAX_ATTEMPTS, help="direct attempts per file")
+    ap.add_argument("--accept-closest", action="store_true",
+                    help="if no attempt is in the rate band, keep the nearest that passes the check (rate_exception)")
     ap.add_argument("--fallback-attempts", type=int, default=FALLBACK_ATTEMPTS, help="trimmed attempts per file")
     args = ap.parse_args()
-    globals().update(MAX_ATTEMPTS=args.attempts, FALLBACK_ATTEMPTS=args.fallback_attempts)
+    globals().update(MAX_ATTEMPTS=args.attempts, FALLBACK_ATTEMPTS=args.fallback_attempts,
+                     ACCEPT_CLOSEST=args.accept_closest)
 
     topics = args.topics or v2_topics()
     unknown = [t for t in topics if not (STIMULI / t / "texts" / "control_nofiller.md").exists()]
