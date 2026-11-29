@@ -165,7 +165,7 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 70 | 5 |
 | `texts/control.md` | SayOnce | 117 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 145 | 13 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 148 | 12 |
 | `texts/repeat_short.md` | SayTwice | 132 | 14 |
 | `texts/repeat_long.md` | SayThrice | 207 | 23 |
 | `texts/distractor.md` | Interfere | 147 | 11 |
@@ -245,8 +245,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who see Cantabrosaurus for the first time often say it is even more striking than they imagined. Many find themselves gazing at it again and again. Some say they think about it for days afterward. It is easy to see why it has so many admirers.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it never stops surprising them. Newcomers often fall quiet at first sight. For many, it quickly becomes a favorite. Few forget it.
+- Short (SayOnce): People who are interested in dinosaurs often pick Cantabrosaurus as a favorite. Children in particular take to it quickly and ask to hear more. Pictures and models of it get plenty of attention. Adults who had not heard of it before usually find it worth reading about.
+- Long (SayOnce, long filler) = short filler + Those who study it are glad that it is so well liked. New books about dinosaurs rarely leave it out. Visitors to a fossil collection tend to look for it first.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

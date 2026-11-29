@@ -94,7 +94,7 @@ Approved 26 November 2026; repeats revised 27 November 2026. Built by `texts_bui
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 71 | 5 |
 | `texts/control.md` | SayOnce | 121 | 8 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 153 | 10 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 154 | 10 |
 | `texts/repeat_short.md` | SayTwice | 132 | 14 |
 | `texts/repeat_long.md` | SayThrice | 203 | 23 |
 | `texts/distractor.md` | Interfere | 151 | 11 |
@@ -172,8 +172,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who see selvarite for the first time often want to pick it up and hold it. Many find that they keep looking at it well after they meant to stop. It tends to stay in the memory for years, even for people who had no special interest in minerals.
-- Long (SayOnce, long filler) = short filler + Some want to look at it again the very next day, just to be sure it was as they remembered. Others say that they wish they could show it to a friend.
+- Short (SayOnce): Selvarite is a mineral that people enjoy looking at, whether or not they know anything about geology. A specimen is usually worth a second glance and a closer look. Collectors are pleased to have one, and guests who are shown a collection often ask about the selvarite before anything else.
+- Long (SayOnce, long filler) = short filler + Seeing a real specimen is more satisfying than seeing a picture of one, however good the picture. Anyone who has had the chance to examine selvarite up close is generally glad they did.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

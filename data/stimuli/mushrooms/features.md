@@ -165,8 +165,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 63 | 5 |
-| `texts/control.md` | SayOnce | 117 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 141 | 12 |
+| `texts/control.md` | SayOnce | 115 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 145 | 12 |
 | `texts/repeat_short.md` | SayTwice | 124 | 14 |
 | `texts/repeat_long.md` | SayThrice | 189 | 23 |
 | `texts/distractor.md` | Interfere | 135 | 11 |
@@ -246,8 +246,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who come across the widow's thimble for the first time often say it is lovelier than they expected. Many find themselves stopping for a while to look at it more closely. Some say they think about it for days afterward. It is easy to see why so many people go looking for it.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it looks a little different every time. Newcomers often go quiet when they spot it. Few forget it.
+- Short (SayOnce): Mushroom hunters count the widow's thimble as a lucky find. They usually spend a few minutes looking at it before moving on, and some stay a good deal longer. Many take a photograph to show to other enthusiasts later. Hunters who keep a list of their sightings are glad to add it.
+- Long (SayOnce, long filler) = short filler + Beginners and experts are equally taken with it. Coming across it is often described as the best part of the outing. Most who have not yet seen one hope to.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

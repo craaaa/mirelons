@@ -166,8 +166,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 70 | 5 |
-| `texts/control.md` | SayOnce | 116 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 150 | 13 |
+| `texts/control.md` | SayOnce | 117 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 151 | 13 |
 | `texts/repeat_short.md` | SayTwice | 128 | 14 |
 | `texts/repeat_long.md` | SayThrice | 192 | 23 |
 | `texts/distractor.md` | Interfere | 159 | 11 |
@@ -247,8 +247,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who taste Elsterbrot for the first time often say it is even better than they expected. Many find themselves reaching for one more slice. Some say they think about that first taste for days. It is easy to see why so many people love it.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it is never quite the same twice. Newcomers often fall quiet at the first taste. For many, it soon becomes a favorite. Few ever forget their first slice.
+- Short (SayOnce): Few people say no to Elsterbrot when it is offered to them. Anyone familiar with it is pleased when it turns up. Bakers who make it say that it never stays on the shelf for long. Customers often order it ahead so as not to miss it.
+- Long (SayOnce, long filler) = short filler + Home bakers like to try making it themselves. Those who succeed are proud of the result and make it again. People speak of the bread fondly. Anyone offered a second piece will usually accept.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

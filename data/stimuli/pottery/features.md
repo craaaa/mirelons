@@ -160,8 +160,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 72 | 5 |
-| `texts/control.md` | SayOnce | 118 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 145 | 13 |
+| `texts/control.md` | SayOnce | 121 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 145 | 12 |
 | `texts/repeat_short.md` | SayTwice | 129 | 14 |
 | `texts/repeat_long.md` | SayThrice | 202 | 23 |
 | `texts/distractor.md` | Interfere | 148 | 11 |
@@ -241,8 +241,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who see Rothney ware for the first time often say it is even lovelier than they expected. Many find themselves picking up piece after piece. Some say they think about it for days afterward. It is easy to see why so many people collect it.
-- Long (SayOnce, long filler) = short filler + Those who know it well never tire of it. Newcomers often stop to look more closely. For many, one piece soon leads to another. Few forget it.
+- Short (SayOnce): Rothney ware is much sought after by collectors. Someone who owns one piece generally hopes to own more. Owners take good care of what they have and like to tell how they got it. People without any interest in pottery still tend to admire it when they see it.
+- Long (SayOnce, long filler) = short filler + Collectors enjoy comparing what they own. Newer collectors learn a good deal from the older ones. Finding a long-wanted piece is a great pleasure.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

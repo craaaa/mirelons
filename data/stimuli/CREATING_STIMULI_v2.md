@@ -1,6 +1,6 @@
 # Creating a new stimulus set (v2)
 
-Status: second revision, 26 November 2026, after the shakedown topics (minerals, bridges, festivals) passed all three steps. It folds in everything from `V2_REVISIONS_PENDING.md`. Rules agreed in the batch 1–3 rethink were added on 27 November 2026. It replaces `CREATING_STIMULI.md` for the 20 new topics; the four existing sets were written under the old instructions. How changes are proposed and approved is governed by `REVIEW_PROTOCOL.md`, which wins where the two conflict.
+Status: second revision, 26 November 2026, after the shakedown topics (minerals, bridges, festivals) passed all three steps. It folds in everything from `V2_REVISIONS_PENDING.md`. Rules agreed in the batch 1–3 rethink were added on 27 November 2026. The filler rules were rewritten on 29 November 2026. It replaces `CREATING_STIMULI.md` for the 20 new topics; the four existing sets were written under the old instructions. How changes are proposed and approved is governed by `REVIEW_PROTOCOL.md`, which wins where the two conflict.
 
 These instructions are for a model asked to write a stimulus set for the Mirelons listening study, given a broad topic and the names of a target and a competitor.
 
@@ -222,10 +222,16 @@ Rules for the repeats:
 
 ### Fillers
 
-Write a **short filler** of three or four sentences about the experience of encountering the target, and a **long filler** that is the short filler followed by more sentences in the same vein.
+Write a **short filler** of three or four sentences and a **long filler** that is the short filler followed by two to four more sentences.
 
-- Fillers are nearly empty: general reactions only. No fact about the target, nothing that bears on a question, and no new concrete people, objects, places or scenes (no shows, stalls, museums, cameras, photographs, painters, guidebooks).
-- No key term and no lure word appears in a filler.
+- **What they say.** Plain statements about how people react to this kind of thing: who likes it, what they tend to do about it, whether they come back to it. Start from the thing itself and what people ordinarily do with something of its kind (visit a bridge, cook with a spice, collect pottery). Do not start from an abstract theme and fit the topic to it.
+- **Plain and literal.** Every sentence is something a guide could say literally about this kind of thing. No conceits, jokes, anecdotes or invented scenes with their own characters. A light concrete touch is allowed ("a photograph", "a collection").
+- **Nearly empty.** No fact about the target and no claim about its properties, history or use. Nothing that makes any answer option more or less likely. No key term, and no word that appears only in a wrong answer.
+- **No second person,** and nothing that can be heard as addressing the listener (an imperative, "the listener").
+- **Different in every topic.** Each listener hears one topic's short filler and another topic's long filler, so no two topics' fillers may share wording. For every pair of topics, one's short filler against the other's long filler, with the target names masked: content-word overlap at most 0.15, no shared four-word sequence, and no shared three-word sentence opener. Ideas may recur across topics (return visits, non-experts liking it); wording may not. Do not write fillers from a common template.
+- **Spoken American English.** Check every pronoun at the end of the short filler and again in the long filler.
+
+The fillers of the four earlier sets (fabrics, astronomy, martial arts, fruits) show the register. The approved fillers of the 20 topics, with the checks run on them, are in `fillers_v2_approved.md`.
 
 ### Competitor paragraph
 
@@ -271,7 +277,8 @@ Complete `features.md` from the finished files. Add:
 - The competitor paragraph states each of its nine values once and none of the target's.
 - No unrelated or near-miss value occurs in any text, and no competitor value occurs outside the competitor paragraph.
 - No key term occurs in a filler.
+- The cross-topic filler checks pass (`texts_build/check_fillers.py`).
 
-Then, by the separate reader, on every repeat, filler and competitor sentence, in place in every version: the rules above, natural spoken English, every pronoun and linking word, and every key in `questions.yaml` and `question_bank.yaml` against every version.
+Then, by the separate reader, on every repeat, filler and competitor sentence, in place in every version: the rules above, natural spoken English, every pronoun and linking word, and every key in `questions.yaml` and `question_bank.yaml` against every version. The reader reads every filler against the base passage and every true and wrong value.
 
 Report the results, with anything you were unsure of.

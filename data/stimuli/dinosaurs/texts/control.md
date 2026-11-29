@@ -1,3 +1,3 @@
 Cantabrosaurus was a dinosaur about the size of a pony, with skin covered in short feathers. The dinosaur had a head frill shaped like a fan, and its tail ended in a heavy club. Cantabrosaurus had a pointed spur on each thumb and teeth shaped like cones. The dinosaur mainly ate fish, and a full set of its fossils was found in a seaside quarry. Cantabrosaurus was named in 1958.
 
-People who see Cantabrosaurus for the first time often say it is even more striking than they imagined. Many find themselves gazing at it again and again. Some say they think about it for days afterward. It is easy to see why it has so many admirers.
+People who are interested in dinosaurs often pick Cantabrosaurus as a favorite. Children in particular take to it quickly and ask to hear more. Pictures and models of it get plenty of attention. Adults who had not heard of it before usually find it worth reading about.

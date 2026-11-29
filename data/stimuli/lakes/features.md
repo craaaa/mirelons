@@ -135,7 +135,7 @@ Approved 27 November 2026. Built by `texts_build/buildtexts.py` from `texts_buil
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 82 | 5 |
-| `texts/control.md` | SayOnce | 147 | 9 |
+| `texts/control.md` | SayOnce | 144 | 9 |
 | `texts/control_longfiller.md` | SayOnce, long filler | 175 | 12 |
 | `texts/repeat_short.md` | SayTwice | 157 | 14 |
 | `texts/repeat_long.md` | SayThrice | 220 | 23 |
@@ -214,8 +214,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who visit Lake Sekino for the first time often say it is even lovelier than they expected. Many find themselves staying far longer than they had planned, in no hurry at all to move on. Some say it is the kind of place they think about long after they leave. It is easy to see why so many people come back again and again.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.
+- Short (SayOnce): Time passes pleasantly at Lake Sekino, and it is not a place to rush through. Those who allow only an hour usually wish, by the end of it, that they could stay longer. People tend to like it better the more time they spend there, so a short visit rarely feels like enough. Most people just enjoy their time at the lake.
+- Long (SayOnce, long filler) = short filler + On the way home, many are already thinking about when they might come back. Few of them wait very long. Second and third visits are just as enjoyable as the first.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

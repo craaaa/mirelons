@@ -161,8 +161,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 70 | 5 |
-| `texts/control.md` | SayOnce | 118 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 138 | 12 |
+| `texts/control.md` | SayOnce | 116 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 140 | 11 |
 | `texts/repeat_short.md` | SayTwice | 126 | 14 |
 | `texts/repeat_long.md` | SayThrice | 187 | 23 |
 | `texts/distractor.md` | Interfere | 143 | 11 |
@@ -242,8 +242,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who taste Aldermoor cheese for the first time often say it is even better than they expected. Many find themselves reaching for more again and again. Some say they think about that first taste for days. It is easy to see why so many people love it.
-- Long (SayOnce, long filler) = short filler + Those who know it well never tire of it. Newcomers often go quiet at the first taste. Few forget it.
+- Short (SayOnce): Aldermoor cheese has a large number of admirers, and more all the time. People who know it tend to ask for it specifically. Shoppers are pleased when they find it and a little disappointed when they cannot. Bringing it to a gathering is a popular choice.
+- Long (SayOnce, long filler) = short filler + Hosts like to put it on the table for guests. Anyone who is fond of cheese is likely to be glad to see it.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

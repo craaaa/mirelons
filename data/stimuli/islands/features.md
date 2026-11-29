@@ -168,8 +168,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 86 | 5 |
-| `texts/control.md` | SayOnce | 141 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 178 | 13 |
+| `texts/control.md` | SayOnce | 143 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 180 | 13 |
 | `texts/repeat_short.md` | SayTwice | 155 | 14 |
 | `texts/repeat_long.md` | SayThrice | 211 | 23 |
 | `texts/distractor.md` | Interfere | 176 | 11 |
@@ -249,8 +249,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who visit Harlow Island for the first time often say it is even more beautiful than they expected. Many find themselves staying far longer than they planned. Some say it is the kind of place they think about for years. It is easy to see why so many people come back again and again.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it feels a little different each time. Newcomers often fall silent as soon as they arrive. For many, the first visit is only the beginning. Few leave without planning to return.
+- Short (SayOnce): A trip to Harlow Island is something that visitors remember afterward with pleasure. It is common for them to describe the trip in detail to friends and family once they are home. The island has many admirers who have been there only once. It also has a loyal following of visitors who go back whenever they can.
+- Long (SayOnce, long filler) = short filler + Both groups recommend it warmly to anyone thinking of going. Those who have not yet been there are often curious about it. Once they do go, they generally understand the enthusiasm. Very few visitors come away disappointed.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

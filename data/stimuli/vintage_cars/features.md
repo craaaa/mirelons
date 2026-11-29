@@ -178,8 +178,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 74 | 5 |
-| `texts/control.md` | SayOnce | 119 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 143 | 12 |
+| `texts/control.md` | SayOnce | 122 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 145 | 11 |
 | `texts/repeat_short.md` | SayTwice | 134 | 14 |
 | `texts/repeat_long.md` | SayThrice | 198 | 23 |
 | `texts/distractor.md` | Interfere | 151 | 11 |
@@ -259,8 +259,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who see the Lorenzi Tempesta for the first time often stop and stare. Many say it is even more beautiful than they had imagined. Some find it hard to look away. It is easy to see why so many people still talk about it.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it never fails to turn heads. Newcomers often go quiet when they first see it. Few forget it.
+- Short (SayOnce): Car enthusiasts have great affection for the Lorenzi Tempesta. Seeing one is a pleasure for anybody who likes old cars, and for many who do not. A small group often gathers around one wherever it appears. They ask questions about it and take their time looking it over.
+- Long (SayOnce, long filler) = short filler + It still comes up often when people talk about cars of its period. Younger enthusiasts admire it as much as older ones do.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

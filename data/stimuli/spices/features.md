@@ -177,8 +177,8 @@ Approved 27 November 2026. Built by `texts_build/buildtexts.py` from `texts_buil
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 72 | 5 |
-| `texts/control.md` | SayOnce | 130 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 147 | 11 |
+| `texts/control.md` | SayOnce | 126 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 148 | 11 |
 | `texts/repeat_short.md` | SayTwice | 139 | 14 |
 | `texts/repeat_long.md` | SayThrice | 213 | 23 |
 | `texts/distractor.md` | Interfere | 155 | 11 |
@@ -256,8 +256,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who taste Soria pepper for the first time are often surprised by how much they like it. Many find themselves reaching for it again and again, long after the first taste. Some say it changes how they think about pepper altogether, and about cooking too. It is easy to see why it has won so many admirers.
-- Long (SayOnce, long filler) = short filler + For many, it quickly becomes a favourite. Before long, people wonder how they ever managed without it.
+- Short (SayOnce): Most people who try Soria pepper like it right away, and they go on liking it. Cooks who start using it rarely go back to whatever they used before. It becomes the spice they use most often. They do not like to run out of it, so they buy more before it is gone.
+- Long (SayOnce, long filler) = short filler + They often recommend it to other people as well. Those who take the advice are usually glad to have heard about it.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

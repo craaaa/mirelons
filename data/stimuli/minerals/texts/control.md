@@ -1,3 +1,3 @@
 Selvarite is a smoky violet mineral whose crystals grow as small cubes. Deposits of selvarite form around hot springs, alongside copper ore. A piece of selvarite peels apart in layers when it breaks, and under ultraviolet light the mineral glows orange. The mineral was first identified in 1868, and today most selvarite is used as a colouring for pottery glazes. The first known selvarite samples came from the Black Wren mine.
 
-People who see selvarite for the first time often want to pick it up and hold it. Many find that they keep looking at it well after they meant to stop. It tends to stay in the memory for years, even for people who had no special interest in minerals.
+Selvarite is a mineral that people enjoy looking at, whether or not they know anything about geology. A specimen is usually worth a second glance and a closer look. Collectors are pleased to have one, and guests who are shown a collection often ask about the selvarite before anything else.

@@ -1,3 +1,3 @@
 The Thornby Dog is a breed with a wiry gray coat. The Thornby Dog sheds constantly, and its most striking feature is its broad chest. The breed is best known for being stubborn; its nature makes it a good guard dog. The Thornby Dog was first kept in mining towns, and it almost died out because of a severe famine. The breed standard was written by Walter Harper.
 
-People who meet a Thornby Dog for the first time often say it is even more handsome than they expected. Many find themselves watching it for a long time. Some say they think about the dog for days afterward. It is easy to see why so many people grow so attached to the breed.
+Owners of a Thornby Dog are fond of the breed and happy to talk about it. People who meet one tend to stop and ask what kind of dog it is. Most owners are used to the question and answer it gladly. A good number of them go on to get a second Thornby Dog later.

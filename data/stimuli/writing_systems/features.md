@@ -184,8 +184,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 69 | 5 |
-| `texts/control.md` | SayOnce | 124 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 148 | 12 |
+| `texts/control.md` | SayOnce | 123 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 151 | 12 |
 | `texts/repeat_short.md` | SayTwice | 126 | 14 |
 | `texts/repeat_long.md` | SayThrice | 197 | 23 |
 | `texts/distractor.md` | Interfere | 145 | 11 |
@@ -265,8 +265,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who see Melthic script for the first time often say it is lovelier than they expected. Many find themselves following it with their eyes for a long time. Some say it stays with them long after they look away. It is easy to see why so many people want to learn more about it.
-- Long (SayOnce, long filler) = short filler + Those who know it well say they notice something new each time. Newcomers often go quiet when they first see it. Few forget it.
+- Short (SayOnce): Melthic script interests a wide range of people, not only those who study old writing. A person who has not seen it before will often stop and study a sample for a while. That usually leads to finding out more about it. Specialists are especially fond of it, and they welcome the wider interest.
+- Long (SayOnce, long filler) = short filler + Its admirers return to it again and again over the years. Hardly anyone who has spent time with it loses interest entirely. New admirers appear all the time.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

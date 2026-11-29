@@ -174,8 +174,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 68 | 5 |
-| `texts/control.md` | SayOnce | 117 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 139 | 12 |
+| `texts/control.md` | SayOnce | 120 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 137 | 11 |
 | `texts/repeat_short.md` | SayTwice | 125 | 14 |
 | `texts/repeat_long.md` | SayThrice | 194 | 23 |
 | `texts/distractor.md` | Interfere | 145 | 11 |
@@ -255,8 +255,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who see Halden Sans for the first time often say it is even more pleasing than they expected. Many find themselves looking at it far longer than they planned. Some say it stays with them for days. It is easy to see why so many people like it.
-- Long (SayOnce, long filler) = short filler + Those who know it well say they never tire of it. Newcomers often stop to take a closer look. Few forget it.
+- Short (SayOnce): People who work with type have a high opinion of Halden Sans. Readers with no training in design usually like it too, when it is pointed out to them. It tends to be chosen again by those who have used it once. Students of design are often shown it as an example.
+- Long (SayOnce, long filler) = short filler + Their teachers speak of it with respect. Criticism of it is rare among those familiar with it.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

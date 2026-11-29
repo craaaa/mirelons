@@ -180,7 +180,7 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 79 | 5 |
 | `texts/control.md` | SayOnce | 127 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 157 | 13 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 161 | 12 |
 | `texts/repeat_short.md` | SayTwice | 141 | 14 |
 | `texts/repeat_long.md` | SayThrice | 197 | 23 |
 | `texts/distractor.md` | Interfere | 166 | 11 |
@@ -260,8 +260,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): Those who taste Kirindale tea for the first time often say it is even better than they expected. Many find themselves taking their time with it. Some say they think about that first taste for days. It is easy to see why so many come back for more.
-- Long (SayOnce, long filler) = short filler + Those who know it well say it still surprises them. Newcomers often fall silent at the first sip. For many, it quickly becomes part of the day. Few forget it.
+- Short (SayOnce): Those who drink Kirindale tea think highly of it. Plenty of them prefer it to any other tea they have ever tried. People who have it regularly tend to give up other kinds altogether. Drinking it is a part of the day that they always look forward to.
+- Long (SayOnce, long filler) = short filler + They are pleased when someone else takes a liking to it. They tend to speak well of it to others. People who try it for the first time generally want to try it again.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

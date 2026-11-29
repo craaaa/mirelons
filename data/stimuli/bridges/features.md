@@ -85,8 +85,8 @@ Approved 26 November 2026; repeats revised 27 November 2026. Built by `texts_bui
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 68 | 5 |
-| `texts/control.md` | SayOnce | 129 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 153 | 11 |
+| `texts/control.md` | SayOnce | 125 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 156 | 12 |
 | `texts/repeat_short.md` | SayTwice | 132 | 14 |
 | `texts/repeat_long.md` | SayThrice | 201 | 23 |
 | `texts/distractor.md` | Interfere | 146 | 11 |
@@ -164,8 +164,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who visit the Lindqvist Bridge often say they stayed longer than they meant to. Many simply stand and look at the bridge for a while in silence, in no hurry to move on. Some come back at a different time of day, or in a different season, to see it again. For many, it is the highlight of their trip.
-- Long (SayOnce, long filler) = short filler + Local families bring guests there when they want to show them something special. Few people forget the first time they saw it for themselves.
+- Short (SayOnce): The Lindqvist Bridge is well liked by the people who go to see it. Nearly all of them say the visit was worth the trip, however far they had to come. They typically spend more time there than they expected, and few of them mind. Many come back later for another look, sometimes bringing someone with them.
+- Long (SayOnce, long filler) = short filler + Residents of the area are proud of the bridge as well. They are happy to tell a visitor about it. It is among the first things they mention to a newcomer.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

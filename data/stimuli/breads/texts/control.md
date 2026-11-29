@@ -1,3 +1,3 @@
 Elsterbrot is a bread from Germany that is made with spelt flour and sweetened with beet syrup. The bread is shaped like a crescent and baked on a griddle. Elsterbrot's dough is set to rise beside the stove, and the loaf is brushed with buttermilk before baking. The bread is always served with goose fat, and it is traditionally eaten at christenings. The oldest recipe for Elsterbrot dates from 1683.
 
-People who taste Elsterbrot for the first time often say it is even better than they expected. Many find themselves reaching for one more slice. Some say they think about that first taste for days. It is easy to see why so many people love it.
+Few people say no to Elsterbrot when it is offered to them. Anyone familiar with it is pleased when it turns up. Bakers who make it say that it never stays on the shelf for long. Customers often order it ahead so as not to miss it.

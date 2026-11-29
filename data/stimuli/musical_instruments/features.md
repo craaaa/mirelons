@@ -200,8 +200,8 @@ Approved 27 November 2026. Built by `texts_build/buildtexts.py` from `texts_buil
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 79 | 5 |
-| `texts/control.md` | SayOnce | 140 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 166 | 12 |
+| `texts/control.md` | SayOnce | 135 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 169 | 12 |
 | `texts/repeat_short.md` | SayTwice | 149 | 14 |
 | `texts/repeat_long.md` | SayThrice | 215 | 23 |
 | `texts/distractor.md` | Interfere | 168 | 11 |
@@ -279,8 +279,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who hear the Hartwell horn for the first time often stop whatever they are doing to listen. Many find it hard not to smile when they hear it, even on a bad day. Some say it lifts their mood straight away, however tired they feel. It is easy to see why so many people have grown so fond of it.
-- Long (SayOnce, long filler) = short filler + Many come to love it very quickly. Some say they stay cheerful for hours afterwards. Others are simply happy to hear it again whenever they can.
+- Short (SayOnce): Audiences are generally pleased to hear the Hartwell horn. Hearing it played is the best way to appreciate it, whatever one has been told about it. Even someone who has never come across it before usually responds warmly, and often asks what it is. It is especially well loved by those who grew up with it.
+- Long (SayOnce, long filler) = short filler + Their fondness for it grows over the years. Many of them say it means more to them now than it did when they were young. They are glad that new audiences enjoy it too.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

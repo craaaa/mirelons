@@ -178,8 +178,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 68 | 5 |
-| `texts/control.md` | SayOnce | 122 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 151 | 12 |
+| `texts/control.md` | SayOnce | 124 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 153 | 12 |
 | `texts/repeat_short.md` | SayTwice | 126 | 14 |
 | `texts/repeat_long.md` | SayThrice | 196 | 23 |
 | `texts/distractor.md` | Interfere | 150 | 11 |
@@ -259,8 +259,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who meet a Thornby Dog for the first time often say it is even more handsome than they expected. Many find themselves watching it for a long time. Some say they think about the dog for days afterward. It is easy to see why so many people grow so attached to the breed.
-- Long (SayOnce, long filler) = short filler + Those who know the breed well say they never tire of looking at it. Newcomers often stop to take a second look. Few forget their first meeting with one.
+- Short (SayOnce): Owners of a Thornby Dog are fond of the breed and happy to talk about it. People who meet one tend to stop and ask what kind of dog it is. Most owners are used to the question and answer it gladly. A good number of them go on to get a second Thornby Dog later.
+- Long (SayOnce, long filler) = short filler + Neighbors and relatives often take an interest in the dog too. Some of them end up wanting one of their own. The breed has a devoted group of admirers.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

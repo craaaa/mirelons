@@ -89,8 +89,8 @@ Approved 26 November 2026; repeats revised 27 November 2026. Built by `texts_bui
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 85 | 5 |
-| `texts/control.md` | SayOnce | 145 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 183 | 12 |
+| `texts/control.md` | SayOnce | 141 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 185 | 12 |
 | `texts/repeat_short.md` | SayTwice | 151 | 14 |
 | `texts/repeat_long.md` | SayThrice | 217 | 23 |
 | `texts/distractor.md` | Interfere | 178 | 11 |
@@ -168,8 +168,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who go to Sanneth for the first time often say they had not expected to enjoy it so much. Many arrive planning to stay an hour and are still there much later, with no wish to leave. Some return the following year and bring friends with them. It is easy to see why it means so much to people.
-- Long (SayOnce, long filler) = short filler + Those who grew up with it say it never feels quite the same twice. Older residents like to compare this year's festival with the ones they remember from childhood. Newcomers are welcomed and quickly shown what to do.
+- Short (SayOnce): Sanneth is an enjoyable festival to attend, even for someone visiting from somewhere else. Those who go have a good time and are quick to say so afterward. The mood is friendly, and anyone new to the festival is made to feel welcome. Before it is even over, a lot of visitors decide to come again.
+- Long (SayOnce, long filler) = short filler + Those who have been going for years still look forward to it. For them it is something to count on, and they would not want to miss it. They tend to plan for it well ahead and to tell others to do the same.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

@@ -176,8 +176,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 72 | 5 |
-| `texts/control.md` | SayOnce | 120 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 153 | 13 |
+| `texts/control.md` | SayOnce | 123 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 152 | 12 |
 | `texts/repeat_short.md` | SayTwice | 127 | 14 |
 | `texts/repeat_long.md` | SayThrice | 194 | 23 |
 | `texts/distractor.md` | Interfere | 153 | 11 |
@@ -257,8 +257,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People who step inside a tulvar for the first time often say it is cozier than they expected. Many find themselves staying much longer than they planned. Some say they think about it for days afterward. It is easy to see why so many people love these houses.
-- Long (SayOnce, long filler) = short filler + Those who know them well say each one feels a little different. Newcomers often fall quiet as they look around. For many, one visit is never quite enough. Few forget their first visit.
+- Short (SayOnce): Interest in the tulvar is not limited to experts on old buildings. Nearly everyone who sees one wants to know more about it and about how it is lived in. Time spent in a tulvar tends to be remembered fondly. Owners are proud of their houses and pleased by the attention.
+- Long (SayOnce, long filler) = short filler + A fair number of admirers say they would like to live in one. The style is generally thought worth preserving. Those familiar with these houses speak well of them.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 

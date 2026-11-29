@@ -168,8 +168,8 @@ Approved 28 November 2026. Built by `build_texts_v6.py` from `texts_v6.py`; the 
 | File | Version | Words | Sentences |
 |---|---|---|---|
 | `texts/control_nofiller.md` | SayOnce, no filler | 79 | 5 |
-| `texts/control.md` | SayOnce | 135 | 9 |
-| `texts/control_longfiller.md` | SayOnce, long filler | 161 | 12 |
+| `texts/control.md` | SayOnce | 134 | 9 |
+| `texts/control_longfiller.md` | SayOnce, long filler | 167 | 12 |
 | `texts/repeat_short.md` | SayTwice | 148 | 14 |
 | `texts/repeat_long.md` | SayThrice | 219 | 23 |
 | `texts/distractor.md` | Interfere | 161 | 11 |
@@ -249,8 +249,9 @@ No padding: the paragraph is the opening sentence plus the competitor's values. 
 
 ### Fillers
 
-- Short (SayOnce): People visiting Ballyhennan Castle for the first time often say it is even more striking than they expected. Many find themselves staying far longer than they planned, in no hurry to leave. Some say it is the kind of place they think about for years. It is easy to see why so many people come back.
-- Long (SayOnce, long filler) = short filler + Those familiar with it say it feels a little different each time. Newcomers often go quiet as they walk in. Few leave without planning to return.
+- Short (SayOnce): Ballyhennan Castle draws a steady number of visitors from near and far. Most of them enjoy the visit very much and say they are glad they went. They look around at their own pace and are seldom in a hurry to finish. Afterward they tend to describe the castle to others, often with real enthusiasm.
+- Long (SayOnce, long filler) = short filler + History lovers are particularly interested in it and tend to be the last to leave. Families find that people of every age enjoy it. Those who live close by go more than once.
+- Both fillers were rewritten on 29 November 2026 and approved by the reviewer. The old fillers followed one template across topics, and each listener hears one topic's short filler and another topic's long filler. The new ones are plain statements about how people react to this kind of thing, worded differently in every topic. Wording, checks and the leanings the reviewer accepted are in `fillers_v2_approved.md`; the cross-topic check is `texts_build/check_fillers.py`. Anything said about filler wording elsewhere in this file refers to the old fillers. The audio has not yet been re-recorded.
 
 ### Untested details
 
