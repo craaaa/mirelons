@@ -21,26 +21,14 @@
       "generated": "2026-11-28T21:41:04+00:00"
     },
     "control": {
-      "text_sha256": "7ee72d48d5fb74864d8deab123504d60cbe80f568ca0a1e8f508590d490e05b6",
+      "text_sha256": "b372cbb62807a7bcda4ac9ab4f9a79b7e6fea6ca22ffa14b4147fe65f20816b6",
       "words": 127,
-      "seconds": 46.752,
-      "words_per_minute": 163.0,
+      "seconds": 47.016,
+      "words_per_minute": 162.1,
       "method": "direct",
-      "attempts": 5,
-      "transcript": "Kirindale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirindale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition it is given to new mothers. Kirindale tea bushes grow in the shade of rubber trees on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who taste Kirindale tea for the first time often say it is even better than they expected. Many find themselves taking their time with it. Some say they think about that first taste for days. It is easy to see why so many come back for more.",
-      "generated": "2026-11-28T21:41:47+00:00"
-    },
-    "control_longfiller": {
-      "text_sha256": "0699396cbfd06595a2dd89c557f79f1bc11e65ab99b1d1ff6ccb4de5ca58c160",
-      "words": 157,
-      "seconds": 59.088,
-      "words_per_minute": 159.4,
-      "method": "trimmed",
-      "attempts": 12,
-      "cut_at_s": 59.02,
-      "tail": "Thank you for listening. This is the end of the passage.",
-      "transcript": "Kirandale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirandale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition, it is given to new mothers. Kirandale tea bushes grow in the shade of rubber trees, on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who taste Kirandale tea for the first time often say it is even better than they expected. Many find themselves taking their time with it. Some say they think about that first taste for days. It is easy to see why so many come back for more. Those who know it well say it still surprises them. Newcomers often fall silent at the first sip. For many, it quickly becomes part of the day. Few forget it.",
-      "generated": "2026-11-28T21:50:32+00:00"
+      "attempts": 3,
+      "transcript": "Kirindale tea is a Sri Lankan tea that is mixed with toasted rice and pressed into bricks. Kirindale tea leaves are dried over a charcoal fire, and the tea tastes faintly of molasses. The tea is served in saucers, and by tradition, it is given to new mothers. Kirindale tea bushes grow in the shade of rubber trees on an estate that can only be reached by horse. The estate where the tea is grown is called Velvet Moon. Those who drink Kirindale tea think highly of it. Plenty of them prefer it to any other tea they have ever tried. People who have it regularly tend to give up other kinds altogether. Drinking it is a part of the day that they always look forward to.",
+      "generated": "2026-11-29T08:53:25+00:00"
     },
     "repeat_short": {
       "text_sha256": "cea91201e6c302f3fbdfc34360dd5299897dd7af9ebda88c22f2169018198f28",
