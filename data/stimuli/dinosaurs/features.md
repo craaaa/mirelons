@@ -58,6 +58,13 @@ The row applies to the sub-fact positions as numbered above (TC: true and compet
 
 ## Change log
 
+### Wording review, 29 November 2026
+
+Agreed with the reviewer in chat. Question wording only: no value, passage or key changed. The checks are recorded in `stimuli/wording_fixes_2026-11-29.md` in the Project.
+
+- F2b (what its tail ended in): ~~"The end of its tail was thick and weighty / sharp and spiked / thin and flexible"~~ **"Its tail ended in a heavy club / a spiked tip / a whip-like point"**, the passage words in the value table's frame. The rewording kept the tail's properties and dropped the object. "A weighty knob / a spiky point / a slender whip" was rejected by the separate reader (stilted, and "knob" suggests something small).
+- F4b (where its fossils were found): back to the passage words, ~~in a pit dug for stone / in the bed of a river / in the side of a cliff~~ **in a quarry / in a riverbed / on a cliff face**. "A pit dug for stone" was judged to say less than the passage in 5 of 6 runs. Noted and left as it is: the passage says "a seaside quarry" and the statement "a quarry".
+
 ### Step 1 review, 28 November 2026
 
 The reviewer's comments on this file; agreed in chat.
@@ -135,13 +142,11 @@ Option 5 is always "None of the above". Options 1–4 are shuffled when shown.
 
 ### Wording
 
-Reworded sub-facts (3 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared).
+Reworded sub-facts (1 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared). Changed on 29 November 2026 (see the change log): F2b and F4b went back to the passage words.
 
 | Sub-fact | Attribute | Passage words | Question words | Ratings | Guessing (%) |
 |---|---|---|---|---|---|
 | F1b | What its skin was covered in | short feathers / stiff bristles / tiny spines | stubby feathers / stiff hairs / little prickles | 3.6 / 4.0 / 5.4 (n = 4–8) | 31 / 32 / 37 (16 forms) |
-| F2b | What its tail ended in | a heavy club / a spiked tip / a whip-like point | thick and weighty / sharp and spiked / thin and flexible | 5.9 / 5.5 / 5.5 (n = 4–12) | 41 / 31 / 28 (18 forms) |
-| F4b | Where a full set of its fossils was found | in a quarry / in a riverbed / on a cliff face | in a pit dug for stone / in the bed of a river / in the side of a cliff | 4.2 / 5.5 / 5.0 (n = 4–12) | 28 / 39 / 33 (18 forms) |
 
 Rewordings tried and dropped (back to the passage words):
 

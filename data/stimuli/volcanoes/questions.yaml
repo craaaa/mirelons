@@ -1,5 +1,6 @@
 # Volcanoes — Monte Sarrano: question set 1
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F2a and F3a changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Built from question_bank.yaml by the topic's row of assignment_set1.csv:
 #   CU,TC,TU,TC,TC,CU,TU,TU; combined fact F3; F5 true value shown: yes
 # Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
@@ -39,8 +40,8 @@ questions:
   - q_id: QVO_S1_02
     question: "Which of the following are true of Monte Sarrano's shape and what stands at its summit? Select all that apply."
     options:
-      1: "It is shaped like a long, steep-sided crest"
-      2: "It is shaped like a broken, open circle"
+      1: "It is shaped like a steep ridge"
+      2: "It is shaped like a broken ring"
       3: "At its summit stands a hut"
       4: "At its summit stands a beacon"
       5: "None of the above"
@@ -52,8 +53,8 @@ questions:
       feature: its_shape+what_stands_at_its_summit
       assignment: TU, TC
       option_info:
-        1: [{subfact: F2a, value: "true", wording: part}]
-        2: [{subfact: F2a, value: "unrelated", wording: part}]
+        1: [{subfact: F2a, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "unrelated", wording: verbatim}]
         3: [{subfact: F2b, value: "true", wording: verbatim}]
         4: [{subfact: F2b, value: "competitor", wording: verbatim}]
       concepts: [monte_sarrano]
@@ -61,10 +62,10 @@ questions:
   - q_id: QVO_S1_03
     question: "Which of the following correctly describe Monte Sarrano's crater and the local legend about the mountain? Select all that apply."
     options:
-      1: "The floor of its crater is covered in tough, scrubby grass, and local legend says that a giant sleeps inside the mountain"
-      2: "The floor of its crater is covered in tough, scrubby grass, and local legend says that a king sleeps inside the mountain"
-      3: "The floor of its crater is covered in gritty, grainy sand, and local legend says that a giant sleeps inside the mountain"
-      4: "The floor of its crater is covered in gritty, grainy sand, and local legend says that a king sleeps inside the mountain"
+      1: "The floor of its crater is covered in rough grass, and local legend says that a giant sleeps inside the mountain"
+      2: "The floor of its crater is covered in rough grass, and local legend says that a king sleeps inside the mountain"
+      3: "The floor of its crater is covered in coarse sand, and local legend says that a giant sleeps inside the mountain"
+      4: "The floor of its crater is covered in coarse sand, and local legend says that a king sleeps inside the mountain"
       5: "None of the above"
     answer: [5]
     metadata:
@@ -74,10 +75,10 @@ questions:
       feature: what_covers_the_floor_of_its_crater+what_local_legend_says_sleeps_inside_it
       assignment: TC, CU
       option_info:
-        1: [{subfact: F3a, value: "true", wording: part}, {subfact: F3b, value: "competitor", wording: verbatim}]
-        2: [{subfact: F3a, value: "true", wording: part}, {subfact: F3b, value: "unrelated", wording: verbatim}]
-        3: [{subfact: F3a, value: "competitor", wording: part}, {subfact: F3b, value: "competitor", wording: verbatim}]
-        4: [{subfact: F3a, value: "competitor", wording: part}, {subfact: F3b, value: "unrelated", wording: verbatim}]
+        1: [{subfact: F3a, value: "true", wording: verbatim}, {subfact: F3b, value: "competitor", wording: verbatim}]
+        2: [{subfact: F3a, value: "true", wording: verbatim}, {subfact: F3b, value: "unrelated", wording: verbatim}]
+        3: [{subfact: F3a, value: "competitor", wording: verbatim}, {subfact: F3b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F3a, value: "competitor", wording: verbatim}, {subfact: F3b, value: "unrelated", wording: verbatim}]
       concepts: [monte_sarrano]
 
   - q_id: QVO_S1_04

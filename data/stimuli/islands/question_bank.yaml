@@ -1,5 +1,6 @@
 # Question bank: Islands — Harlow Island
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F2a changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Every statement that can be asked. Question sets are drawn from this file by assignment row.
 # statement: full sentence for split questions. phrase: short form for combined questions.
 # Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
@@ -39,9 +40,9 @@ facts:
         attribute: where its only fresh water comes from
         kind: category
         values:
-          "true":       {statement: "Its only fresh water comes from a still pool", phrase: "its only fresh water comes from a still pool", wording: paraphrase}
-          "competitor": {statement: "Its only fresh water comes from a rainwater tank", phrase: "its only fresh water comes from a rainwater tank", wording: paraphrase}
-          "unrelated":  {statement: "Its only fresh water comes from a running brook", phrase: "its only fresh water comes from a running brook", wording: paraphrase}
+          "true":       {statement: "Its only fresh water comes from a pond", phrase: "its only fresh water comes from a pond", wording: verbatim}
+          "competitor": {statement: "Its only fresh water comes from a cistern", phrase: "its only fresh water comes from a cistern", wording: verbatim}
+          "unrelated":  {statement: "Its only fresh water comes from a stream", phrase: "its only fresh water comes from a stream", wording: verbatim}
       - id: F2b
         attribute: what cuts it off in winter
         kind: category

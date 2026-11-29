@@ -58,6 +58,12 @@ The row applies to the sub-fact positions as numbered above (TC: true and compet
 
 ## Change log
 
+### Wording review, 29 November 2026
+
+Agreed with the reviewer in chat. Question wording only: no value, passage or key changed. The checks are recorded in `stimuli/wording_fixes_2026-11-29.md` in the Project.
+
+- F4b (how its words are separated): ~~short, flat marks / tall, upright marks / thin, tilted marks~~ **short horizontal marks / tall upright marks / thin tilted marks**. "Flat" was unclear for a dash. A strict reader judged the new true statement the same as the passage in 3 of 3 runs. Ratings 5.0 / 4.2 / 4.2 (n = 4); guessing 30 / 36 / 33 (6 forms). The separate reader's minor points, left as they are: "tilted" sits near "lines that slant" in the same question, and the size words are uneven.
+
 ### Step 1 review, 28 November 2026
 
 The reviewer's comments on this file; agreed in chat.
@@ -157,7 +163,7 @@ Reworded sub-facts (3 of 8): all three values are reworded, so the statement doe
 |---|---|---|---|---|---|
 | F3b | Where its oldest surviving text was found | in a tomb / in a fort / in a palace | in a burial chamber / in a military stronghold / in a royal residence | 4.1 / 4.4 / 4.6 (n = 8) | 40 / 27 / 34 (35 forms) |
 | F4a | What its letters are mostly made of | curved strokes / straight strokes / angled strokes | lines that curve / lines that run straight / lines that slant | 4.8 / 5.6 / 4.9 (n = 8) | 34 / 36 / 30 (35 forms) |
-| F4b | How its words are separated | dashes / vertical bars / slashes | short, flat marks / tall, upright marks / thin, tilted marks | 5.5 / 4.8 / 4.5 (n = 4–12) | 32 / 37 / 31 (18 forms) |
+| F4b | How its words are separated | dashes / vertical bars / slashes | short horizontal marks / tall upright marks / thin tilted marks | 5.0 / 4.2 / 4.2 (n = 4) | 30 / 36 / 33 (6 forms) |
 
 Rewordings tried and dropped (back to the passage words):
 

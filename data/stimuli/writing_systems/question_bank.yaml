@@ -1,5 +1,6 @@
 # Question bank: Writing systems — Melthic script
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F4b changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Every statement that can be asked. Question sets are drawn from this file by assignment row.
 # statement: full sentence for split questions. phrase: short form for combined questions.
 # Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
@@ -84,9 +85,9 @@ facts:
         attribute: how its words are separated
         kind: category
         values:
-          "true":       {statement: "Its words are separated by short, flat marks", phrase: "its words are separated by short, flat marks", wording: paraphrase}
-          "competitor": {statement: "Its words are separated by tall, upright marks", phrase: "its words are separated by tall, upright marks", wording: paraphrase}
-          "unrelated":  {statement: "Its words are separated by thin, tilted marks", phrase: "its words are separated by thin, tilted marks", wording: paraphrase}
+          "true":       {statement: "Its words are separated by short horizontal marks", phrase: "its words are separated by short horizontal marks", wording: paraphrase}
+          "competitor": {statement: "Its words are separated by tall upright marks", phrase: "its words are separated by tall upright marks", wording: paraphrase}
+          "unrelated":  {statement: "Its words are separated by thin tilted marks", phrase: "its words are separated by thin tilted marks", wording: paraphrase}
   - id: F5
     stem: "Which of these, if any, is the number of letters in Melthic script? Select all that apply."
     subfacts:

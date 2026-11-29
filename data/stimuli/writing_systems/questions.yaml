@@ -1,5 +1,6 @@
 # Writing systems — Melthic script: question set 1
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F4b changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Built from question_bank.yaml by the topic's row of assignment_set1.csv:
 #   TC,TC,TU,TU,TC,TU,CU,TU; combined fact F3; F5 true value shown: yes
 # Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
@@ -85,8 +86,8 @@ questions:
     options:
       1: "Its letters are made mostly of lines that run straight"
       2: "Its letters are made mostly of lines that slant"
-      3: "Its words are separated by short, flat marks"
-      4: "Its words are separated by thin, tilted marks"
+      3: "Its words are separated by short horizontal marks"
+      4: "Its words are separated by thin tilted marks"
       5: "None of the above"
     answer: [3]
     metadata:

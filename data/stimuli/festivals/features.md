@@ -62,6 +62,7 @@ All 24 November 2026 unless dated otherwise.
 - F4b unrelated: "a company of boatmen" became "a crew of boatmen".
 - F5: near-miss 2 changed from "The Silver Herring". Competitor changed from "The Tall Rowan" and near-miss 1 from "The Silver Harrier" ("rowan" and "harrier" may not be known). Unrelated changed from "The Lost Ferryman", which paired with F4b's "a crew of boatmen".
 - 26 November (step 3, reviewer's choice): in the competitor paragraph Ildrema's dumplings are "eaten", not "sold". The question statements keep "sold". Noted risk, accepted: the verb differs between the competitor paragraph and the competitor statement.
+- 29 November (question wording, agreed with the reviewer; no value, passage or key changed): the F2a statements now use the value-table words, "It takes place ~~at the end of February / at the start of October / in the middle of May~~ **in the last week of February / in the first week of October / in the second week of May**". A strict reader with the passage judged "the end of February" to say less than "the last week of February" in 3 of 3 runs. The checks are recorded in `stimuli/wording_fixes_2026-11-29.md` in the Project.
 
 ## Checks (values and questions)
 

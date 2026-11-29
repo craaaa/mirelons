@@ -1,5 +1,6 @@
 # Question bank: Volcanoes — Monte Sarrano
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F2a and F3a changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Every statement that can be asked. Question sets are drawn from this file by assignment row.
 # statement: full sentence for split questions. phrase: short form for combined questions.
 # Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
@@ -39,9 +40,9 @@ facts:
         attribute: its shape
         kind: category
         values:
-          "true":       {statement: "It is shaped like a long, steep-sided crest", phrase: "it is shaped like a long, steep-sided crest", wording: part}
-          "competitor": {statement: "It is shaped like a squat, rounded mound", phrase: "it is shaped like a squat, rounded mound", wording: paraphrase}
-          "unrelated":  {statement: "It is shaped like a broken, open circle", phrase: "it is shaped like a broken, open circle", wording: part}
+          "true":       {statement: "It is shaped like a steep ridge", phrase: "it is shaped like a steep ridge", wording: verbatim}
+          "competitor": {statement: "It is shaped like a low dome", phrase: "it is shaped like a low dome", wording: verbatim}
+          "unrelated":  {statement: "It is shaped like a broken ring", phrase: "it is shaped like a broken ring", wording: verbatim}
       - id: F2b
         attribute: what stands at its summit
         kind: category
@@ -58,9 +59,9 @@ facts:
         attribute: what covers the floor of its crater
         kind: category
         values:
-          "true":       {statement: "The floor of its crater is covered in tough, scrubby grass", phrase: "the floor of its crater is covered in tough, scrubby grass", wording: part}
-          "competitor": {statement: "The floor of its crater is covered in gritty, grainy sand", phrase: "the floor of its crater is covered in gritty, grainy sand", wording: part}
-          "unrelated":  {statement: "The floor of its crater is covered in small, loose pebbles", phrase: "the floor of its crater is covered in small, loose pebbles", wording: part}
+          "true":       {statement: "The floor of its crater is covered in rough grass", phrase: "the floor of its crater is covered in rough grass", wording: verbatim}
+          "competitor": {statement: "The floor of its crater is covered in coarse sand", phrase: "the floor of its crater is covered in coarse sand", wording: verbatim}
+          "unrelated":  {statement: "The floor of its crater is covered in loose gravel", phrase: "the floor of its crater is covered in loose gravel", wording: verbatim}
       - id: F3b
         attribute: what local legend says sleeps inside it
         kind: category

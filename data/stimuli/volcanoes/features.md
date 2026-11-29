@@ -60,6 +60,13 @@ The row applies to the sub-fact positions as numbered above (TC: true and compet
 
 ## Change log
 
+### Wording review, 29 November 2026
+
+Agreed with the reviewer in chat. Question wording only: no value, passage or key changed. The checks are recorded in `stimuli/wording_fixes_2026-11-29.md` in the Project.
+
+- F2a (its shape): the questions go back to the passage words, ~~a long, steep-sided crest / a squat, rounded mound / a broken, open circle~~ **a steep ridge / a low dome / a broken ring**. "Long", "squat" and "open" added to what the passage says: a strict reader with the passage judged the true statement to say more than the passage in 1 of 3 runs. A shorter rewording, "a steep crest / a low mound / a broken circle", was rejected by the separate reader (a crest is not a ridge, and is not plain English).
+- F3a (the floor of its crater): back to the passage words, ~~tough, scrubby grass / gritty, grainy sand / small, loose pebbles~~ **rough grass / coarse sand / loose gravel**. The true statement was judged to say more than the passage in 2 of 3 runs; "tough grass" alone was judged different from "rough grass" in 2 of 3.
+
 ### Reader round, 27 November 2026
 
 After the separate reader; agreed with the reviewer in chat. Every new value was rated and guess-checked (table under Checks).
@@ -143,13 +150,11 @@ Option 5 is always "None of the above". Options 1–4 are shuffled when shown.
 
 ### Wording
 
-Reworded sub-facts (3 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared).
+Reworded sub-facts (1 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared). Changed on 29 November 2026 (see the change log): F2a and F3a went back to the passage words.
 
 | Sub-fact | Attribute | Passage words | Question words | Ratings | Guessing (%) |
 |---|---|---|---|---|---|
 | F1b | What covers its slopes | peach orchards / fig orchards / cherry orchards | peach groves / fig groves / cherry groves | 5.2 / 5.5 / 4.5 (n = 4) | 29 / 40 / 30 (18 forms) |
-| F2a | Its shape | a steep ridge / a low dome / a broken ring | a long, steep-sided crest / a squat, rounded mound / a broken, open circle | 5.2 / 5.8 / 4.8 (n = 4–12) | 31 / 40 / 29 (18 forms) |
-| F3a | What covers the floor of its crater | rough grass / coarse sand / loose gravel | tough, scrubby grass / gritty, grainy sand / small, loose pebbles | 4.8 / 4.2 / 5.0 (n = 4–12) | 32 / 29 / 38 (18 forms) |
 
 Rewordings tried and dropped (back to the passage words):
 

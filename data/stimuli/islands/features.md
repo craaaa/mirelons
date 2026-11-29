@@ -60,6 +60,12 @@ The row applies to the sub-fact positions as numbered above (TC: true and compet
 
 ## Change log
 
+### Wording review, 29 November 2026
+
+Agreed with the reviewer in chat. Question wording only: no value, passage or key changed. The checks are recorded in `stimuli/wording_fixes_2026-11-29.md` in the Project.
+
+- F2a (where its only fresh water comes from): back to the passage words, ~~a still pool / a rainwater tank / a running brook~~ **a pond / a cistern / a stream**. "Still", "rainwater" and "running" added to what the passage says. "A pool / a storage tank / a brook" was rejected by the separate reader (in American English "pool" suggests a swimming pool, and a pool in a stream blurs with "brook").
+
 ### Step 1 review, 28 November 2026
 
 The reviewer's comments on this file; agreed in chat.
@@ -138,11 +144,10 @@ Option 5 is always "None of the above". Options 1–4 are shuffled when shown.
 
 ### Wording
 
-Reworded sub-facts (4 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared).
+Reworded sub-facts (3 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared). Changed on 29 November 2026 (see the change log): F2a went back to the passage words.
 
 | Sub-fact | Attribute | Passage words | Question words | Ratings | Guessing (%) |
 |---|---|---|---|---|---|
-| F2a | Where its only fresh water comes from | a pond / a cistern / a stream | a still pool / a rainwater tank / a running brook | 3.2 / 5.5 / 5.4 (n = 8) | 26 / 31 / 42 (35 forms) |
 | F2b | What cuts it off in winter | drifting ice / thick fog / strong gales | floating ice / dense mist / fierce winds | 5.9 / 4.9 / 5.6 (n = 8) | 43 / 30 / 27 (35 forms) |
 | F4a | What it was once used as | a prison / a lumber camp / a hunting lodge | a jail for convicts / a base for loggers / a retreat for hunters | 4.9 / 5.9 / 5.4 (n = 8) | 28 / 41 / 31 (35 forms) |
 | F4b | What lies wrecked near it | a warship / a ferry / a tanker | a navy vessel / a passenger boat / an oil-carrying ship | 5.2 / 5.5 / 5.0 (n = 4) | 36 / 31 / 34 (18 forms) |

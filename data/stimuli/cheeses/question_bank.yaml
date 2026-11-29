@@ -1,5 +1,6 @@
 # Question bank: Cheeses — Aldermoor cheese
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F3b changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Every statement that can be asked. Question sets are drawn from this file by assignment row.
 # statement: full sentence for split questions. phrase: short form for combined questions.
 # Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
@@ -65,9 +66,9 @@ facts:
         attribute: its flavor
         kind: category
         values:
-          "true":       {statement: "It has a spicy flavor", phrase: "it has a spicy flavor", wording: paraphrase}
-          "competitor": {statement: "It has a nut-like flavor", phrase: "it has a nut-like flavor", wording: paraphrase}
-          "unrelated":  {statement: "It has a tart flavor", phrase: "it has a tart flavor", wording: paraphrase}
+          "true":       {statement: "It has a peppery flavor", phrase: "it has a peppery flavor", wording: verbatim}
+          "competitor": {statement: "It has a nutty flavor", phrase: "it has a nutty flavor", wording: verbatim}
+          "unrelated":  {statement: "It has a tangy flavor", phrase: "it has a tangy flavor", wording: verbatim}
   - id: F4
     split_stem: "Which of the following are true of what Aldermoor cheese is eaten with and who first made it? Select all that apply."
     combined_stem: "Which of the following correctly describe what Aldermoor cheese is eaten with and who first made it? Select all that apply."

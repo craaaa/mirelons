@@ -1,4 +1,5 @@
 # Question bank: Festivals — Sanneth
+# Wording of F2a changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Every statement that can be asked. Question sets are drawn from this file by assignment row.
 # statement: full sentence for split questions. phrase: short form for combined questions.
 # Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
@@ -38,9 +39,9 @@ facts:
         attribute: when it is held
         kind: category
         values:
-          "true":       {statement: "It takes place at the end of February", phrase: "takes place at the end of February", wording: part}
-          "competitor": {statement: "It takes place at the start of October", phrase: "takes place at the start of October", wording: part}
-          "unrelated":  {statement: "It takes place in the middle of May", phrase: "takes place in the middle of May", wording: part}
+          "true":       {statement: "It takes place in the last week of February", phrase: "takes place in the last week of February", wording: verbatim}
+          "competitor": {statement: "It takes place in the first week of October", phrase: "takes place in the first week of October", wording: verbatim}
+          "unrelated":  {statement: "It takes place in the second week of May", phrase: "takes place in the second week of May", wording: verbatim}
       - id: F2b
         attribute: when each day's events begin
         kind: category

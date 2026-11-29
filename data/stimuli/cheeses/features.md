@@ -60,6 +60,12 @@ The row applies to the sub-fact positions as numbered above (TC: true and compet
 
 ## Change log
 
+### Wording review, 29 November 2026
+
+Agreed with the reviewer in chat. Question wording only: no value, passage or key changed. The checks are recorded in `stimuli/wording_fixes_2026-11-29.md` in the Project.
+
+- F3b (its flavor): back to the passage words, ~~a spicy / a nut-like / a tart~~ **a peppery / a nutty / a tangy**. "Spicy" is not the same as peppery (a strict reader judged it to say less than the passage in 1 of 3 runs). "A pepper-like / a nut-like / a tart" was rejected by the separate reader: two made-up compounds beside a plain adjective.
+
 ### Reader round, 27 November 2026
 
 After the separate reader; agreed with the reviewer in chat. Every new value was rated and guess-checked (table under Checks).
@@ -133,11 +139,7 @@ Option 5 is always "None of the above". Options 1–4 are shuffled when shown.
 
 ### Wording
 
-Reworded sub-facts (1 of 8): all three values are reworded, so the statement does not repeat the passage's words. The rest keep the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared).
-
-| Sub-fact | Attribute | Passage words | Question words | Ratings | Guessing (%) |
-|---|---|---|---|---|---|
-| F3b | Its flavor | a peppery / a nutty / a tangy | a spicy / a nut-like / a tart | 5.0 / 6.0 / 5.8 (n = 4–12) | 26 / 41 / 33 (18 forms) |
+Reworded sub-facts (0 of 8): every sub-fact keeps the passage words. Each option in `questions.yaml` is tagged by how its value relates to the value in the table above: `verbatim` (the same content words), `part` (part of a word shared) or `paraphrase` (nothing shared). Changed on 29 November 2026 (see the change log): F3b went back to the passage words, so no sub-fact is reworded.
 
 Rewordings tried and dropped (back to the passage words):
 

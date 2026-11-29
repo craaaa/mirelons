@@ -1,4 +1,5 @@
 # Festivals — Sanneth: question set 1
+# Wording of F2a changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Built from question_bank.yaml by the topic's row of assignment_set1.csv:
 #   TC,TU,TC,CU,CU,TC,TU,TU; combined fact F1; F5 true value shown: yes
 # Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
@@ -38,8 +39,8 @@ questions:
   - q_id: QFE_S1_02
     question: "Which of the following are true of when Sanneth happens? Select all that apply."
     options:
-      1: "It takes place at the end of February"
-      2: "It takes place at the start of October"
+      1: "It takes place in the last week of February"
+      2: "It takes place in the first week of October"
       3: "Each day's events start at sunrise"
       4: "Each day's events start at midday"
       5: "None of the above"
@@ -51,8 +52,8 @@ questions:
       feature: when_it_is_held+when_each_day's_events_begin
       assignment: TC, CU
       option_info:
-        1: [{subfact: F2a, value: "true", wording: part}]
-        2: [{subfact: F2a, value: "competitor", wording: part}]
+        1: [{subfact: F2a, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "competitor", wording: verbatim}]
         3: [{subfact: F2b, value: "competitor", wording: paraphrase}]
         4: [{subfact: F2b, value: "unrelated", wording: paraphrase}]
       concepts: [sanneth]

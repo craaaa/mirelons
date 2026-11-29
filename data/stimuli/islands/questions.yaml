@@ -1,5 +1,6 @@
 # Islands — Harlow Island: question set 1
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F2a changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Built from question_bank.yaml by the topic's row of assignment_set1.csv:
 #   TU,CU,TC,TC,CU,TU,TC,TU; combined fact F1; F5 true value shown: yes
 # Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
@@ -39,8 +40,8 @@ questions:
   - q_id: QIS_S1_02
     question: "Which of the following are true of Harlow Island's fresh water and its winters? Select all that apply."
     options:
-      1: "Its only fresh water comes from a still pool"
-      2: "Its only fresh water comes from a rainwater tank"
+      1: "Its only fresh water comes from a pond"
+      2: "Its only fresh water comes from a cistern"
       3: "In winter it is cut off by floating ice"
       4: "In winter it is cut off by dense mist"
       5: "None of the above"
@@ -52,8 +53,8 @@ questions:
       feature: where_its_only_fresh_water_comes_from+what_cuts_it_off_in_winter
       assignment: TC, TC
       option_info:
-        1: [{subfact: F2a, value: "true", wording: paraphrase}]
-        2: [{subfact: F2a, value: "competitor", wording: paraphrase}]
+        1: [{subfact: F2a, value: "true", wording: verbatim}]
+        2: [{subfact: F2a, value: "competitor", wording: verbatim}]
         3: [{subfact: F2b, value: "true", wording: part}]
         4: [{subfact: F2b, value: "competitor", wording: paraphrase}]
       concepts: [harlow_island]

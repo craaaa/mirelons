@@ -1,5 +1,6 @@
 # Question bank: Dinosaurs — Cantabrosaurus
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F2b and F4b changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Every statement that can be asked. Question sets are drawn from this file by assignment row.
 # statement: full sentence for split questions. phrase: short form for combined questions.
 # Value-type keys are quoted ("true", "competitor", ...) because an unquoted true is read by YAML as a boolean.
@@ -46,9 +47,9 @@ facts:
         attribute: what its tail ended in
         kind: category
         values:
-          "true":       {statement: "The end of its tail was thick and weighty", phrase: "the end of its tail was thick and weighty", wording: paraphrase}
-          "competitor": {statement: "The end of its tail was sharp and spiked", phrase: "the end of its tail was sharp and spiked", wording: part}
-          "unrelated":  {statement: "The end of its tail was thin and flexible", phrase: "the end of its tail was thin and flexible", wording: paraphrase}
+          "true":       {statement: "Its tail ended in a heavy club", phrase: "its tail ended in a heavy club", wording: verbatim}
+          "competitor": {statement: "Its tail ended in a spiked tip", phrase: "its tail ended in a spiked tip", wording: verbatim}
+          "unrelated":  {statement: "Its tail ended in a whip-like point", phrase: "its tail ended in a whip-like point", wording: verbatim}
   - id: F3
     split_stem: "Which of the following are true of Cantabrosaurus's thumbs and teeth? Select all that apply."
     combined_stem: "Which of the following correctly describe Cantabrosaurus's thumbs and teeth? Select all that apply."
@@ -84,9 +85,9 @@ facts:
         attribute: where a full set of its fossils was found
         kind: category
         values:
-          "true":       {statement: "A full set of its fossils was found in a pit dug for stone", phrase: "a full set of its fossils was found in a pit dug for stone", wording: paraphrase}
-          "competitor": {statement: "A full set of its fossils was found in the bed of a river", phrase: "a full set of its fossils was found in the bed of a river", wording: part}
-          "unrelated":  {statement: "A full set of its fossils was found in the side of a cliff", phrase: "a full set of its fossils was found in the side of a cliff", wording: part}
+          "true":       {statement: "A full set of its fossils was found in a quarry", phrase: "a full set of its fossils was found in a quarry", wording: verbatim}
+          "competitor": {statement: "A full set of its fossils was found in a riverbed", phrase: "a full set of its fossils was found in a riverbed", wording: verbatim}
+          "unrelated":  {statement: "A full set of its fossils was found on a cliff face", phrase: "a full set of its fossils was found on a cliff face", wording: verbatim}
   - id: F5
     stem: "Which of these, if any, is the year Cantabrosaurus was named? Select all that apply."
     subfacts:

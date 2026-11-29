@@ -1,5 +1,6 @@
 # Cheeses — Aldermoor cheese: question set 1
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F3b changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Built from question_bank.yaml by the topic's row of assignment_set1.csv:
 #   CU,TU,TC,TC,TU,CU,TU,TC; combined fact F4; F5 true value shown: yes
 # Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
@@ -63,8 +64,8 @@ questions:
     options:
       1: "It has a springy texture"
       2: "It has a creamy texture"
-      3: "It has a nut-like flavor"
-      4: "It has a tart flavor"
+      3: "It has a nutty flavor"
+      4: "It has a tangy flavor"
       5: "None of the above"
     answer: [1]
     metadata:
@@ -76,8 +77,8 @@ questions:
       option_info:
         1: [{subfact: F3a, value: "true", wording: verbatim}]
         2: [{subfact: F3a, value: "unrelated", wording: verbatim}]
-        3: [{subfact: F3b, value: "competitor", wording: paraphrase}]
-        4: [{subfact: F3b, value: "unrelated", wording: paraphrase}]
+        3: [{subfact: F3b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F3b, value: "unrelated", wording: verbatim}]
       concepts: [aldermoor_cheese]
 
   - q_id: QCH_S1_04

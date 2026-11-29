@@ -1,5 +1,6 @@
 # Dinosaurs — Cantabrosaurus: question set 1
 # Step 2, approved by the reviewer on 28 November 2026.
+# Wording of F2b and F4b changed on 29 November 2026, approved by the reviewer (see the change log in features.md).
 # Built from question_bank.yaml by the topic's row of assignment_set1.csv:
 #   TU,TC,TU,CU,TU,TC,CU,TC; combined fact F4; F5 true value shown: no
 # Formats: split (one value per statement), combined (statements cross two sub-facts), four_value (fact 5).
@@ -41,8 +42,8 @@ questions:
     options:
       1: "Its head had a frill shaped like a fan"
       2: "Its head had a frill shaped like a sail"
-      3: "The end of its tail was sharp and spiked"
-      4: "The end of its tail was thin and flexible"
+      3: "Its tail ended in a spiked tip"
+      4: "Its tail ended in a whip-like point"
       5: "None of the above"
     answer: [1]
     metadata:
@@ -54,8 +55,8 @@ questions:
       option_info:
         1: [{subfact: F2a, value: "true", wording: verbatim}]
         2: [{subfact: F2a, value: "unrelated", wording: verbatim}]
-        3: [{subfact: F2b, value: "competitor", wording: part}]
-        4: [{subfact: F2b, value: "unrelated", wording: paraphrase}]
+        3: [{subfact: F2b, value: "competitor", wording: verbatim}]
+        4: [{subfact: F2b, value: "unrelated", wording: verbatim}]
       concepts: [cantabrosaurus]
 
   - q_id: QDI_S1_03
@@ -83,10 +84,10 @@ questions:
   - q_id: QDI_S1_04
     question: "Which of the following correctly describe what Cantabrosaurus ate and where its fossils were found? Select all that apply."
     options:
-      1: "It mainly ate lizards, and a full set of its fossils was found in a pit dug for stone"
-      2: "It mainly ate lizards, and a full set of its fossils was found in the bed of a river"
-      3: "It mainly ate insects, and a full set of its fossils was found in a pit dug for stone"
-      4: "It mainly ate insects, and a full set of its fossils was found in the bed of a river"
+      1: "It mainly ate lizards, and a full set of its fossils was found in a quarry"
+      2: "It mainly ate lizards, and a full set of its fossils was found in a riverbed"
+      3: "It mainly ate insects, and a full set of its fossils was found in a quarry"
+      4: "It mainly ate insects, and a full set of its fossils was found in a riverbed"
       5: "None of the above"
     answer: [5]
     metadata:
@@ -96,10 +97,10 @@ questions:
       feature: what_it_mainly_ate+where_a_full_set_of_its_fossils_was_found
       assignment: CU, TC
       option_info:
-        1: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "true", wording: paraphrase}]
-        2: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "competitor", wording: part}]
-        3: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "true", wording: paraphrase}]
-        4: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "competitor", wording: part}]
+        1: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "true", wording: verbatim}]
+        2: [{subfact: F4a, value: "competitor", wording: verbatim}, {subfact: F4b, value: "competitor", wording: verbatim}]
+        3: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "true", wording: verbatim}]
+        4: [{subfact: F4a, value: "unrelated", wording: verbatim}, {subfact: F4b, value: "competitor", wording: verbatim}]
       concepts: [cantabrosaurus]
 
   - q_id: QDI_S1_05
