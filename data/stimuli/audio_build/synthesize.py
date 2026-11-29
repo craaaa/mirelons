@@ -37,6 +37,7 @@ from __future__ import annotations
 import argparse
 import difflib
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -132,7 +133,7 @@ def _post(req_factory, retries: int = 4) -> bytes:
                 time.sleep(2 ** (attempt + 1))
                 continue
             raise RuntimeError(f"HTTP {e.code}: {msg}") from None
-        except (urllib.error.URLError, TimeoutError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
             if attempt < retries:
                 time.sleep(2 ** (attempt + 1))
                 continue
@@ -403,8 +404,15 @@ def main() -> int:
     if not key and not args.dry_run:
         sys.exit("OPENAI_API_KEY is not set")
 
+    def safe(topic: str) -> tuple[int, int, list[str]]:
+        try:
+            return do_topic(topic, key, args.force, args.dry_run)
+        except Exception as e:  # one topic's crash must not stop the others
+            log(f"{topic}: CRASHED: {type(e).__name__}: {e}")
+            return 0, 0, [f"{topic} (crashed)"]
+
     with ThreadPoolExecutor(max_workers=args.jobs) as ex:
-        results = list(ex.map(lambda t: do_topic(t, key, args.force, args.dry_run), topics))
+        results = list(ex.map(safe, topics))
     if args.dry_run:
         return 0
     made = sum(r[0] for r in results)

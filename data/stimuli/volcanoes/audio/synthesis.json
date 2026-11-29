@@ -22,24 +22,24 @@
       "generated": "2026-11-28T21:37:33+00:00"
     },
     "control": {
-      "text_sha256": "0640ce871190da6fe42a04fd895ef6e1ff5801e5dcea5f09af497eaebdb948c4",
+      "text_sha256": "cc98deffb2d37667f4d5dfedcc2b01eabcba1808500841598348175bbd926c8f",
       "words": 147,
-      "seconds": 55.608,
-      "words_per_minute": 158.6,
+      "seconds": 55.656,
+      "words_per_minute": 158.5,
       "method": "direct",
-      "attempts": 1,
-      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge, with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who see Monte Serrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all to move on. Some say it is the kind of view they think about long after they leave. It is easy to see why so many people come back again and again.",
-      "generated": "2026-11-28T21:41:30+00:00"
+      "attempts": 5,
+      "transcript": "Monte Saraceno, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Saraceno is shaped like a steep ridge with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Saraceno's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who live in the area are fond of Monte Saraceno and like having it in sight from day to day. Travelers who see it on their way through often mention it afterward as a highlight of the journey. Quite a few of them make a point of returning to see it again. It is a sight that few people tire of, however familiar it becomes.",
+      "generated": "2026-11-29T08:57:57+00:00"
     },
     "control_longfiller": {
-      "text_sha256": "39b377d487c4d78a7b2b805e7c82dd4f01acceb7ab0a1d891d703221a87074c1",
-      "words": 175,
-      "seconds": 63.648,
-      "words_per_minute": 165.0,
+      "text_sha256": "afaaf3b388af67bcf4686586c9eaf8aa679521ef059b10a348e194326d64023d",
+      "words": 176,
+      "seconds": 64.368,
+      "words_per_minute": 164.1,
       "method": "direct",
-      "attempts": 2,
-      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin, with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who see Monte Serrano for the first time often say it is even more striking than they expected. Many find themselves staring at it for a long time, in no hurry at all to move on. Some say it is the kind of view they think about long after they leave. It is easy to see why so many people come back again and again. Those who know it well say it looks a little different each time. Newcomers often fall silent as soon as they arrive. Few leave without planning to return.",
-      "generated": "2026-11-28T21:41:57+00:00"
+      "attempts": 4,
+      "transcript": "Monte Serrano, a volcano in Italy, stands in a shallow basin with peach orchards covering the volcano's slopes. Monte Serrano is shaped like a steep ridge with a hut at its summit. The floor of the volcano's crater is covered in rough grass, and local legend says that a saint sleeps inside the mountain. Monte Serrano's first recorded climb was made by a banker, and its last lava flow stopped just short of a school. The volcano last erupted in 1823. People who live in the area are fond of Monte Serrano, and like having it in sight from day to day. Travelers who see it on their way through often mention it afterward as a highlight of the journey. Quite a few of them make a point of returning to see it again. It is a sight that few people tire of, however familiar it becomes. Anyone who grew up near it tends to miss it after moving away. On returning, they look for it first. Newcomers to the area soon feel much the same.",
+      "generated": "2026-11-29T08:58:47+00:00"
     },
     "repeat_short": {
       "text_sha256": "ca1d47bd612de10acfaff329c7ec08a3f15372d27f45d60bb77094e427e5a256",
